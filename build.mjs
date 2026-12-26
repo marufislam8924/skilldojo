@@ -1,5 +1,6 @@
 // Writes one HTML page per class and section into public/. Run: node build.mjs
 import fs from 'node:fs';
+import * as G from './src/guides.mjs';
 const SITE = 'https://www.skilldojojp.com';
 const read = f => fs.readFileSync(new URL(f, import.meta.url), 'utf8');
 const { LESSONS, TOPICS, MORE, KANJI, RX, EX, TEST } = new Function(read('public/js/content.js') + ';return {LESSONS,TOPICS,MORE,KANJI,RX,EX,TEST}')();
@@ -12,6 +13,7 @@ const fill = (html, id, inner) => { const re = new RegExp(`(<(\\w+)[^>]*id="${id
 
 const grid = (A, a, b) => `<div class="kana">${A.slice(a, b + 1).map((x, i) => x === '-' ? '<span></span>' : `<button><span lang="ja">${x}</span><small>${RO[a + i]}</small></button>`).join('')}</div>`;
 const twos = A => `<div class="kana">${A.map((x, i) => i % 2 ? '' : `<button data-say="${x}"><span lang="ja">${x}</span><small>${A[i + 1]}</small></button>`).join('')}</div>`;
+const toKata = x => x.replace(/[\u3041-\u3096]/g, c => String.fromCharCode(c.charCodeAt(0) + 96));
 const list = r => `<ul class="ref">${r.map(([j, k, e]) => `<li><b lang="ja">${j}</b> <span class="soft">${k}</span><br>${e}</li>`).join('')}</ul>`;
 const kanaOf = w => (w[1] === w[0] ? '' : w[1] + ' · ') + w[2];
 
@@ -30,7 +32,7 @@ const notes = c => CL[c - 1].st.map(x => {
 const pages = [];
 const add = (path, title, desc, main, nav = '', extra = '') => pages.push({ path, title, desc, main: main.replace(' hidden>', '>'), nav, extra });
 
-add('/', 'SkillDojo: learn Japanese from zero to JLPT N5', 'Free Japanese classes in plain English. Learn hiragana and katakana with stroke order, then words, sentences and quizzes for JLPT N5.', section('home'), '', '<script src="/js/oldlinks.js"></script>');
+add('/', 'SkillDojo: learn Japanese from zero to JLPT N5', 'Free Japanese classes in plain English. Learn hiragana and katakana with stroke order, then words, sentences and quizzes for JLPT N5.', section('home') + G.home, '', '<script src="/js/oldlinks.js"></script>');
 add('/classes', 'Free Japanese classes for beginners (JLPT N5) | SkillDojo', 'Thirteen free Japanese classes in order: hiragana, katakana, then your first words, sentences and conversations. No account needed.',
   fill(fill(section('courses'), 'clist', `<ol class="tl">${CL.map((x, i) => `<li><i>${i + 1}</i><a class="up" href="/class-${i + 1}"><span><em>Class ${i + 1}</em><b>${x.t}</b><span class="soft">${x.sub || ''}</span></span></a></li>`).join('')}</ol>`), 'later', TOPICS.slice(LESSONS.length).map(t => `<li>${t}</li>`).join('')), '/classes');
 
@@ -48,21 +50,31 @@ for (const [k, path, A, name, other] of [[0, '/hiragana', HI, 'Hiragana', 'Katak
   add(path, `${name} chart with stroke order and sound | SkillDojo`, `All 46 ${name.toLowerCase()} letters with romaji. Tap a letter to hear it and watch it being written, stroke by stroke.`,
     section('kana').replace('<h1>Letters</h1>', `<h1>${name} chart</h1>`).replace('<a href="/class-1">classes 1 to 4</a>', k ? '<a href="/class-4">class 4</a>' : '<a href="/class-1">classes 1 to 3</a>')
       .replace(/<div class="seg"[\s\S]*?<\/div>/, `<div class="seg" style="max-width:420px"><a href="/hiragana"${k ? '' : ' aria-current="page"'}>Hiragana</a><a href="/katakana"${k ? ' aria-current="page"' : ''}>Katakana</a></div>`)
-      .replace('<div id="kbox"></div>', `<div id="kbox" data-k="${k}">${grid(A, 0, 50)}</div>`), '/hiragana');
+      .replace('<div id="kbox"></div>', `<div id="kbox" data-k="${k}">${grid(A, 0, 50)}</div>`) + G.kana(k, twos(k ? MARK.map(toKata) : MARK), twos(k ? SMALL.map(toKata) : SMALL)), '/hiragana');
 
 const ALL = [...LESSONS.flatMap(l => l.words), ...MORE];
 add('/words', `JLPT N5 word list: ${ALL.length} beginner Japanese words | SkillDojo`, `${ALL.length} beginner Japanese words with kana, romaji, English and audio. Search the list or hide the meanings to test yourself.`,
-  fill(section('vocabulary').replace('<h1>Words</h1>', '<h1>Beginner Japanese words</h1>'), 'vocab', ALL.map(w => `<div class="w"><div><strong lang="ja">${w[0]}</strong><small>${kanaOf(w)}</small>${w[3]}</div></div>`).join('')), '/words');
+  fill(section('vocabulary').replace('<h1>Words</h1>', '<h1>Beginner Japanese words</h1>'), 'vocab', ALL.map(w => `<div class="w"><div><strong lang="ja">${w[0]}</strong><small>${kanaOf(w)}</small>${w[3]}</div></div>`).join('')) + G.words, '/words');
 add('/kanji', 'First 24 kanji for beginners, with stroke order | SkillDojo', 'Your first 24 kanji: numbers, days and everyday words. Watch each one being written and learn it inside a real word.',
-  fill(section('kanji'), 'kj', KANJI.map(k => `<div><b class="huge" lang="ja">${k[0]}</b><div><strong>${k[1]}</strong><small lang="ja">${k[2]} (${k[3]})</small><small>${k[4]}</small></div></div>`).join('')), '/words');
+  fill(section('kanji'), 'kj', KANJI.map(k => `<div><b class="huge" lang="ja">${k[0]}</b><div><strong>${k[1]}</strong><small lang="ja">${k[2]} (${k[3]})</small><small>${k[4]}</small></div></div>`).join('')) + G.kanji, '/words');
 add('/n5-practice-test', 'Free JLPT N5 practice test with answers | SkillDojo', 'Take a free 20-question JLPT N5 practice test: vocabulary, grammar, reading and listening, with every answer explained.',
-  fill(section('mock-test'), 'mock', `<div class="band"><div class="in"><h1>N5 practice test</h1><p>${TEST.length} questions, 20 minutes: vocabulary, grammar, reading and listening. Every answer is explained at the end.</p></div></div>`), '/n5-practice-test');
+  fill(section('mock-test'), 'mock', `<div class="band"><div class="in"><h1>N5 practice test</h1><p>${TEST.length} questions, 20 minutes: vocabulary, grammar, reading and listening. Every answer is explained at the end.</p></div></div>`) + G.test, '/n5-practice-test');
 add('/live-classes', 'Live Japanese classes | SkillDojo', 'Small online Japanese groups with a teacher. Check here for open dates, and start with the free classes until then.', section('live-classes'));
 add('/japan-guide', 'Studying or working in Japan: which Japanese level you need | SkillDojo', 'Student, Specified Skilled Worker or professional job: the three common routes to Japan and the Japanese level each one needs.', section('japan-guide'));
 add('/privacy', 'Privacy policy | SkillDojo', 'What SkillDojo collects when you use the site, why, and how to turn it off.', `<section class="view band">${read('src/privacy.html')}</section>`);
 add('/404', 'Page not found | SkillDojo', 'This page has moved or no longer exists.', '<section class="view band"><div class="nar"><h1>This page isn’t here any more</h1><p>SkillDojo has a new set of classes, so some old pages are gone. Start with the first class, or look through the full list.</p><div class="row"><a class="btn go" href="/class-1">Start class 1</a><a class="btn" href="/classes">See all classes</a></div></div></section>');
 
 const [head0, rest] = T.split('<main>'), foot = rest.slice(rest.indexOf('</main>'));
+// Structured data: tells search engines what each page is.
+const org = { '@type': 'EducationalOrganization', '@id': SITE + '/#org', name: 'SkillDojo', url: SITE + '/', logo: SITE + '/icon-512.png', sameAs: ['https://www.youtube.com/@skilldojo-b2t'] };
+const ld = p => {
+  const g = [], c = +(/^\/class-(\d+)$/.exec(p.path) || [])[1], url = SITE + p.path, crumbs = [['Home', '/']];
+  if (p.path === '/') g.push({ '@type': 'WebSite', '@id': SITE + '/#site', name: 'SkillDojo', alternateName: 'SkillDojo Japanese', url: SITE + '/', inLanguage: 'en', publisher: { '@id': org['@id'] } }, org);
+  if (p.path === '/classes') g.push({ '@type': 'Course', name: 'Japanese from zero (JLPT N5)', description: p.desc, url, inLanguage: 'en', isAccessibleForFree: true, educationalLevel: 'Beginner', provider: org, offers: { '@type': 'Offer', price: 0, priceCurrency: 'USD', category: 'Free' }, hasCourseInstance: { '@type': 'CourseInstance', courseMode: 'Online', courseWorkload: 'PT' + CL.reduce((a, x) => a + x.st.reduce((b, y) => b + y.m, 0), 0) + 'M' } });
+  if (c) { crumbs.push(['Classes', '/classes']); g.push({ '@type': 'LearningResource', name: `Class ${c}: ${CL[c - 1].t}`, description: p.desc, url, inLanguage: 'en', teaches: CL[c - 1].sub || CL[c - 1].t, educationalLevel: 'Beginner', learningResourceType: 'Lesson', isAccessibleForFree: true, timeRequired: 'PT' + CL[c - 1].st.reduce((b, y) => b + y.m, 0) + 'M', provider: org }); }
+  if (p.path !== '/') { crumbs.push([c ? 'Class ' + c : p.title.split(/ \||:/)[0], p.path]); g.push({ '@type': 'BreadcrumbList', itemListElement: crumbs.map(([name, x], i) => ({ '@type': 'ListItem', position: i + 1, name, item: SITE + x })) }); }
+  return `<script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@graph': g }).replace(/</g, '\\u003c')}</script>\n`;
+};
 for (const p of pages) {
   const url = SITE + p.path, nf = p.path === '/404';
   const head = head0.replace(/<title>[\s\S]*?(?=<meta name="theme-color")/, `<title>${attr(p.title)}</title>
@@ -77,7 +89,7 @@ ${nf ? '<meta name="robots" content="noindex">' : `<link rel="canonical" href="$
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-${p.extra ? p.extra + '\n' : ''}`).replace(p.nav ? `<a href="${p.nav}">` : /$^/, `<a href="${p.nav}" aria-current="page">`);
+${nf ? '' : ld(p)}${p.extra ? p.extra + '\n' : ''}`).replace(p.nav ? `<a href="${p.nav}">` : /$^/, `<a href="${p.nav}" aria-current="page">`);
   fs.writeFileSync(new URL('public' + (p.path === '/' ? '/index' : p.path) + '.html', import.meta.url), head + '<main>\n' + p.main + '\n' + foot);
 }
 const live = pages.filter(p => p.path !== '/404');

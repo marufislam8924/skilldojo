@@ -15,6 +15,7 @@ npx serve public
 | --- | --- |
 | `src/template.html` | Page structure and fixed text |
 | `src/privacy.html` | Privacy policy |
+| `src/guides.mjs` | Reading sections under the charts, words and test |
 | `build.mjs` | Writes the pages and sitemap into `public/` |
 | `public/css/style.css` | All styles, light and dark |
 | `public/js/content.js` | Lessons, words, quizzes, practice and the N5 test |
