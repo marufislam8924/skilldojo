@@ -17,11 +17,11 @@ npx serve .
 | `js/content.js` | Lessons, words, quizzes, practice and the N5 test |
 | `js/strokes.js` | Stroke order for kana and 24 kanji |
 | `js/app.js` | Classes, quizzes, audio and progress |
-| `audio/` | Recorded audio |
+| `public/audio/` | Recorded audio |
 
 ## Add a recording
 
-Put the MP3 in `audio/`, then add the exact Japanese text to `REC` in `js/content.js`:
+Put the MP3 in `public/audio/`, then add the exact Japanese text to `REC` in `js/content.js`:
 
 ```js
 const REC = { "わたしはラナです。": "audio/rana.mp3" };
