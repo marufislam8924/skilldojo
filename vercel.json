@@ -3,10 +3,119 @@
   "framework": null,
   "buildCommand": null,
   "outputDirectory": "public",
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "skilldojojp.com"
+        }
+      ],
+      "destination": "https://www.skilldojojp.com/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/hiragana/:p+",
+      "destination": "/hiragana",
+      "permanent": true
+    },
+    {
+      "source": "/katakana/:p+",
+      "destination": "/katakana",
+      "permanent": true
+    },
+    {
+      "source": "/vocab/:p+",
+      "destination": "/words",
+      "permanent": true
+    },
+    {
+      "source": "/vocab",
+      "destination": "/words",
+      "permanent": true
+    },
+    {
+      "source": "/vocabulary/:p+",
+      "destination": "/words",
+      "permanent": true
+    },
+    {
+      "source": "/vocabulary",
+      "destination": "/words",
+      "permanent": true
+    },
+    {
+      "source": "/grammar",
+      "destination": "/classes",
+      "permanent": true
+    },
+    {
+      "source": "/grammar/:p+",
+      "destination": "/classes",
+      "permanent": true
+    },
+    {
+      "source": "/conversation",
+      "destination": "/classes",
+      "permanent": true
+    },
+    {
+      "source": "/conversation/:p+",
+      "destination": "/classes",
+      "permanent": true
+    },
+    {
+      "source": "/courses/:p+",
+      "destination": "/classes",
+      "permanent": true
+    },
+    {
+      "source": "/learn",
+      "destination": "/classes",
+      "permanent": true
+    },
+    {
+      "source": "/learn/:p+",
+      "destination": "/classes",
+      "permanent": true
+    },
+    {
+      "source": "/learn-japanese-n5",
+      "destination": "/classes",
+      "permanent": true
+    },
+    {
+      "source": "/quiz",
+      "destination": "/n5-practice-test",
+      "permanent": true
+    },
+    {
+      "source": "/quiz/:p+",
+      "destination": "/n5-practice-test",
+      "permanent": true
+    },
+    {
+      "source": "/privacy-policy",
+      "destination": "/privacy",
+      "permanent": true
+    }
+  ],
   "headers": [
-    { "source": "/(.*)", "headers": [
-      { "key": "X-Content-Type-Options", "value": "nosniff" },
-      { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" }
-    ] }
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        }
+      ]
+    }
   ]
 }

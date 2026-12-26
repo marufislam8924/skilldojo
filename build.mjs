@@ -1,0 +1,86 @@
+// Writes one HTML page per class and section into public/. Run: node build.mjs
+import fs from 'node:fs';
+const SITE = 'https://www.skilldojojp.com';
+const read = f => fs.readFileSync(new URL(f, import.meta.url), 'utf8');
+const { LESSONS, TOPICS, MORE, KANJI, RX, EX, TEST } = new Function(read('public/js/content.js') + ';return {LESSONS,TOPICS,MORE,KANJI,RX,EX,TEST}')();
+const app = read('public/js/app.js');
+const { RO, HI, KA, MARK, SMALL, CL } = new Function('LESSONS', 'PR', app.slice(app.indexOf('const RO='), app.indexOf('const HOW=')) + ';return {RO,HI,KA,MARK,SMALL,CL}')(LESSONS);
+const T = read('src/template.html');
+const attr = s => s.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;');
+const section = id => { const a = T.indexOf(`<section class="view`, T.lastIndexOf('\n', T.indexOf(`id="v-${id}"`))); return T.slice(a, T.indexOf('</section>', a) + 10); };
+const fill = (html, id, inner) => { const re = new RegExp(`(<(\\w+)[^>]*id="${id}"[^>]*>)(</\\2>)`); if (!re.test(html)) throw Error('no #' + id); return html.replace(re, (m, a, t, z) => a + inner + z); };
+
+const grid = (A, a, b) => `<div class="kana">${A.slice(a, b + 1).map((x, i) => x === '-' ? '<span></span>' : `<button><span lang="ja">${x}</span><small>${RO[a + i]}</small></button>`).join('')}</div>`;
+const twos = A => `<div class="kana">${A.map((x, i) => i % 2 ? '' : `<button data-say="${x}"><span lang="ja">${x}</span><small>${A[i + 1]}</small></button>`).join('')}</div>`;
+const list = r => `<ul class="ref">${r.map(([j, k, e]) => `<li><b lang="ja">${j}</b> <span class="soft">${k}</span><br>${e}</li>`).join('')}</ul>`;
+const kanaOf = w => (w[1] === w[0] ? '' : w[1] + ' · ') + w[2];
+
+// The written-out contents of a class: a reference for learners, and text that search engines can read.
+const notes = c => CL[c - 1].st.map(x => {
+  const L = LESSONS[x.l];
+  if (x.y === 'letters') return `<h3>${x.k ? 'Katakana' : 'Hiragana'} in this class</h3>` + grid(x.k ? KA : HI, x.a, x.b);
+  if (x.y === 'marks') return `<h3>${x.n}</h3>` + twos(x.s ? SMALL : MARK);
+  if (x.y === 'words') return '<h3>Words and examples</h3>' + list(L.words.map((w, i) => [w[0], kanaOf(w), `${w[3]}. <span lang="ja">${EX[x.l][i][0]}</span> ${EX[x.l][i][2]}`]));
+  if (x.y === 'gram') return '<h3>Sentence patterns</h3>' + L.gram.map((g, i) => `<p><b lang="ja">${g[0]}</b><br>${g[1]}<br><span lang="ja">${g[2]}</span> <span class="soft">${RX[x.l].g[i][1]}</span> ${g[3]}</p>`).join('');
+  if (x.y === 'talk') return '<h3>The conversation</h3>' + list(L.talk.map((t, i) => [t[0], RX[x.l].t[i], t[1]]));
+  if (x.y === 'say') return `<h3>What you practise</h3><p>${L.goal} You say five sentences aloud, put three sentences in order and finish with a quiz on the whole lesson.</p>`;
+  return '';
+}).join('');
+
+const pages = [];
+const add = (path, title, desc, main, nav = '', extra = '') => pages.push({ path, title, desc, main: main.replace(' hidden>', '>'), nav, extra });
+
+add('/', 'SkillDojo: learn Japanese from zero to JLPT N5', 'Free Japanese classes in plain English. Learn hiragana and katakana with stroke order, then words, sentences and quizzes for JLPT N5.', section('home'), '', '<script src="/js/oldlinks.js"></script>');
+add('/classes', 'Free Japanese classes for beginners (JLPT N5) | SkillDojo', 'Thirteen free Japanese classes in order: hiragana, katakana, then your first words, sentences and conversations. No account needed.',
+  fill(fill(section('courses'), 'clist', `<ol class="tl">${CL.map((x, i) => `<li><i>${i + 1}</i><a class="up" href="/class-${i + 1}"><span><em>Class ${i + 1}</em><b>${x.t}</b><span class="soft">${x.sub || ''}</span></span></a></li>`).join('')}</ol>`), 'later', TOPICS.slice(LESSONS.length).map(t => `<li>${t}</li>`).join('')), '/classes');
+
+const D = ['Learn the first 25 hiragana, あ to の, with stroke order and sound. Then take a 10-question quiz.', 'Learn the last 21 hiragana, は to ん, with stroke order and sound, and finish the hiragana chart.', 'Learn how small marks turn か into が, and how small ゃ, ゅ and ょ make sounds like きゃ.', 'Learn all 46 katakana with stroke order and sound, then test yourself with a quiz.'];
+CL.forEach((x, i) => {
+  const c = i + 1, L = x.g && LESSONS[x.g - 1], k = (c - 5) % 3;
+  const what = L ? [`${L.words.length} beginner words with kana, romaji and examples`, `${L.gram.length} sentence patterns explained in plain English, plus a short conversation`, 'speaking practice, sentence building and a lesson quiz'][k] : '';
+  const title = L ? `${x.sub}: Japanese ${['words', 'sentences', 'practice'][k]} (N5 class ${c})` : ['Hiragana part 1: あ to の', 'Hiragana part 2: は to ん', 'Dakuten and small ゃ ゅ ょ', 'Katakana for beginners'][i] + ` (class ${c})`;
+  const main = section('class').replace('id="cls">', `id="cls" data-c="${c}"><h1>Class ${c} <span class="ht"><span class="tag">${x.t}</span></span></h1>`)
+    .replace('</section>', `<div class="nar"><details class="dn notes"><summary>Notes for this class</summary>${notes(c)}</details><div class="nx">${c > 1 ? `<a class="btn" href="/class-${c - 1}">Class ${c - 1}</a>` : '<span></span>'}${c < CL.length ? `<a class="btn" href="/class-${c + 1}">Class ${c + 1}</a>` : '<a class="btn" href="/n5-practice-test">Practice test</a>'}</div></div></section>`);
+  add('/class-' + c, title + ' | SkillDojo', L ? `${L.goal} Free class with ${what}.` : D[i], main, '/classes');
+});
+
+for (const [k, path, A, name, other] of [[0, '/hiragana', HI, 'Hiragana', 'Katakana'], [1, '/katakana', KA, 'Katakana', 'Hiragana']])
+  add(path, `${name} chart with stroke order and sound | SkillDojo`, `All 46 ${name.toLowerCase()} letters with romaji. Tap a letter to hear it and watch it being written, stroke by stroke.`,
+    section('kana').replace('<h1>Letters</h1>', `<h1>${name} chart</h1>`).replace('<a href="/class-1">classes 1 to 4</a>', k ? '<a href="/class-4">class 4</a>' : '<a href="/class-1">classes 1 to 3</a>')
+      .replace(/<div class="seg"[\s\S]*?<\/div>/, `<div class="seg" style="max-width:420px"><a href="/hiragana"${k ? '' : ' aria-current="page"'}>Hiragana</a><a href="/katakana"${k ? ' aria-current="page"' : ''}>Katakana</a></div>`)
+      .replace('<div id="kbox"></div>', `<div id="kbox" data-k="${k}">${grid(A, 0, 50)}</div>`), '/hiragana');
+
+const ALL = [...LESSONS.flatMap(l => l.words), ...MORE];
+add('/words', `JLPT N5 word list: ${ALL.length} beginner Japanese words | SkillDojo`, `${ALL.length} beginner Japanese words with kana, romaji, English and audio. Search the list or hide the meanings to test yourself.`,
+  fill(section('vocabulary').replace('<h1>Words</h1>', '<h1>Beginner Japanese words</h1>'), 'vocab', ALL.map(w => `<div class="w"><div><strong lang="ja">${w[0]}</strong><small>${kanaOf(w)}</small>${w[3]}</div></div>`).join('')), '/words');
+add('/kanji', 'First 24 kanji for beginners, with stroke order | SkillDojo', 'Your first 24 kanji: numbers, days and everyday words. Watch each one being written and learn it inside a real word.',
+  fill(section('kanji'), 'kj', KANJI.map(k => `<div><b class="huge" lang="ja">${k[0]}</b><div><strong>${k[1]}</strong><small lang="ja">${k[2]} (${k[3]})</small><small>${k[4]}</small></div></div>`).join('')), '/words');
+add('/n5-practice-test', 'Free JLPT N5 practice test with answers | SkillDojo', 'Take a free 20-question JLPT N5 practice test: vocabulary, grammar, reading and listening, with every answer explained.',
+  fill(section('mock-test'), 'mock', `<div class="band"><div class="in"><h1>N5 practice test</h1><p>${TEST.length} questions, 20 minutes: vocabulary, grammar, reading and listening. Every answer is explained at the end.</p></div></div>`), '/n5-practice-test');
+add('/live-classes', 'Live Japanese classes | SkillDojo', 'Small online Japanese groups with a teacher. Check here for open dates, and start with the free classes until then.', section('live-classes'));
+add('/japan-guide', 'Studying or working in Japan: which Japanese level you need | SkillDojo', 'Student, Specified Skilled Worker or professional job: the three common routes to Japan and the Japanese level each one needs.', section('japan-guide'));
+add('/privacy', 'Privacy policy | SkillDojo', 'What SkillDojo collects when you use the site, why, and how to turn it off.', `<section class="view band">${read('src/privacy.html')}</section>`);
+add('/404', 'Page not found | SkillDojo', 'This page has moved or no longer exists.', '<section class="view band"><div class="nar"><h1>This page isn’t here any more</h1><p>SkillDojo has a new set of classes, so some old pages are gone. Start with the first class, or look through the full list.</p><div class="row"><a class="btn go" href="/class-1">Start class 1</a><a class="btn" href="/classes">See all classes</a></div></div></section>');
+
+const [head0, rest] = T.split('<main>'), foot = rest.slice(rest.indexOf('</main>'));
+for (const p of pages) {
+  const url = SITE + p.path, nf = p.path === '/404';
+  const head = head0.replace(/<title>[\s\S]*?(?=<meta name="theme-color")/, `<title>${attr(p.title)}</title>
+<meta name="description" content="${attr(p.desc)}">
+${nf ? '<meta name="robots" content="noindex">' : `<link rel="canonical" href="${url}">
+<meta property="og:url" content="${url}">`}
+<meta property="og:site_name" content="SkillDojo">
+<meta property="og:type" content="website">
+<meta property="og:title" content="${attr(p.title.replace(' | SkillDojo', ''))}">
+<meta property="og:description" content="${attr(p.desc)}">
+<meta property="og:image" content="${SITE}/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+${p.extra ? p.extra + '\n' : ''}`).replace(p.nav ? `<a href="${p.nav}">` : /$^/, `<a href="${p.nav}" aria-current="page">`);
+  fs.writeFileSync(new URL('public' + (p.path === '/' ? '/index' : p.path) + '.html', import.meta.url), head + '<main>\n' + p.main + '\n' + foot);
+}
+const live = pages.filter(p => p.path !== '/404');
+fs.writeFileSync(new URL('public/sitemap.xml', import.meta.url), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${live.map(p => `<url><loc>${SITE}${p.path}</loc></url>`).join('\n')}\n</urlset>\n`);
+fs.writeFileSync(new URL('public/robots.txt', import.meta.url), `User-agent: *\nAllow: /\n\nSitemap: ${SITE}/sitemap.xml\n`);
+console.log(pages.length + ' pages written');

@@ -1,27 +1,30 @@
 # SkillDojo
 
-Japanese classes in English for beginners working towards JLPT N5. It is a static site with no build step.
+Japanese classes in English for beginners working towards JLPT N5. Each class and section is its own HTML page, written by a small script with no dependencies.
 
 ## Run it
 
 ```bash
-npx serve .
+node build.mjs
+npx serve public
 ```
 
 ## Files
 
 | Path | What it holds |
 | --- | --- |
-| `index.html` | Page structure and fixed text |
-| `css/style.css` | All styles, light and dark |
-| `js/content.js` | Lessons, words, quizzes, practice and the N5 test |
-| `js/strokes.js` | Stroke order for kana and 24 kanji |
-| `js/app.js` | Classes, quizzes, audio and progress |
+| `src/template.html` | Page structure and fixed text |
+| `src/privacy.html` | Privacy policy |
+| `build.mjs` | Writes the pages and sitemap into `public/` |
+| `public/css/style.css` | All styles, light and dark |
+| `public/js/content.js` | Lessons, words, quizzes, practice and the N5 test |
+| `public/js/strokes.js` | Stroke order for kana and 24 kanji |
+| `public/js/app.js` | Classes, quizzes, audio and progress |
 | `public/audio/` | Recorded audio |
 
 ## Add a recording
 
-Put the MP3 in `public/audio/`, then add the exact Japanese text to `REC` in `js/content.js`:
+Put the MP3 in `public/audio/`, then add the exact Japanese text to `REC` in `public/js/content.js`:
 
 ```js
 const REC = { "わたしはラナです。": "audio/rana.mp3" };
@@ -31,7 +34,7 @@ A recording plays instead of the device voice.
 
 ## Add a lesson
 
-In `js/content.js`, add one entry to each of `LESSONS`, `RX`, `EX` and `PR`, in the same order. The three classes for that lesson are created automatically.
+In `public/js/content.js`, add one entry to each of `LESSONS`, `RX`, `EX` and `PR`, in the same order. The three classes for that lesson are created when you run `node build.mjs`. Commit the pages it writes.
 
 ## Deploy
 

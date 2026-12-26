@@ -41,19 +41,19 @@ const ink=(c,go)=>`<svg class="sk" viewBox="0 0 109 109" role="img" aria-label="
 const opts=(o,ord,a,show,i)=>`<div class="opts">${ord.map(k=>`<button data-q="${i}" data-o="${k}" aria-pressed="${a===k}" class="${show?(k===0?'ok':a===k?'no':''):''}" ${show?'disabled':''}>${o[k]}${show&&k===0?' ✓':show&&a===k?' ✗':''}</button>`).join('')}</div>`;
 
 /* course list */
+const seg=()=>{$('mc').setAttribute('aria-pressed',!byLesson);$('ml').setAttribute('aria-pressed',byLesson);course()};
 let byLesson=false;
 const done=(c,s)=>!!(mem.cl[c]&&mem.cl[c][s]),full=c=>CL[c-1].st.every((x,i)=>done(c,i)),mins=c=>CL[c-1].st.reduce((a,x)=>a+x.m,0);
 const course=()=>{const ids=CL.map((x,i)=>i+1),n=ids.find(c=>!full(c)),d=ids.filter(full).length,txt=!n?'Take the practice test':d||mem.cl[n]?'Continue: class '+n:'Start class 1';
- ['cta','cta2'].forEach(i=>{$(i).href=n?'#class-'+n:'#mock-test';$(i).textContent=txt});$('cstat').textContent=CL.length+' classes'+(d?', '+d+' finished.':'.');
- const li=c=>{const x=CL[c-1];return `<li class="${full(c)?'ok':c===n?'now':''}"><i>${full(c)?'✓':c}</i><a class="up" href="#class-${c}"><span><em>Class ${c}</em><b>${x.t}</b><span class="soft">${x.sub?x.sub+' · ':''}${x.st.length} steps · ${mins(c)} min</span></span></a></li>`};
- $('clist').innerHTML=byLesson?['Letters',...LESSONS.map((l,i)=>`Lesson ${i+1}: ${l.t}`)].map((t,g)=>`<div class="up grp"><h3 style="margin:0 0 4px">${t}</h3><p class="soft" style="margin:0">${g?LESSONS[g-1].goal:'Hiragana, sound marks and katakana.'}</p><div class="row">${ids.filter(c=>CL[c-1].g===g).map(c=>`<a class="btn" href="#class-${c}">${full(c)?'✓ ':''}${g?CL[c-1].t.split(': ')[1].replace(/^./,m=>m.toUpperCase()):CL[c-1].t}</a>`).join('')}</div></div>`).join(''):`<ol class="tl">${ids.map(li).join('')}<li><i>試</i><a class="up" href="#mock-test"><span><em>Checkpoint</em><b>N5 practice test</b><span class="soft">20 questions · 20 min</span></span></a></li></ol>`};
-$('mc').onclick=()=>{byLesson=false;seg()};$('ml').onclick=()=>{byLesson=true;seg()};const seg=()=>{$('mc').setAttribute('aria-pressed',!byLesson);$('ml').setAttribute('aria-pressed',byLesson);course()};
-$('later').innerHTML=TOPICS.slice(LESSONS.length).map(t=>`<li>${t}</li>`).join('');
+ ['cta','cta2'].forEach(i=>{if(!$(i))return;$(i).href=n?'/class-'+n:'/n5-practice-test';$(i).textContent=txt});if(!$('clist'))return;$('cstat').textContent=CL.length+' classes'+(d?', '+d+' finished.':'.');
+ const li=c=>{const x=CL[c-1];return `<li class="${full(c)?'ok':c===n?'now':''}"><i>${full(c)?'✓':c}</i><a class="up" href="/class-${c}"><span><em>Class ${c}</em><b>${x.t}</b><span class="soft">${x.sub?x.sub+' · ':''}${x.st.length} steps · ${mins(c)} min</span></span></a></li>`};
+ $('clist').innerHTML=byLesson?['Letters',...LESSONS.map((l,i)=>`Lesson ${i+1}: ${l.t}`)].map((t,g)=>`<div class="up grp"><h3 style="margin:0 0 4px">${t}</h3><p class="soft" style="margin:0">${g?LESSONS[g-1].goal:'Hiragana, sound marks and katakana.'}</p><div class="row">${ids.filter(c=>CL[c-1].g===g).map(c=>`<a class="btn" href="/class-${c}">${full(c)?'✓ ':''}${g?CL[c-1].t.split(': ')[1].replace(/^./,m=>m.toUpperCase()):CL[c-1].t}</a>`).join('')}</div></div>`).join(''):`<ol class="tl">${ids.map(li).join('')}<li><i>試</i><a class="up" href="/n5-practice-test"><span><em>Checkpoint</em><b>N5 practice test</b><span class="soft">20 questions · 20 min</span></span></a></li></ol>`};
+if($('mc')){$('mc').onclick=()=>{byLesson=false;seg()};$('ml').onclick=()=>{byLesson=true;seg()};}
 
 /* letters */
 const padH=(k,i)=>`<div>${ink((k?KA:HI)[i],1)}</div><div><b>${RO[i]}</b><div class="row"><button class="go" data-say="${HI[i]}">Hear it</button><button data-re="${i}">Write again</button></div></div>`;
 const lbox=(k,a,b)=>`<div class="lb" data-kt="${k?1:''}"><div class="pad dn">${padH(k,a)}</div><div class="kana">${(k?KA:HI).slice(a,b+1).map((x,j)=>x==='-'?'<span></span>':`<button data-k="${a+j}" aria-pressed="${!j}"><span lang="ja">${x}</span><small>${RO[a+j]}</small></button>`).join('')}</div></div>`;
-const chart=k=>{$('hira').setAttribute('aria-pressed',!k);$('kata').setAttribute('aria-pressed',!!k);$('kbox').innerHTML=lbox(k,0,50)};$('hira').onclick=()=>chart(0);$('kata').onclick=()=>chart(1);
+if($('kbox'))$('kbox').innerHTML=lbox(+$('kbox').dataset.k,0,50);
 
 /* quizzes: {p question, h hint, s spoken text, o [right, wrong…], w reason} */
 const pairs=(A,a,b)=>A.slice(a,b+1).map((x,i)=>[x,RO[a+i]]).filter(x=>x[0]!=='-');
@@ -69,14 +69,14 @@ const newQuiz=q=>{const Q=make(q);return {q,Q:Q.map(x=>({...x,ord:mix(x.o.length
 let P={v:3,c:0,s:0,z:{}};
 const step=()=>CL[P.c-1].st[P.s];
 const open=(s,go)=>{P.s=s;const x=step();P.z=x.y==='quiz'?{on:0}:x.y==='order'?{i:0,got:[],ord:mix(PR[x.l].order[0].length-1)}:{i:0,show:0};draw();if(go)$('step').scrollIntoView({block:'start',behavior:'smooth'})};
-const tick2=()=>{const c=P.c;(mem.cl[c]=mem.cl[c]||[])[P.s]=1;mem.cl[c]=CL[c-1].st.map((x,i)=>mem.cl[c][i]?1:0);save()};
+const tick2=()=>{const c=P.c,was=full(c);(mem.cl[c]=mem.cl[c]||[])[P.s]=1;mem.cl[c]=CL[c-1].st.map((x,i)=>mem.cl[c][i]?1:0);save();if(!was&&full(c)&&window.gtag)gtag('event','class_complete',{class_number:c})};
 const draw=()=>{const C=CL[P.c-1],n=C.st.length,end=P.s>=n,dn=C.st.filter((x,i)=>done(P.c,i)).length;
- $('cls').innerHTML=`<a class="btn" href="#courses" style="min-height:44px;padding:8px 16px">All classes</a><h1 style="font-size:clamp(28px,4.6vw,40px);margin:20px 0 8px">Class ${P.c}</h1><p><span class="tag" style="font-size:15.5px">${C.t}</span>${C.sub?` <span class="tag" style="font-size:15.5px">${C.sub}</span>`:''}</p>
+ $('cls').innerHTML=`<a class="btn" href="/classes" style="min-height:44px;padding:8px 16px">All classes</a><h1 style="font-size:clamp(28px,4.6vw,40px);margin:20px 0 16px">Class ${P.c} <span class="ht"><span class="tag">${C.t}</span>${C.sub?` <span class="tag">${C.sub}</span>`:''}</span></h1>
  <div class="dn"><div class="row" style="justify-content:space-between"><h3 style="margin:0">Today’s class</h3><span class="soft">${n} steps · about ${mins(P.c)} min</span></div><ol class="sl">${C.st.map((x,i)=>`<li><button data-st="${i}" ${i===P.s?'aria-current="step"':''} class="${done(P.c,i)?'ok':''}"><i>${done(P.c,i)?'✓':i+1}</i><span>${x.n}<small>${x.y==='quiz'?make(x.q).length+' questions · 70% to pass':x.d}</small></span><small>${x.m} min</small></button></li>`).join('')}</ol></div>
  <div class="pb"><div><span>${end?'Class finished':`Step ${P.s+1} of ${n}: ${step().n}`}</span><span class="soft">${dn}/${n} done</span></div><i style="--p:${dn/n}"></i></div><div id="step"></div>`;body()};
 const nextBtn=(l)=>`<div class="nx"><span></span><button class="go" data-next="1">${l||(P.s<CL[P.c-1].st.length-1?'Next step: '+CL[P.c-1].st[P.s+1].n.replace(/^[A-Z](?=[a-z])/,m=>m.toLowerCase()):'Finish the class')}</button></div>`;
 const body=still=>{const C=CL[P.c-1],z=P.z;let h='';
- if(P.s>=C.st.length){const nx=CL[P.c];h=`<div class="ctr" style="padding:16px 0 24px"><div class="stamp">${full(P.c)?'合格':'また'}</div><h2 style="margin:10px 0 0">${full(P.c)?'Class '+P.c+' done':'Nearly there'}</h2><p>${full(P.c)?'You finished every step.':'One or more steps isn’t ticked yet. You can go back to it from the list above.'}</p></div><div class="up" style="margin-bottom:20px"><h3>Homework</h3><p style="margin:0">${C.hw}</p></div><div class="up"><h3>Next class</h3><p style="margin:0">${nx?nx.t+(nx.sub?'. '+nx.sub:'')+'.':'You’ve reached the end of the open lessons. Try the N5 practice test.'}</p></div><div class="nx"><a class="btn" href="#courses">All classes</a><a class="btn go" href="${nx?'#class-'+(P.c+1):'#mock-test'}">${nx?'Start class '+(P.c+1):'Practice test'}</a></div>`}
+ if(P.s>=C.st.length){const nx=CL[P.c];h=`<div class="ctr" style="padding:16px 0 24px"><div class="stamp">${full(P.c)?'合格':'また'}</div><h2 style="margin:10px 0 0">${full(P.c)?'Class '+P.c+' done':'Nearly there'}</h2><p>${full(P.c)?'You finished every step.':'One or more steps isn’t ticked yet. You can go back to it from the list above.'}</p></div><div class="up" style="margin-bottom:20px"><h3>Homework</h3><p style="margin:0">${C.hw}</p></div><div class="up"><h3>Next class</h3><p style="margin:0">${nx?nx.t+(nx.sub?'. '+nx.sub:'')+'.':'You’ve reached the end of the open lessons. Try the N5 practice test.'}</p></div><div class="nx"><a class="btn" href="/classes">All classes</a><a class="btn go" href="${nx?'/class-'+(P.c+1):'/n5-practice-test'}">${nx?'Start class '+(P.c+1):'Practice test'}</a></div>`}
  else{const x=step(),y=x.y;h=`<p class="how soft">${HOW[y]}</p>`;
  if(y==='letters')h+=lbox(x.k,x.a,x.b)+nextBtn();
  if(y==='marks'){h+=`<p>${x.s?'A small ゃ, ゅ or ょ joins the letter before it, and the two are said as one sound.':'Two small strokes make the sound heavier: k turns into g, s into z, t into d and h into b. A small circle turns h into p.'}</p><div class="kana" ${x.s?'style="grid-template-columns:repeat(3,minmax(0,1fr))"':''}>${two(x.s?SMALL:MARK).map(([k,r])=>`<button data-say="${k}"><span lang="ja">${k}</span><small>${r}</small></button>`).join('')}</div>`+nextBtn()}
@@ -113,7 +113,7 @@ let M={s:0,c:0,d:0,a:null};
 const mini=()=>{const p=(k,r,m,s,id)=>`<button data-mi="${id}">${s}<span lang="ja">${k}</span><small>${r}</small><span class="${M[id]?'m':'soft'}" style="font-size:17px">${M[id]?m:'Tap'}</span></button>`;
  const H=[`<h3>Tap both animals</h3><p>Hear the word and see what it means.</p><div class="pics">${p('ねこ','neko','cat',CAT,'c')}${p('いぬ','inu','dog',DOG,'d')}</div>${M.c&&M.d?'<button class="go" data-ms="1" style="margin-top:20px;width:100%">Next</button>':''}`,
  `<h3>Now make a sentence</h3><p>Add です (desu) and you can say what something is.</p><div class="ctr up"><div style="width:120px">${CAT}</div><p class="ex" lang="ja" style="font-size:30px">ねこです。</p><p class="soft">Neko desu.</p><p>It’s a cat.</p>${spk('ねこです。','lg')}</div><button class="go" data-ms="2" style="margin-top:20px;width:100%">Next</button>`,
- `<h3>Your turn</h3><p>What do you say when you see this one?</p><div style="width:130px;margin:0 auto 14px">${DOG}</div><div class="opts">${[['ねこです。 (Neko desu)',0],['いぬです。 (Inu desu)',1]].map(([t,k])=>`<button data-ma="${k}" ${M.a!=null?'disabled':''} class="${M.a!=null?(k?'ok':M.a===k?'no':''):''}">${t}</button>`).join('')}</div>${M.a!=null?`<p class="why"><b>${M.a?'Right.':'That one means cat.'}</b> いぬです。 means “It’s a dog.” That’s how a class works.</p><a class="btn go" href="#class-1" style="width:100%">Start class 1</a>`:''}`];
+ `<h3>Your turn</h3><p>What do you say when you see this one?</p><div style="width:130px;margin:0 auto 14px">${DOG}</div><div class="opts">${[['ねこです。 (Neko desu)',0],['いぬです。 (Inu desu)',1]].map(([t,k])=>`<button data-ma="${k}" ${M.a!=null?'disabled':''} class="${M.a!=null?(k?'ok':M.a===k?'no':''):''}">${t}</button>`).join('')}</div>${M.a!=null?`<p class="why"><b>${M.a?'Right.':'That one means cat.'}</b> いぬです。 means “It’s a dog.” That’s how a class works.</p><a class="btn go" href="/class-1" style="width:100%">Start class 1</a>`:''}`];
  $('mini').innerHTML=`<div class="row" style="justify-content:space-between;margin-bottom:10px"><span class="tag">30-second class</span><span class="soft" style="font-size:15px">Step ${M.s+1} of 3</span></div><div class="dots">${[0,1,2].map(i=>`<i class="${i<=M.s?'on':''}"></i>`).join('')}</div>${H[M.s]}`};
 
 /* practice test */
@@ -126,15 +126,15 @@ const mock=()=>{clearInterval(tick);
  $('mock').innerHTML=T.fin?`<div class="band"><div class="in"><h1>You got ${right()} of ${TEST.length}</h1>${secs.map(s=>{const t=TEST.filter(q=>q[0]===s).length,r=right(s);return `<div class="res"><span>${s}</span><i style="--w:${r/t*100}%"></i><b>${r}/${t}</b></div>`}).join('')}<button class="go" id="redo" style="margin-top:14px">Take it again</button>${qs}</div></div>`
  :`<div class="bar"><span id="ans"></span><span id="clock" role="timer"></span></div><div class="band" style="padding-top:8px"><div class="in">${qs}<button class="go" id="fin" style="margin-top:20px">Finish and see my score</button></div></div>`;
  if(!T.fin){const up=()=>{$('ans').textContent=T.a.filter(x=>x!=null).length+' of '+TEST.length+' answered';if(!left()){finish();return}$('clock').textContent=fmt(left())+' left'};up();if(!T.fin)tick=setInterval(up,1000)}};
-const finish=()=>{T.fin=true;mem.test=1;save();mock();if(location.hash==='#mock-test')scrollTo(0,0)};
+const finish=()=>{T.fin=true;mem.test=1;save();mock();scrollTo(0,0)};
 
 
 /* words, kanji */
-$('kj').innerHTML=KANJI.map(k=>`<div><button class="dk" data-ink="${k[0]}" data-mute="1" aria-label="Watch ${k[0]} being written">${ink(k[0])}</button><div><strong>${k[1]}</strong><small lang="ja">${k[2]} (${k[3]})</small><small>${k[4]}</small></div>${spk(k[3])}</div>`).join('');
+if($('kj'))$('kj').innerHTML=KANJI.map(k=>`<div><button class="dk" data-ink="${k[0]}" data-mute="1" aria-label="Watch ${k[0]} being written">${ink(k[0])}</button><div><strong>${k[1]}</strong><small lang="ja">${k[2]} (${k[3]})</small><small>${k[4]}</small></div>${spk(k[3])}</div>`).join('');
 const ALL=[...LESSONS.flatMap(l=>l.words),...MORE];let hid=false;
 const plain=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').normalize('NFC');
 const vocab=()=>{const f=plain($('find').value.trim()),r=ALL.filter(w=>!f||w.some(x=>plain(x).includes(f)));$('count').textContent=r.length?r.length+(r.length===1?' word':' words'):'No match. Try another spelling.';$('vocab').innerHTML=r.map(w=>`<div class="w"><div><strong lang="ja">${w[0]}</strong><small>${w[1]===w[0]?'':w[1]+' · '}${w[2]}</small>${hid?'<span class="soft">…</span>':w[3]}</div>${spk(w[0]==='何'?'なに':w[0])}</div>`).join('')};
-$('find').oninput=vocab;$('hide').onclick=()=>{hid=!hid;$('hide').setAttribute('aria-pressed',hid);$('hide').textContent=hid?'Show meanings':'Hide meanings';vocab()};
+if($('find')){$('find').oninput=vocab;$('hide').onclick=()=>{hid=!hid;$('hide').setAttribute('aria-pressed',hid);$('hide').textContent=hid?'Show meanings':'Hide meanings';vocab()};vocab()}
 
 
 document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const D=b.dataset;
@@ -149,13 +149,9 @@ document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)r
  else if(b.id==='go'||b.id==='redo'){T={end:Date.now()+12e5,ord:TEST.map(q=>mix(q[2].length)),a:Array(TEST.length).fill(null),fin:false};mock();scrollTo(0,0)}
  else if(b.id==='fin')finish()});
 
-let first=true;
-const route=()=>{const h=location.hash.slice(1)||'home',m=/^(class|lesson)-(\d+)$/.exec(h);let v=h;
- if(m){const c=m[1]==='class'?+m[2]:2+m[2]*3;if(CL[c-1]){v='class';if(P.c!==c||P.s>=CL[c-1].st.length){P.c=c;const f=CL[c-1].st.findIndex((x,i)=>!done(c,i));open(f<0?0:f)}else draw()}}
- if(!$('v-'+v))v='home';document.querySelectorAll('.view').forEach(s=>s.hidden=s.id!=='v-'+v);
- document.querySelectorAll('nav a').forEach(a=>{const on=a.hash==='#'+(v==='class'?'courses':v==='kanji'?'vocabulary':v);on?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current')});
- if(syn)syn.cancel();quiet();if(!first)scrollTo(0,0);first=false};
-addEventListener('hashchange',route);
-const start=d=>{if(d&&d.T)T=d.T;if(d&&d.P&&d.P.v===3)P=d.P;if(d&&d.M)M=d.M;if(d&&d.f)$('find').value=d.f;course();chart(0);mini();vocab();mock();route()};
-start({});
+/* start whatever this page holds */
+course();
+if($('mini'))mini();
+if($('mock'))mock();
+if($('cls')){const c=+$('cls').dataset.c,f=CL[c-1].st.findIndex((x,i)=>!done(c,i));P.c=c;open(f<0?0:f)}
 }

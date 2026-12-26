@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>SkillDojo: learn Japanese from zero to JLPT N5</title>
+<meta name="description" content="Free Japanese classes in plain English. Learn hiragana and katakana with stroke order, then words, sentences and quizzes for JLPT N5.">
+<meta property="og:title" content="SkillDojo: learn Japanese from zero to JLPT N5">
+<meta property="og:description" content="Free Japanese classes in plain English, one step at a time.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#cf3a2b">
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@700;900&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<header><a class="logo" href="/"><i lang="ja">道</i>SkillDojo</a>
+<nav aria-label="Main"><a href="/classes"><svg viewBox="0 0 24 24"><path d="M12 6C9 4 6 4 3 5v14c3-1 6-1 9 1 3-2 6-2 9-1V5c-3-1-6-1-9 1zm0 0v14"/></svg>Classes</a><a href="/hiragana"><svg viewBox="0 0 24 24"><path d="m4 20 1-5L16 4l4 4L9 19zM14 6l4 4"/></svg>Letters</a><a href="/words"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H11l-5 4v-4H4zM8 9h8M8 12h5"/></svg>Words</a><a href="/n5-practice-test"><svg viewBox="0 0 24 24"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l3 2M10 2h4"/></svg>Test</a></nav></header>
+
+<main>
+<section class="view" id="v-home">
+<div class="band hero"><div class="in"><div><h1>Learn Japanese from zero, one class at a time</h1><p>Each class gives you a short list of steps: revise, learn something new, practise it, then take a quiz. Start with the letters and work up to JLPT N5.</p><a class="btn go" id="cta" href="/class-1">Start class 1</a><p class="soft" style="margin:14px 0 0;font-size:16px">Free, and you don’t need an account.</p></div><div class="dn" id="mini" aria-live="polite"></div></div></div>
+<div class="band" style="padding-top:0"><div class="in"><h2>How a lesson works</h2><p>Every lesson is split over three classes, so you see everything more than once.</p><ol class="flow">
+<li class="up"><svg viewBox="0 0 24 24"><path d="M4 12a8 8 0 1 0 2.5-5.8M4 4v4h4"/></svg><h3>Revise</h3><p>A quick quiz on what you learned last time.</p></li><li class="up"><svg viewBox="0 0 24 24"><path d="M12 6C9 4 6 4 3 5v14c3-1 6-1 9 1 3-2 6-2 9-1V5c-3-1-6-1-9 1zm0 0v14"/></svg><h3>Learn</h3><p>New words first, then the sentences that use them.</p></li><li class="up"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H11l-5 4v-4H4z"/></svg><h3>Practise</h3><p>Say sentences yourself and check your answer.</p></li><li class="up"><svg viewBox="0 0 24 24"><path d="m5 13 4 4L19 7"/></svg><h3>Quiz</h3><p>Get 70% to pass. Questions you miss come back.</p></li></ol></div></div>
+<div class="band stop"><div class="in"><div><h2>Finished all three lessons?</h2><p>Take the 20-minute N5 practice test and see where you stand.</p></div><a class="btn" href="/n5-practice-test">Open the test</a></div></div>
+</section>
+
+<section class="view band" id="v-courses" hidden><div class="nar"><div class="ch"><div class="lv">N5<small>JLPT</small></div><div><h1>Japanese from zero</h1></div></div><p>Letters first, then lessons 1 to 3. <span id="cstat"></span></p><a class="btn go" id="cta2" href="/class-1" style="width:100%">Start class 1</a><div class="seg"><button id="mc" aria-pressed="true">Class by class</button><button id="ml" aria-pressed="false">By lesson</button></div><div id="clist"></div><details class="dn" style="margin-top:10px"><summary>Lessons 4 to 25, still being written</summary><ol class="les" start="4" id="later"></ol></details></div></section>
+
+<section class="view band" id="v-class" hidden><div class="nar" id="cls"></div></section>
+
+<section class="view band" id="v-kana" hidden><div class="in"><h1>Letters</h1><p>Tap a letter to hear it and watch it being written. To learn them in order, with quizzes, take <a href="/class-1">classes 1 to 4</a>.</p><div class="seg" style="max-width:420px"><button id="hira" aria-pressed="true">Hiragana</button><button id="kata" aria-pressed="false">Katakana</button></div><div id="kbox"></div></div></section>
+
+<section class="view" id="v-mock-test" hidden><div id="mock"></div></section>
+<section class="view band" id="v-vocabulary" hidden><div class="in"><h1>Words</h1><p>Look up a word in English, Japanese or romaji. Hide the meanings when you want to test yourself. For single characters, see the <a href="/kanji">first 24 kanji</a>.</p><div class="row" style="margin-bottom:16px"><input id="find" type="search" aria-label="Search words" placeholder="water, みず or mizu"><button id="hide" aria-pressed="false">Hide meanings</button></div><p id="count" class="soft" aria-live="polite"></p><div class="words" id="vocab"></div></div></section>
+<section class="view band" id="v-kanji" hidden><div class="in"><h1>Your first 24 kanji</h1><p>Come here after lesson 3. Tap a kanji to watch it being written, and learn it inside the word beside it.</p><div class="kj" id="kj"></div></div></section>
+<section class="view band" id="v-live-classes" hidden><div class="in"><h1>Live classes</h1><p>Small online groups with a teacher, for people who want to practise speaking. No group is open right now. When one is, you’ll find the dates, teacher and fee on this page.</p><p>Until then, finish lesson 1 and practise its conversation out loud.</p><a class="btn go" href="/class-5">Open lesson 1</a></div></section>
+<section class="view band" id="v-japan-guide" hidden><div class="in"><h1>Studying or working in Japan</h1><p>Most people who move to Japan to study or work take one of these three routes. The Japanese you need depends on the route.</p>
+<div class="route"><h3>Student</h3><p>You enrol at a language school, college or university, and the school helps with the paperwork. Many language schools ask for proof of basic Japanese, often around N5.</p></div>
+<div class="route"><h3>Specified Skilled Worker</h3><p>Covers fields with staff shortages, such as care work, food service and farming. You normally need a skills test, plus either JLPT N4 or the JFT-Basic test.</p></div>
+<div class="route"><h3>Professional job</h3><p>For engineers, IT staff, translators and other specialists. A related degree or work experience matters most. Many employers ask for N2, though some IT teams work in English.</p></div>
+<h2 style="margin-top:28px">Check the official sites before you pay anyone</h2><p>Visa rules and test dates change. Confirm them here first.</p><ul><li><a href="https://www.isa.go.jp/en/">Immigration Services Agency of Japan</a></li><li><a href="https://www.jlpt.jp/e/">JLPT official site</a></li><li><a href="https://www.jpf.go.jp/jft-basic/e/">JFT-Basic official site</a></li></ul></div></section>
+</main>
+
+<footer class="band"><div class="in"><a class="logo" href="/" style="display:inline-flex"><i lang="ja" style="color:#fff">道</i>SkillDojo</a><p>Your progress is saved on this device. We use Google Analytics to count visits.</p><a href="/kanji">Kanji</a><a href="/live-classes">Live classes</a><a href="/japan-guide">Japan guide</a><a href="/privacy">Privacy</a><small>Stroke order data from <a href="https://kanjivg.tagaini.net">KanjiVG</a> by Ulrich Apel, used under <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>.</small></div></footer>
+<div id="toast" role="status" hidden></div>
+
+<script src="/js/strokes.js"></script>
+<script src="/js/content.js"></script>
+<script src="/js/app.js"></script>
+<script src="/js/analytics.js"></script>
+</body>
+</html>
