@@ -18,17 +18,17 @@
       "permanent": true
     },
     {
-      "source": "/hiragana/:p+",
+      "source": "/hiragana/(.+)",
       "destination": "/hiragana",
       "permanent": true
     },
     {
-      "source": "/katakana/:p+",
+      "source": "/katakana/(.+)",
       "destination": "/katakana",
       "permanent": true
     },
     {
-      "source": "/vocab/:p+",
+      "source": "/vocab/(.+)",
       "destination": "/words",
       "permanent": true
     },
@@ -38,7 +38,7 @@
       "permanent": true
     },
     {
-      "source": "/vocabulary/:p+",
+      "source": "/vocabulary/(.+)",
       "destination": "/words",
       "permanent": true
     },
@@ -53,7 +53,7 @@
       "permanent": true
     },
     {
-      "source": "/grammar/:p+",
+      "source": "/grammar/(.+)",
       "destination": "/classes",
       "permanent": true
     },
@@ -63,12 +63,12 @@
       "permanent": true
     },
     {
-      "source": "/conversation/:p+",
+      "source": "/conversation/(.+)",
       "destination": "/classes",
       "permanent": true
     },
     {
-      "source": "/courses/:p+",
+      "source": "/courses/(.+)",
       "destination": "/classes",
       "permanent": true
     },
@@ -78,7 +78,7 @@
       "permanent": true
     },
     {
-      "source": "/learn/:p+",
+      "source": "/learn/(.+)",
       "destination": "/classes",
       "permanent": true
     },
@@ -93,7 +93,7 @@
       "permanent": true
     },
     {
-      "source": "/quiz/:p+",
+      "source": "/quiz/(.+)",
       "destination": "/n5-practice-test",
       "permanent": true
     },
