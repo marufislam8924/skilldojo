@@ -7,6 +7,10 @@ const { LESSONS, TOPICS, MORE, KANJI, RX, EX, TEST } = new Function(read('public
 const app = read('public/js/app.js');
 const { RO, HI, KA, MARK, SMALL, CL } = new Function('LESSONS', 'PR', app.slice(app.indexOf('const RO='), app.indexOf('const HOW=')) + ';return {RO,HI,KA,MARK,SMALL,CL}')(LESSONS);
 const T = read('src/template.html');
+// Memory tips: src/tips.txt → public/js/tips.js
+const TIPS = Object.fromEntries(read('src/tips.txt').split('\n').filter(l => l && l[0] !== '#').map(l => { const [w, cue, s, sc] = l.split('|'); return [w, [cue, s, sc]]; }));
+fs.writeFileSync(new URL('public/js/tips.js', import.meta.url), '/* made from src/tips.txt by build.mjs */\nconst TIPS=' + JSON.stringify(TIPS) + ';\n');
+const tipText = w => TIPS[w] ? TIPS[w][1].replace(/\*([^*]+)\*/g, '<b>$1</b>') : '';
 const attr = s => s.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;');
 const section = id => { const a = T.indexOf(`<section class="view`, T.lastIndexOf('\n', T.indexOf(`id="v-${id}"`))); return T.slice(a, T.indexOf('</section>', a) + 10); };
 const fill = (html, id, inner) => { const re = new RegExp(`(<(\\w+)[^>]*id="${id}"[^>]*>)(</\\2>)`); if (!re.test(html)) throw Error('no #' + id); return html.replace(re, (m, a, t, z) => a + inner + z); };
@@ -53,8 +57,8 @@ for (const [k, path, A, name, other] of [[0, '/hiragana', HI, 'Hiragana', 'Katak
       .replace('<div id="kbox"></div>', `<div id="kbox" data-k="${k}">${grid(A, 0, 50)}</div>`) + G.kana(k, twos(k ? MARK.map(toKata) : MARK), twos(k ? SMALL.map(toKata) : SMALL)), '/hiragana');
 
 const ALL = [...LESSONS.flatMap(l => l.words), ...MORE];
-add('/words', `JLPT N5 word list: ${ALL.length} beginner Japanese words | SkillDojo`, `${ALL.length} beginner Japanese words with kana, romaji, English and audio. Search the list or hide the meanings to test yourself.`,
-  fill(section('vocabulary').replace('<h1>Words</h1>', '<h1>Beginner Japanese words</h1>'), 'vocab', ALL.map(w => `<div class="w"><div><strong lang="ja">${w[0]}</strong><small>${kanaOf(w)}</small>${w[3]}</div></div>`).join('')) + G.words, '/words');
+add('/words', `JLPT N5 vocabulary: ${ALL.length} words with memory tips | SkillDojo`, `${ALL.length} beginner Japanese words with audio, and an animated memory tip for each one. Search the list or hide the meanings to test yourself.`,
+  fill(section('vocabulary').replace('<h1>Words</h1>', '<h1>Beginner Japanese words</h1>'), 'vocab', ALL.map(w => `<div class="w"><div><strong lang="ja">${w[0]}</strong><small>${kanaOf(w)}</small>${w[3]}<details class="tipd"><summary>Memory tip</summary><p>${tipText(w[0])}</p></details></div></div>`).join('')) + G.words, '/words');
 add('/kanji', 'First 24 kanji for beginners, with stroke order | SkillDojo', 'Your first 24 kanji: numbers, days and everyday words. Watch each one being written and learn it inside a real word.',
   fill(section('kanji'), 'kj', KANJI.map(k => `<div><b class="huge" lang="ja">${k[0]}</b><div><strong>${k[1]}</strong><small lang="ja">${k[2]} (${k[3]})</small><small>${k[4]}</small></div></div>`).join('')) + G.kanji, '/words');
 add('/n5-practice-test', 'Free JLPT N5 practice test with answers | SkillDojo', 'Take a free 20-question JLPT N5 practice test: vocabulary, grammar, reading and listening, with every answer explained.',
@@ -102,7 +106,8 @@ ${nf ? '<meta name="robots" content="noindex">' : `<link rel="canonical" href="$
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 ${nf ? '' : ld(p)}${p.extra ? p.extra + '\n' : ''}`).replace(p.nav ? `<a href="${p.nav}">` : /$^/, `<a href="${p.nav}" aria-current="page">`);
-    const out = head + '<main>\n' + p.main + '\n' + foot;
+    if (/^\/(words|review|class-\d+)$/.test(p.path)) p.tips = 1;
+  const out = head + '<main>\n' + p.main + '\n' + (p.tips ? foot.replace('<script defer src="/js/app.js">', '<script defer src="/js/tips.js"></script>\n<script defer src="/js/app.js">') : foot);
   const signin = !FB ? out : out.replace('</nav></header>', '</nav><a id="acc" href="/account">Sign in</a></header>').replace('</body>', `<script>window.FIREBASE=${JSON.stringify(FB)};if(${p.path === '/account'}||localStorage.getItem('skilldojo-in'))addEventListener('DOMContentLoaded',()=>{const s=document.createElement('script');s.src='/js/account.js';document.body.append(s)})</script>\n</body>`);
   fs.writeFileSync(new URL('public' + (p.path === '/' ? '/index' : p.path) + '.html', import.meta.url), signin);
 }
