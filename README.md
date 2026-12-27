@@ -31,7 +31,7 @@ npx serve public
 
 Every Japanese text on the site has an MP3 in `public/audio/`. `public/js/audio.js` maps the text to its file name. To use your own voice, replace the MP3 and keep its name. For new text, add the MP3 and a line in `audio.js`. If a text has no file, the visitor’s device voice reads it.
 
-The current clips were made with [Kokoro](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0) and checked with two speech recognisers.
+Files that start with `m-` are SkillDojo’s own recordings. The other clips were made with [Kokoro](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0) and checked with two speech recognisers.
 
 ## Add a lesson
 
