@@ -21,7 +21,8 @@ npx serve public
 | `public/pics/` | Pictures for the animations, from Fluent Emoji (MIT) |
 | `build.mjs` | Writes the pages and sitemap into `public/` |
 | `public/css/style.css` | All styles, light and dark |
-| `public/js/content.js` | Lessons, words, quizzes, practice and the N5 test |
+| `public/js/lessons.js` | Lessons 1 to 5: vocabulary, grammar and practice |
+| `public/js/content.js` | Word list, kanji, listening and the N5 test |
 | `public/js/strokes.js` | Stroke order for kana and 24 kanji |
 | `public/js/app.js` | Classes, quizzes, daily review, listening, audio and progress |
 | `public/audio/` | Recorded audio |
@@ -34,7 +35,7 @@ The current clips were made with [Kokoro](https://huggingface.co/hexgrad/Kokoro-
 
 ## Add a lesson
 
-In `public/js/content.js`, add one entry to each of `LESSONS`, `RX`, `EX` and `PR`, in the same order. The three classes for that lesson are created when you run `node build.mjs`. Commit the pages it writes.
+Add an entry to `LESSONS` in `public/js/lessons.js`. The comment at the top explains each field. New words also need a line in `src/tips.txt`. Then run `node build.mjs` and commit the pages it writes.
 
 ## Deploy
 
@@ -42,7 +43,7 @@ Import the repository in Vercel and choose "Other" as the framework. `vercel.jso
 
 ## Progress
 
-Progress is kept in the visitor's browser (`localStorage`, key `skilldojo`). There are no accounts yet.
+Progress is kept in the visitor's browser (`localStorage`, key `skilldojo`). If a visitor signs in with Google, it also syncs to their account.
 
 ## Credits
 

@@ -3,9 +3,9 @@ import fs from 'node:fs';
 import * as G from './src/guides.mjs';
 const SITE = 'https://www.skilldojojp.com';
 const read = f => fs.readFileSync(new URL(f, import.meta.url), 'utf8');
-const { LESSONS, TOPICS, MORE, KANJI, RX, EX, TEST } = new Function(read('public/js/content.js') + ';return {LESSONS,TOPICS,MORE,KANJI,RX,EX,TEST}')();
+const { LESSONS, TOPICS, MORE, KANJI, TEST } = new Function(read('public/js/lessons.js') + read('public/js/content.js') + ';return {LESSONS,TOPICS,MORE,KANJI,TEST}')();
 const app = read('public/js/app.js');
-const { RO, HI, KA, MARK, SMALL, CL } = new Function('LESSONS', 'PR', app.slice(app.indexOf('const RO='), app.indexOf('const HOW=')) + ';return {RO,HI,KA,MARK,SMALL,CL}')(LESSONS);
+const { RO, HI, KA, MARK, SMALL, CL } = new Function(app.slice(app.indexOf('const RO='), app.indexOf('const HOW=')) + ';return {RO,HI,KA,MARK,SMALL,CL}')();
 const T = read('src/template.html');
 // Memory tips: src/tips.txt → public/js/tips.js
 const TIPS = Object.fromEntries(read('src/tips.txt').split('\n').filter(l => l && l[0] !== '#').map(l => { const [w, cue, s, sc] = l.split('|'); return [w, [cue, s, sc]]; }));
@@ -29,24 +29,35 @@ const kanaOf = w => (w[1] === w[0] ? '' : w[1] + ' · ') + w[2];
 
 // The written-out contents of a class: a reference for learners, and text that search engines can read.
 const notes = c => CL[c - 1].st.map(x => {
-  const L = LESSONS[x.l];
   if (x.y === 'letters') return `<h3>${x.k ? 'Katakana' : 'Hiragana'} in this class</h3>` + grid(x.k ? KA : HI, x.a, x.b);
   if (x.y === 'marks') return `<h3>${x.n}</h3>` + twos(x.s ? SMALL : MARK);
-  if (x.y === 'words') return '<h3>Words and examples</h3>' + list(L.words.map((w, i) => [w[0], kanaOf(w), `${w[3]}. <span lang="ja">${EX[x.l][i][0]}</span> ${EX[x.l][i][2]}`]));
-  if (x.y === 'gram') return '<h3>Sentence patterns</h3>' + L.gram.map((g, i) => `<p><b lang="ja">${g[0]}</b><br>${g[1]}<br><span lang="ja">${g[2]}</span> <span class="soft">${RX[x.l].g[i][1]}</span> ${g[3]}</p>`).join('');
-  if (x.y === 'talk') return '<h3>The conversation</h3>' + list(L.talk.map((t, i) => [t[0], RX[x.l].t[i], t[1]]));
-  if (x.y === 'say') return `<h3>What you practise</h3><p>${L.goal} You say five sentences aloud, put three sentences in order and finish with a quiz on the whole lesson.</p>`;
   return '';
 }).join('');
 
-const WORD = Object.fromEntries([...LESSONS.flatMap(l => l.words), ...MORE].map(w => [w[0], w]));
+// Grammar sentences are stored in coloured pieces: “t 私 watashi/p は wa/…”
+const bits = e => e.split('/').map(x => x.split(' '));
+const jpOf = e => bits(e).map((x, i, a) => x[1] + (i === 0 && a[1][0] !== 'p' && /^(今|今日|毎日|昨日|明日|来週|日曜日)$/.test(x[1]) ? '、' : '')).join('') + '。';
+const roOf = e => bits(e).map(x => x[2].replace(/~/g, ' ')).join(' ');
+const lessonNotes = L => '<h3>Words and examples</h3>' + list(L.words.map((w, i) => [w[0], kanaOf(w), `${w[3]}. <span lang="ja">${L.ex[i][0]}</span> ${L.ex[i][2]}`]))
+  + '<h3>Grammar</h3>' + L.gram.map(g => `<p><b lang="ja">${g.n}</b> <span class="soft">${g.r}</span><br>${g.rule}</p>` + list(g.ex.map(x => [jpOf(x[0]), roOf(x[0]), x[1]]))).join('')
+  + '<h3>Conversation</h3>' + list(L.talk);
+
+const ALL = (() => { const M = Object.fromEntries(MORE.map(w => [w[0], w])), seen = new Set(); return [...LESSONS.flatMap(l => l.words).map(w => M[w[0]] || w), ...MORE].filter(w => !seen.has(w[0]) && seen.add(w[0])); })();
+const WORD = Object.fromEntries(ALL.map(w => [w[0], w]));
 const setCard = ([slug, title, w, pics]) => `<a class="up mcard" href="/micro/${slug}" data-mc="${slug}"><span class="mp">${pics.map(x => `<img src="/pics/${x}.svg" alt="" width="52" height="52" loading="lazy">`).join('')}</span><b>${title}</b><span class="soft">${w.map(x => WORD[x][2].split(' /')[0]).join(', ')}</span></a>`;
 const pages = [];
 const add = (path, title, desc, main, nav = '', extra = '') => pages.push({ path, title, desc, main: main.replace(' hidden>', '>'), nav, extra });
 
 add('/', 'SkillDojo: learn Japanese from zero to JLPT N5', 'Free Japanese classes in plain English. Learn hiragana and katakana with stroke order, then words, sentences and quizzes for JLPT N5.', section('home').replace('<!--sets-->', SETS.slice(0, 4).map(setCard).join('')).replace('<!--nsets-->', SETS.length) + G.home, '', '<script src="/js/oldlinks.js"></script>');
-add('/classes', 'Free Japanese classes for beginners (JLPT N5) | SkillDojo', 'Thirteen free Japanese classes in order: hiragana, katakana, then your first words, sentences and conversations. No account needed.',
-  fill(fill(section('courses'), 'clist', `<ol class="tl">${CL.map((x, i) => `<li><i>${i + 1}</i><a class="up" href="/class-${i + 1}"><span><em>Class ${i + 1}</em><b>${x.t}</b><span class="soft">${x.sub || ''}</span></span></a></li>`).join('')}</ol>`), 'later', TOPICS.slice(LESSONS.length).map(t => `<li>${t}</li>`).join('')), '/classes');
+const NUM = ['zero', 'one', 'two', 'three', 'four', 'five'][LESSONS.length];
+add('/classes', 'Free Japanese lessons for beginners (JLPT N5) | SkillDojo', `Free Japanese lessons in order: hiragana and katakana first, then ${NUM} JLPT N5 lessons with vocabulary, grammar and practice. No account needed.`,
+  fill(fill(section('courses'), 'clist', `<h2>First, the letters</h2><div class="cg">${CL.map((x, i) => `<a class="up cc" href="/class-${i + 1}" data-cl="${i + 1}"><i lang="ja">${['あ', 'は', 'が', 'ア'][i]}</i><span><em>Class ${i + 1}</em><b>${x.t}</b></span></a>`).join('')}</div><h2>Then the N5 lessons</h2><p>Each one has three sections: vocabulary, grammar and practice. Pass the practice with 70% to finish the lesson.</p><div class="lg">${LESSONS.map((L, i) => `<a class="up lc" href="/lesson-${i + 1}" data-ls="${i + 1}"><i>${i + 1}</i><span><em>Lesson ${i + 1}</em><b>${L.t}</b><span class="soft">${L.goal}</span><span class="lp"><i></i><i></i><i></i></span></span></a>`).join('')}</div>`), 'later', TOPICS.slice(LESSONS.length).map(t => `<li>${t}</li>`).join('')).replace('start="4"', `start="${LESSONS.length + 1}"`), '/classes');
+
+LESSONS.forEach((L, i) => {
+  const n = i + 1;
+  add('/lesson-' + n, `Lesson ${n}: ${L.t} in Japanese (JLPT N5) | SkillDojo`, `${L.goal} ${L.words.length} words with memory tricks, 4 grammar patterns and N5-style practice, with audio.`,
+    `<section class="view lesson"><div class="lhero" id="lhero"><div class="nar"><i class="wm" aria-hidden="true">${n}</i><p class="lk"><a href="/classes">All lessons</a> <span>JLPT N5</span></p><h1><small>Lesson ${n}</small>${L.t}</h1><p>${L.goal}</p><ul>${L.can.map(x => `<li>${x}</li>`).join('')}</ul></div></div><div class="nar lbody"><div id="les" data-n="${n}"><p>Loading the lesson…</p></div><details class="dn notes"><summary>Lesson notes</summary>${lessonNotes(L)}</details><div class="nx">${i ? `<a class="btn" href="/lesson-${i}">Lesson ${i}</a>` : '<a class="btn" href="/class-4">Class 4</a>'}${n < LESSONS.length ? `<a class="btn" href="/lesson-${n + 1}">Lesson ${n + 1}</a>` : '<a class="btn" href="/n5-practice-test">Practice test</a>'}</div></div></section>`, '/classes');
+});
 
 add('/micro', `Learn 5 Japanese words in 2 minutes: ${SETS.length} micro lessons | SkillDojo`, `Short on time? Learn five beginner Japanese words in two minutes with pictures, memory tips and audio. ${SETS.length} free sets, no account needed.`,
   `<section class="view band"><div class="in"><h1>Five words, two minutes</h1><p>Pick a set. You see each word as a small moving scene with a sentence that helps you remember it, then play a quick game. The words go into your <a href="/review">daily review</a>, so you don’t lose them.</p><p class="soft" id="mstat"></p><div class="mgrid">${SETS.map(setCard).join('')}</div></div></section>`, '/micro');
@@ -56,12 +67,10 @@ add('/credits', 'Credits | SkillDojo', 'The free resources SkillDojo is built wi
 
 const D = ['Learn the first 25 hiragana, あ to の, with stroke order and sound. Then take a 10-question quiz.', 'Learn the last 21 hiragana, は to ん, with stroke order and sound, and finish the hiragana chart.', 'Learn how small marks turn か into が, and how small ゃ, ゅ and ょ make sounds like きゃ.', 'Learn all 46 katakana with stroke order and sound, then test yourself with a quiz.'];
 CL.forEach((x, i) => {
-  const c = i + 1, L = x.g && LESSONS[x.g - 1], k = (c - 5) % 3;
-  const what = L ? [`${L.words.length} beginner words with kana, romaji and examples`, `${L.gram.length} sentence patterns explained in plain English, plus a short conversation`, 'speaking practice, sentence building and a lesson quiz'][k] : '';
-  const title = L ? `${x.sub}: Japanese ${['words', 'sentences', 'practice'][k]} (N5 class ${c})` : ['Hiragana part 1: あ to の', 'Hiragana part 2: は to ん', 'Dakuten and small ゃ ゅ ょ', 'Katakana for beginners'][i] + ` (class ${c})`;
+  const c = i + 1, title = ['Hiragana part 1: あ to の', 'Hiragana part 2: は to ん', 'Dakuten and small ゃ ゅ ょ', 'Katakana for beginners'][i] + ` (class ${c})`;
   const main = section('class').replace('id="cls">', `id="cls" data-c="${c}"><h1>Class ${c} <span class="ht"><span class="tag">${x.t}</span></span></h1>`)
-    .replace('</section>', `<div class="nar"><details class="dn notes"><summary>Notes for this class</summary>${notes(c)}</details><div class="nx">${c > 1 ? `<a class="btn" href="/class-${c - 1}">Class ${c - 1}</a>` : '<span></span>'}${c < CL.length ? `<a class="btn" href="/class-${c + 1}">Class ${c + 1}</a>` : '<a class="btn" href="/n5-practice-test">Practice test</a>'}</div></div></section>`);
-  add('/class-' + c, title + ' | SkillDojo', L ? `${L.goal} Free class with ${what}.` : D[i], main, '/classes');
+    .replace('</section>', `<div class="nar"><details class="dn notes"><summary>Notes for this class</summary>${notes(c)}</details><div class="nx">${c > 1 ? `<a class="btn" href="/class-${c - 1}">Class ${c - 1}</a>` : '<span></span>'}${c < CL.length ? `<a class="btn" href="/class-${c + 1}">Class ${c + 1}</a>` : '<a class="btn" href="/lesson-1">Lesson 1</a>'}</div></div></section>`);
+  add('/class-' + c, title + ' | SkillDojo', D[i], main, '/classes');
 });
 
 for (const [k, path, A, name, other] of [[0, '/hiragana', HI, 'Hiragana', 'Katakana'], [1, '/katakana', KA, 'Katakana', 'Hiragana']])
@@ -70,7 +79,6 @@ for (const [k, path, A, name, other] of [[0, '/hiragana', HI, 'Hiragana', 'Katak
       .replace(/<div class="seg"[\s\S]*?<\/div>/, `<div class="seg" style="max-width:420px"><a href="/hiragana"${k ? '' : ' aria-current="page"'}>Hiragana</a><a href="/katakana"${k ? ' aria-current="page"' : ''}>Katakana</a></div>`)
       .replace('<div id="kbox"></div>', `<div id="kbox" data-k="${k}">${grid(A, 0, 50)}</div>`) + G.kana(k, twos(k ? MARK.map(toKata) : MARK), twos(k ? SMALL.map(toKata) : SMALL)), '/hiragana');
 
-const ALL = [...LESSONS.flatMap(l => l.words), ...MORE];
 add('/words', `JLPT N5 vocabulary: ${ALL.length} words with memory tips | SkillDojo`, `${ALL.length} beginner Japanese words with audio, and an animated memory tip for each one. Search the list or hide the meanings to test yourself.`,
   fill(section('vocabulary').replace('<h1>Words</h1>', '<h1>Beginner Japanese words</h1>'), 'vocab', ALL.map(w => `<div class="w"><div><strong lang="ja">${w[0]}</strong><small>${kanaOf(w)}</small>${w[3]}<details class="tipd"><summary>Memory tip</summary><p>${tipText(w[0])}</p></details></div></div>`).join('')) + G.words, '/words');
 add('/kanji', 'First 24 kanji for beginners, with stroke order | SkillDojo', 'Your first 24 kanji: numbers, days and everyday words. Watch each one being written and learn it inside a real word.',
@@ -98,12 +106,13 @@ const [head0, rest] = T.split('<main>'), foot = rest.slice(rest.indexOf('</main>
 // Structured data: tells search engines what each page is.
 const org = { '@type': 'EducationalOrganization', '@id': SITE + '/#org', name: 'SkillDojo', url: SITE + '/', logo: SITE + '/icon-512.png', sameAs: ['https://www.youtube.com/@skilldojo-b2t'] };
 const ld = p => {
-  const g = [], c = +(/^\/class-(\d+)$/.exec(p.path) || [])[1], url = SITE + p.path, crumbs = [['Home', '/']];
+  const g = [], c = +(/^\/class-(\d+)$/.exec(p.path) || [])[1], n = +(/^\/lesson-(\d+)$/.exec(p.path) || [])[1], url = SITE + p.path, crumbs = [['Home', '/']];
   if (p.path === '/') g.push({ '@type': 'WebSite', '@id': SITE + '/#site', name: 'SkillDojo', alternateName: 'SkillDojo Japanese', url: SITE + '/', inLanguage: 'en', publisher: { '@id': org['@id'] } }, org);
-  if (p.path === '/classes') g.push({ '@type': 'Course', name: 'Japanese from zero (JLPT N5)', description: p.desc, url, inLanguage: 'en', isAccessibleForFree: true, educationalLevel: 'Beginner', provider: org, offers: { '@type': 'Offer', price: 0, priceCurrency: 'USD', category: 'Free' }, hasCourseInstance: { '@type': 'CourseInstance', courseMode: 'Online', courseWorkload: 'PT' + CL.reduce((a, x) => a + x.st.reduce((b, y) => b + y.m, 0), 0) + 'M' } });
+  if (p.path === '/classes') g.push({ '@type': 'Course', name: 'Japanese from zero (JLPT N5)', description: p.desc, url, inLanguage: 'en', isAccessibleForFree: true, educationalLevel: 'Beginner', provider: org, offers: { '@type': 'Offer', price: 0, priceCurrency: 'USD', category: 'Free' }, hasCourseInstance: { '@type': 'CourseInstance', courseMode: 'Online', courseWorkload: 'PT' + (CL.reduce((a, x) => a + x.st.reduce((b, y) => b + y.m, 0), 0) + LESSONS.length * 26) + 'M' } });
   if (c) { crumbs.push(['Classes', '/classes']); g.push({ '@type': 'LearningResource', name: `Class ${c}: ${CL[c - 1].t}`, description: p.desc, url, inLanguage: 'en', teaches: CL[c - 1].sub || CL[c - 1].t, educationalLevel: 'Beginner', learningResourceType: 'Lesson', isAccessibleForFree: true, timeRequired: 'PT' + CL[c - 1].st.reduce((b, y) => b + y.m, 0) + 'M', provider: org }); }
+  if (n) { crumbs.push(['Classes', '/classes']); g.push({ '@type': 'LearningResource', name: `Lesson ${n}: ${LESSONS[n - 1].t}`, description: p.desc, url, inLanguage: 'en', teaches: LESSONS[n - 1].goal, educationalLevel: 'Beginner', learningResourceType: 'Lesson', isAccessibleForFree: true, timeRequired: 'PT26M', provider: org }); }
   if (p.path.startsWith('/micro/')) crumbs.push(['Micro course', '/micro']);
-  if (p.path !== '/') { crumbs.push([c ? 'Class ' + c : p.title.split(/ \||:/)[0], p.path]); g.push({ '@type': 'BreadcrumbList', itemListElement: crumbs.map(([name, x], i) => ({ '@type': 'ListItem', position: i + 1, name, item: SITE + x })) }); }
+  if (p.path !== '/') { crumbs.push([c ? 'Class ' + c : n ? 'Lesson ' + n : p.title.split(/ \||:/)[0], p.path]); g.push({ '@type': 'BreadcrumbList', itemListElement: crumbs.map(([name, x], i) => ({ '@type': 'ListItem', position: i + 1, name, item: SITE + x })) }); }
   return `<script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@graph': g }).replace(/</g, '\\u003c')}</script>\n`;
 };
 for (const p of pages) {
@@ -121,7 +130,7 @@ ${nf ? '<meta name="robots" content="noindex">' : `<link rel="canonical" href="$
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 ${nf ? '' : ld(p)}${p.extra ? p.extra + '\n' : ''}`).replace(p.nav ? `<a href="${p.nav}">` : /$^/, `<a href="${p.nav}" aria-current="page">`);
-    if (/^\/(words|review|class-\d+|micro\/.+)$/.test(p.path)) p.tips = 1;
+    if (/^\/(words|review|lesson-\d+|micro\/.+)$/.test(p.path)) p.tips = 1;
   const out = head + '<main>\n' + p.main + '\n' + (p.tips ? foot.replace('<script defer src="/js/app.js">', '<script defer src="/js/tips.js"></script>\n<script defer src="/js/app.js">') : foot);
   const signin = !FB ? out : out.replace('</nav></header>', '</nav><a id="acc" href="/account">Sign in</a></header>').replace('</body>', `<script>window.FIREBASE=${JSON.stringify(FB)};if(${p.path === '/account'}||localStorage.getItem('skilldojo-in'))addEventListener('DOMContentLoaded',()=>{const s=document.createElement('script');s.src='/js/account.js';document.body.append(s)})</script>\n</body>`);
   if (p.path.lastIndexOf('/') > 0) fs.mkdirSync(new URL('public' + p.path.slice(0, p.path.lastIndexOf('/')), import.meta.url), { recursive: true });

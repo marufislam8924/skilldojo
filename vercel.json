@@ -101,6 +101,51 @@
       "source": "/privacy-policy",
       "destination": "/privacy",
       "permanent": true
+    },
+    {
+      "source": "/class-5",
+      "destination": "/lesson-1",
+      "permanent": true
+    },
+    {
+      "source": "/class-6",
+      "destination": "/lesson-1",
+      "permanent": true
+    },
+    {
+      "source": "/class-7",
+      "destination": "/lesson-1",
+      "permanent": true
+    },
+    {
+      "source": "/class-8",
+      "destination": "/lesson-2",
+      "permanent": true
+    },
+    {
+      "source": "/class-9",
+      "destination": "/lesson-2",
+      "permanent": true
+    },
+    {
+      "source": "/class-10",
+      "destination": "/lesson-2",
+      "permanent": true
+    },
+    {
+      "source": "/class-11",
+      "destination": "/lesson-3",
+      "permanent": true
+    },
+    {
+      "source": "/class-12",
+      "destination": "/lesson-3",
+      "permanent": true
+    },
+    {
+      "source": "/class-13",
+      "destination": "/lesson-3",
+      "permanent": true
     }
   ],
   "headers": [

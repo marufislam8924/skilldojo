@@ -11,6 +11,7 @@ export const merge = (a, b) => {
   m.cl = {}; for (const c of new Set([...Object.keys(a.cl || {}), ...Object.keys(b.cl || {})])) { const x = (a.cl || {})[c] || [], y = (b.cl || {})[c] || []; m.cl[c] = Array.from({ length: Math.max(x.length, y.length) }, (_, i) => x[i] || y[i] ? 1 : 0); }
   m.r = { ...(b.r || {}) }; for (const [k, v] of Object.entries(a.r || {})) if (!m.r[k] || (v[2] || 0) >= (m.r[k][2] || 0)) m.r[k] = v;
   m.days = [...new Set([...(a.days || []), ...(b.days || [])])].sort((x, y) => x - y);
+  m.ls = {}; for (const l of new Set([...Object.keys(a.ls || {}), ...Object.keys(b.ls || {})])) m.ls[l] = [0, 1, 2].map(i => Math.max(((a.ls || {})[l] || [])[i] || 0, ((b.ls || {})[l] || [])[i] || 0));
   m.mc = { ...(b.mc || {}) }; for (const [k, v] of Object.entries(a.mc || {})) m.mc[k] = Math.max(v, m.mc[k] ?? 0);
   for (const k of ['best', 'hear']) { const v = Math.max(a[k] ?? -1, b[k] ?? -1); if (v >= 0) m[k] = v; }
   if (a.nw && b.nw) m.nw = a.nw[0] === b.nw[0] ? [a.nw[0], Math.max(a.nw[1], b.nw[1])] : a.nw[0] > b.nw[0] ? a.nw : b.nw;

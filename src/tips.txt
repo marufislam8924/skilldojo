@@ -212,3 +212,14 @@
 便利|Ben, re(mote)|*Ben* has a *re*mote for everything. How convenient!|man:bob television:shake
 好き|ski|Say “s’ki”. I like to *ski*!|skier:run red-heart:pulse
 きれい|key, ray|A *key* in a *ray* of light. How pretty.|key:spin sparkles:pulse
+何時|Nan, gee|“*Nan*! *Gee*, what time is it?”|old-woman:bob alarm-clock:shake
+時|gee|“*Gee*, is it three o’clock already?”|astonished-face:shake three-oclock:pulse
+半|han(d)|The clock’s *han*d points straight down at half past.|backhand-index-pointing-down:bob six-thirty:pulse
+起きます|oh, key, mas(ter)|“*Oh*! The *key*, *mas*ter! It’s time to get up.”|key:shake person-in-bed:hop
+寝ます|neigh, mas(sive)|The horse says “*neigh*” and goes to sleep in a *mas*sive bed.|horse:breathe sleeping-face:breathe zzz:float
+働きます|hat, a rack, ee, mas(k)|*Hat* on *a rack*, *ee*, *mas*k on. Now you’re ready to work.|top-hat:drop construction-worker:bob
+勉強します|Ben, Kyo(to), she, mas(ters)|*Ben* goes to *Kyo*to to study, and *she mas*ters it first.|man-student:bob woman-student:hop
+行きます|icky mas(s)|“What an *icky mas*s! I’m going.”|nauseated-face:shake person-running-facing-right:run
+来ます|key mas(ter)|The *key mas*ter is coming.|key:sway man-walking:run
+帰ります|ca(b), airy, mas(ter)|“The *ca*b is *airy*, *mas*ter. Let’s go home.”|taxi:run house-with-garden:still
+歩いて|a roo, eat, eh|*A roo eat*s while it walks, *eh*? It’s on foot.|kangaroo:run footprints:pulse
