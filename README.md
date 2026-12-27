@@ -20,18 +20,14 @@ npx serve public
 | `public/css/style.css` | All styles, light and dark |
 | `public/js/content.js` | Lessons, words, quizzes, practice and the N5 test |
 | `public/js/strokes.js` | Stroke order for kana and 24 kanji |
-| `public/js/app.js` | Classes, quizzes, audio and progress |
+| `public/js/app.js` | Classes, quizzes, daily review, listening, audio and progress |
 | `public/audio/` | Recorded audio |
 
 ## Add a recording
 
-Put the MP3 in `public/audio/`, then add the exact Japanese text to `REC` in `public/js/content.js`:
+Every Japanese text on the site has an MP3 in `public/audio/`. `public/js/audio.js` maps the text to its file name. To use your own voice, replace the MP3 and keep its name. For new text, add the MP3 and a line in `audio.js`. If a text has no file, the visitor’s device voice reads it.
 
-```js
-const REC = { "わたしはラナです。": "audio/rana.mp3" };
-```
-
-A recording plays instead of the device voice.
+The current clips were made with [Kokoro](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0) and checked with two speech recognisers.
 
 ## Add a lesson
 

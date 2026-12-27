@@ -21,18 +21,22 @@ const HOW={letters:'Tap a letter, listen, and copy the strokes on paper. Go row 
 let mem={done:[]};try{const m=JSON.parse(localStorage.getItem('skilldojo')||'null');if(m&&Array.isArray(m.done))mem=m}catch(e){}
 if(!mem.cl){mem.cl={};mem.done.forEach(n=>[1,2,3].forEach(k=>{const c=1+n*3+k-0;if(CL[c-1])mem.cl[c]=CL[c-1].st.map(()=>1)}))}
 const save=()=>{try{localStorage.setItem('skilldojo',JSON.stringify(mem))}catch(e){}course()};
+const today=()=>{const d=new Date();return Math.floor((d-d.getTimezoneOffset()*6e4)/864e5)};
+const mark=()=>{const t=today();mem.days=(mem.days||[]).filter(d=>d>t-400&&d!==t);mem.days.push(t)};
+const streak=()=>{const D=new Set(mem.days||[]),t=today();let d=D.has(t)?t:t-1,n=0;while(D.has(d)){n++;d--}return n};
+const dueN=()=>Object.values(mem.r||{}).filter(x=>x[1]<=today()).length;
 let tt;const toast=m=>{$('toast').textContent=m;$('toast').hidden=false;clearTimeout(tt);tt=setTimeout(()=>$('toast').hidden=true,5000)};
 const mix=n=>{const a=[...Array(n).keys()];for(let i=n-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a},pick=(a,n)=>mix(a.length).slice(0,n).map(i=>a[i]);
-/* audio */
-const syn=window.speechSynthesis;let player,lit;
+/* audio: recorded clips first (js/audio.js), the device voice only if a clip is missing */
+const syn=window.speechSynthesis,clip=new Audio();let lit;clip.preload='auto';
 const quiet=()=>{if(lit)lit.classList.remove('pl');lit=null};
-const voice=()=>{const v=syn?syn.getVoices().filter(x=>/^ja/i.test(x.lang)):[];const score=x=>/natural|neural|premium|enhanced/i.test(x.name)?3:/google|siri|o-ren|nanami/i.test(x.name)?2:/compact|eloquence/i.test(x.voiceURI)?0:1;return v.sort((a,b)=>score(b)-score(a))[0]};
-if(syn){try{syn.getVoices()}catch(e){}}
-const say=(t,b)=>{if(player)player.pause();if(syn)syn.cancel();quiet();if(b){lit=b;b.classList.add('pl')}const mine=b,end=()=>{if(lit===mine)quiet()};
- if(REC[t]){player=new Audio(REC[t]);player.onended=end;player.play().catch(()=>{end();toast('The recording couldn’t play. Try again.')});return}
- if(!syn||!window.SpeechSynthesisUtterance){end();toast('This browser can’t play the audio. Open the page in Chrome or Safari.');return}
- const u=new SpeechSynthesisUtterance(t),v=voice();u.lang='ja-JP';if(v)u.voice=v;u.rate=.85;u.onend=end;
- u.onerror=e=>{end();if(!/interrupted|canceled/.test(e.error)&&!mem.told&&(mem.told=1))toast('No Japanese voice found. Add Japanese in your phone’s text-to-speech settings.')};syn.speak(u);setTimeout(end,9000)};
+const kata2=t=>t.length>2?t:t.replace(/[\u30a1-\u30f6]/g,c=>String.fromCharCode(c.charCodeAt(0)-96));
+const file=t=>{const f=REC[t]||REC[kata2(t)];return f?'/audio/'+f+'.mp3':''};
+const say=(t,b)=>{clip.pause();if(syn)syn.cancel();quiet();if(b){lit=b;b.classList.add('pl')}const mine=b,end=()=>{if(lit===mine)quiet()},f=file(t);
+ if(f){clip.src=f;clip.playbackRate=clip.defaultPlaybackRate=mem.slow?.7:1;clip.onended=end;const pr=clip.play();if(pr)pr.catch(e=>{end();if(e.name!=='AbortError'&&e.name!=='NotAllowedError')toast('The sound didn’t load. Check your connection and tap again.')});return}
+ const v=syn?syn.getVoices().find(x=>/^ja/i.test(x.lang)):0;if(!syn||!window.SpeechSynthesisUtterance){end();return}
+ const u=new SpeechSynthesisUtterance(t);u.lang='ja-JP';if(v)u.voice=v;u.rate=mem.slow?.6:.85;u.onend=u.onerror=end;syn.speak(u);setTimeout(end,9000)};
+const slowB=()=>`<button class="slow" data-slow="1" aria-pressed="${!!mem.slow}">Slow audio</button>`;
 const spk=(t,c)=>`<button class="sp ${c||''}" data-say="${t}" aria-label="Play ${t}"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 2.5v15l13-7.5z"/></svg></button>`;
 /* stroke-by-stroke drawing */
 const ink=(c,go)=>`<svg class="sk" viewBox="0 0 109 109" role="img" aria-label="${c}">${SK[c].map(d=>`<path class="bgk" d="${d}"/>`).join('')}${SK[c].map((d,i)=>`<path d="${d}" ${go?`class="dr" pathLength="1" style="animation-delay:${.15+i*.6}s"`:''}/>`).join('')}</svg>`;
@@ -44,7 +48,7 @@ const opts=(o,ord,a,show,i)=>`<div class="opts">${ord.map(k=>`<button data-q="${
 const seg=()=>{$('mc').setAttribute('aria-pressed',!byLesson);$('ml').setAttribute('aria-pressed',byLesson);course()};
 let byLesson=false;
 const done=(c,s)=>!!(mem.cl[c]&&mem.cl[c][s]),full=c=>CL[c-1].st.every((x,i)=>done(c,i)),mins=c=>CL[c-1].st.reduce((a,x)=>a+x.m,0);
-const course=()=>{const ids=CL.map((x,i)=>i+1),n=ids.find(c=>!full(c)),d=ids.filter(full).length,txt=!n?'Take the practice test':d||mem.cl[n]?'Continue: class '+n:'Start class 1';
+const course=()=>{if($('hi')){const k=streak(),u=dueN();$('hi').hidden=!k&&!u;$('hi').innerHTML=`<b>${k?k+'-day streak':'Welcome back'}</b> <span class="soft">${u?u+(u===1?' word':' words')+' to review':'Nothing due right now'}</span> <a href="/review">${u?'Start':'Learn new words'}</a>`}const ids=CL.map((x,i)=>i+1),n=ids.find(c=>!full(c)),d=ids.filter(full).length,txt=!n?'Take the practice test':d||mem.cl[n]?'Continue: class '+n:'Start class 1';
  ['cta','cta2'].forEach(i=>{if(!$(i))return;$(i).href=n?'/class-'+n:'/n5-practice-test';$(i).textContent=txt});if(!$('clist'))return;$('cstat').textContent=CL.length+' classes'+(d?', '+d+' finished.':'.');
  const li=c=>{const x=CL[c-1];return `<li class="${full(c)?'ok':c===n?'now':''}"><i>${full(c)?'✓':c}</i><a class="up" href="/class-${c}"><span><em>Class ${c}</em><b>${x.t}</b><span class="soft">${x.sub?x.sub+' · ':''}${x.st.length} steps · ${mins(c)} min</span></span></a></li>`};
  $('clist').innerHTML=byLesson?['Letters',...LESSONS.map((l,i)=>`Lesson ${i+1}: ${l.t}`)].map((t,g)=>`<div class="up grp"><h3 style="margin:0 0 4px">${t}</h3><p class="soft" style="margin:0">${g?LESSONS[g-1].goal:'Hiragana, sound marks and katakana.'}</p><div class="row">${ids.filter(c=>CL[c-1].g===g).map(c=>`<a class="btn" href="/class-${c}">${full(c)?'✓ ':''}${g?CL[c-1].t.split(': ')[1].replace(/^./,m=>m.toUpperCase()):CL[c-1].t}</a>`).join('')}</div></div>`).join(''):`<ol class="tl">${ids.map(li).join('')}<li><i>試</i><a class="up" href="/n5-practice-test"><span><em>Checkpoint</em><b>N5 practice test</b><span class="soft">20 questions · 20 min</span></span></a></li></ol>`};
@@ -59,7 +63,7 @@ if($('kbox'))$('kbox').innerHTML=lbox(+$('kbox').dataset.k,0,50);
 const pairs=(A,a,b)=>A.slice(a,b+1).map((x,i)=>[x,RO[a+i]]).filter(x=>x[0]!=='-');
 const two=A=>{const r=[];for(let i=0;i<A.length;i+=2)r.push([A[i],A[i+1]]);return r};
 const lq=(P,n)=>pick(P,n).map(([k,r])=>({p:k,big:1,s:k,o:[r,...pick([...new Set(P.map(x=>x[1]))].filter(x=>x!==r),2)],w:`${k} is ${r}.`}));
-const wq=(i,n)=>pick(LESSONS[i].words,n).map((w,j)=>{const oth=pick(LESSONS[i].words.filter(x=>x!==w),2),sh=x=>`${x[1]} (${x[2]})`;return j%2?{p:`How do you say “${w[3]}”?`,o:[sh(w),...oth.map(sh)],w:`${w[1]} means “${w[3]}”.`}:{p:w[1],big:1,h:w[2],s:w[0]==='何'?'なに':w[0],o:[w[3],...oth.map(x=>x[3])],w:`${w[1]} means “${w[3]}”.`}});
+const wq=(i,n)=>pick(LESSONS[i].words,n).map((w,j)=>{const oth=pick(LESSONS[i].words.filter(x=>x!==w),2),sh=x=>`${x[1]} (${x[2]})`;return j%2?{k:w[0],p:`How do you say “${w[3]}”?`,o:[sh(w),...oth.map(sh)],w:`${w[1]} means “${w[3]}”.`}:{k:w[0],p:w[1],big:1,h:w[2],s:w[0]==='何'?'なに':w[0],o:[w[3],...oth.map(x=>x[3])],w:`${w[1]} means “${w[3]}”.`}});
 const make=q=>{const h1=pairs(HI,0,24),h2=pairs(HI,25,50);if(q==='h1')return lq(h1,10);if(q==='h2')return lq(h2,10);if(q==='hall')return lq([...h1,...h2],10);if(q==='mk')return lq([...two(MARK).filter(x=>!'ぢづ'.includes(x[0])),...two(SMALL)],10);if(q==='k')return lq(pairs(KA,0,50),10);
  const i=+q.slice(1);if(q[0]==='w')return wq(i,8);const G=LESSONS[i].gram;
  return [...wq(i,3),...G.slice(0,3).map(g=>({p:'Listen. What does it mean?',s:g[2],o:[g[3],...pick(G.filter(x=>x!==g).map(x=>x[3]),2)],w:`You heard: ${g[2]}`})),...RX[i].q.map(x=>({p:x[0],h:x[1],o:x[2],w:x[3]}))]};
@@ -69,9 +73,9 @@ const newQuiz=q=>{const Q=make(q);return {q,Q:Q.map(x=>({...x,ord:mix(x.o.length
 let P={v:3,c:0,s:0,z:{}};
 const step=()=>CL[P.c-1].st[P.s];
 const open=(s,go)=>{P.s=s;const x=step();P.z=x.y==='quiz'?{on:0}:x.y==='order'?{i:0,got:[],ord:mix(PR[x.l].order[0].length-1)}:{i:0,show:0};draw();if(go)$('step').scrollIntoView({block:'start',behavior:'smooth'})};
-const tick2=()=>{const c=P.c,was=full(c);(mem.cl[c]=mem.cl[c]||[])[P.s]=1;mem.cl[c]=CL[c-1].st.map((x,i)=>mem.cl[c][i]?1:0);save();if(!was&&full(c)&&window.gtag)gtag('event','class_complete',{class_number:c})};
+const tick2=()=>{const c=P.c,was=full(c);(mem.cl[c]=mem.cl[c]||[])[P.s]=1;mem.cl[c]=CL[c-1].st.map((x,i)=>mem.cl[c][i]?1:0);save();mark();if(step().y==='words'){mem.r=mem.r||{};LESSONS[step().l].words.forEach(w=>{if(!mem.r[w[0]])mem.r[w[0]]=[0,today()]})}try{localStorage.setItem('skilldojo',JSON.stringify(mem))}catch(e){}if(!was&&full(c)&&window.gtag)gtag('event','class_complete',{class_number:c})};
 const draw=()=>{const C=CL[P.c-1],n=C.st.length,end=P.s>=n,dn=C.st.filter((x,i)=>done(P.c,i)).length;
- $('cls').innerHTML=`<a class="btn" href="/classes" style="min-height:44px;padding:8px 16px">All classes</a><h1 style="font-size:clamp(28px,4.6vw,40px);margin:20px 0 16px">Class ${P.c} <span class="ht"><span class="tag">${C.t}</span>${C.sub?` <span class="tag">${C.sub}</span>`:''}</span></h1>
+ $('cls').innerHTML=`<a class="btn" href="/classes" style="min-height:44px;padding:8px 16px">All classes</a> ${slowB()}<h1 style="font-size:clamp(28px,4.6vw,40px);margin:20px 0 16px">Class ${P.c} <span class="ht"><span class="tag">${C.t}</span>${C.sub?` <span class="tag">${C.sub}</span>`:''}</span></h1>
  <div class="dn"><div class="row" style="justify-content:space-between"><h2 class="h3" style="margin:0">Today’s class</h2><span class="soft">${n} steps · about ${mins(P.c)} min</span></div><ol class="sl">${C.st.map((x,i)=>`<li><button data-st="${i}" ${i===P.s?'aria-current="step"':''} class="${done(P.c,i)?'ok':''}"><i>${done(P.c,i)?'✓':i+1}</i><span>${x.n}<small>${x.y==='quiz'?make(x.q).length+' questions · 70% to pass':x.d}</small></span><small>${x.m} min</small></button></li>`).join('')}</ol></div>
  <div class="pb"><div><span>${end?'Class finished':`Step ${P.s+1} of ${n}: ${step().n}`}</span><span class="soft">${dn}/${n} done</span></div><i style="--p:${dn/n}"></i></div><div id="step"></div>`;body()};
 const nextBtn=(l)=>`<div class="nx"><span></span><button class="go" data-next="1">${l||(P.s<CL[P.c-1].st.length-1?'Next step: '+CL[P.c-1].st[P.s+1].n.replace(/^[A-Z](?=[a-z])/,m=>m.toLowerCase()):'Finish the class')}</button></div>`;
@@ -104,7 +108,7 @@ const player2=(b,D)=>{const z=P.z,x=step();
  else if(D.on){z.i++;z.got=[];const o=PR[x.l].order[z.i];if(o)z.ord=mix(o.length-1);body()}
  else if(D.qs){P.z=newQuiz(x.q);body()}
  else if(D.qn){z.i++;z.a=null;if(z.i>=z.line.length&&z.ok/z.Q.length>=.7){tick2();const k=P.z;draw();P.z=k}body()}
- else if(D.q){z.a=+D.o;const f=z.i<z.Q.length;if(z.a===0){if(f)z.ok++}else z.line.push(z.line[z.i]);body(1)}};
+ else if(D.q){z.a=+D.o;const f=z.i<z.Q.length;if(z.a===0){if(f)z.ok++}else{z.line.push(z.line[z.i]);const k=z.Q[z.line[z.i]].k;if(k){mem.r=mem.r||{};mem.r[k]=[0,today()];save()}}body(1)}};
 
 /* 30-second class on the home page */
 const CAT=`<svg viewBox="0 0 150 140" aria-hidden="true"><g class="tail"><path d="M112 118q28-4 22-34" fill="none" stroke="#e08a3c" stroke-width="11" stroke-linecap="round"/></g><path fill="#e08a3c" d="M40 130q-4-46 34-48 40 2 38 48z"/><path fill="#c9732a" d="M94 92q18 12 18 38H92z"/><path fill="#e08a3c" d="m40 24 20 14h28l20-14 2 38q-2 30-36 30T38 62z"/><path fill="#f7c9a0" d="m46 34 10 8-9 9zM102 34l-10 8 9 9z"/><path fill="#fff4e4" d="M58 70q16-12 32 0-2 18-16 18T58 70zM60 130q0-26 14-28 14 2 14 28z"/><g class="eye" fill="#2b3042"><ellipse cx="60" cy="58" rx="4.5" ry="6"/><ellipse cx="88" cy="58" rx="4.5" ry="6"/></g><path fill="#cf3a2b" d="M70 70h8l-4 5z"/><path d="M50 74H34M50 79l-15 4M98 74h16M98 79l15 4M74 75v4q-5 5-9 1M74 79q5 5 9 1" fill="none" stroke="#2b3042" stroke-width="2" stroke-linecap="round"/></svg>`;
@@ -119,14 +123,15 @@ const mini=()=>{const p=(k,r,m,s,id)=>`<button data-mi="${id}">${s}<span lang="j
 /* practice test */
 let T=null,tick;
 const left=()=>Math.max(0,Math.ceil((T.end-Date.now())/1000)),fmt=s=>Math.floor(s/60)+':'+String(s%60).padStart(2,'0');
+const advice=(secs,right)=>{const L={Vocabulary:['/review','Do the daily review'],Grammar:['/classes','Go back over the sentence classes'],Reading:['/words','Look through the word list'],Listening:['/listening','Try the listening practice']},b=secs.filter(s=>right(s)/TEST.filter(q=>q[0]===s).length<.7);return b.length?`<h2 class="h3" style="margin-top:24px">Work on this next</h2><ul class="ref">${b.map(s=>`<li><b>${s}</b><br><a href="${L[s][0]}">${L[s][1]}</a></li>`).join('')}</ul>`:'<p><b>No weak section this time.</b> Keep your words fresh with the <a href="/review">daily review</a>.</p>'};
 const mock=()=>{clearInterval(tick);if($('about'))$('about').hidden=!!T&&!T.fin;
  if(!T){$('mock').innerHTML=`<div class="band"><div class="in two"><div><h1>N5 practice test</h1><p>20 questions, 20 minutes. This one has no romaji, so do the three lessons first. You’ll need sound for the last five questions.</p><button class="go" id="go">Start the test</button></div><div><h2 class="h3">About the real exam</h2><p>This is a short practice test, so its score is only a guide. The full N5 is marked out of 180. You need 80 overall, with at least 38 of 120 in language and reading, and 19 of 60 in listening.</p><p><a href="https://www.jlpt.jp/e/">Check the format on the JLPT site</a></p></div></div></div>`;return}
  const secs=[...new Set(TEST.map(q=>q[0]))],right=s=>TEST.filter((q,i)=>(!s||q[0]===s)&&T.a[i]===0).length;
  const qs=secs.map(s=>`<h2 style="margin-top:34px">${s}</h2>`+TEST.map((q,i)=>q[0]!==s?'':`${q[4]&&TEST[i-1][4]!==q[4]?`<p class="pass" lang="ja">${q[4]}</p>`:''}<div class="q"><p>${i+1}. ${q[1]}</p>${q[5]?`<button data-say="${q[5]}" style="margin-bottom:12px">Play audio</button>`:''}${opts(q[2],T.ord[i],T.a[i],T.fin,i)}${T.fin?`<p class="why">${T.a[i]==null?'Not answered. ':''}${q[3]}</p>`:''}</div>`).join('')).join('');
- $('mock').innerHTML=T.fin?`<div class="band"><div class="in"><h1>You got ${right()} of ${TEST.length}</h1>${secs.map(s=>{const t=TEST.filter(q=>q[0]===s).length,r=right(s);return `<div class="res"><span>${s}</span><i style="--w:${r/t*100}%"></i><b>${r}/${t}</b></div>`}).join('')}<button class="go" id="redo" style="margin-top:14px">Take it again</button>${qs}</div></div>`
+ $('mock').innerHTML=T.fin?`<div class="band"><div class="in"><h1>You got ${right()} of ${TEST.length}</h1>${secs.map(s=>{const t=TEST.filter(q=>q[0]===s).length,r=right(s);return `<div class="res"><span>${s}</span><i style="--w:${r/t*100}%"></i><b>${r}/${t}</b></div>`}).join('')}${mem.best!=null?`<p class="soft" style="margin-top:16px">Your best so far: ${mem.best} of ${TEST.length}.</p>`:''}${advice(secs,right)}<button class="go" id="redo" style="margin-top:14px">Take it again</button>${qs}</div></div>`
  :`<div class="bar"><span id="ans"></span><span id="clock" role="timer"></span></div><div class="band" style="padding-top:8px"><div class="in">${qs}<button class="go" id="fin" style="margin-top:20px">Finish and see my score</button></div></div>`;
  if(!T.fin){const up=()=>{$('ans').textContent=T.a.filter(x=>x!=null).length+' of '+TEST.length+' answered';if(!left()){finish();return}$('clock').textContent=fmt(left())+' left'};up();if(!T.fin)tick=setInterval(up,1000)}};
-const finish=()=>{T.fin=true;mem.test=1;save();mock();scrollTo(0,0)};
+const finish=()=>{T.fin=true;mem.test=1;mark();mem.best=Math.max(mem.best||0,TEST.filter((q,i)=>T.a[i]===0).length);save();mock();scrollTo(0,0)};
 
 
 /* words, kanji */
@@ -137,8 +142,56 @@ const vocab=()=>{const f=plain($('find').value.trim()),r=ALL.filter(w=>!f||w.som
 if($('find')){$('find').oninput=vocab;$('hide').onclick=()=>{hid=!hid;$('hide').setAttribute('aria-pressed',hid);$('hide').textContent=hid?'Show meanings':'Hide meanings';vocab()};vocab()}
 
 
+/* daily review. mem.r: word → [box, day it is due]. Each right answer moves a word up a box and pushes it further away. */
+const GAP=[1,2,4,8,16,35],NEW=8,key=w=>w[0],wsay=w=>w[0]==='何'?'なに':w[0];let R=null;
+const seen=()=>Object.keys(mem.r||{}).length,known=()=>Object.values(mem.r||{}).filter(x=>x[0]>=3).length;
+const nextExam=()=>{const n=new Date();for(let y=n.getFullYear();;y++)for(const m of[6,11]){const d=new Date(y,m,1);d.setDate(1+(7-d.getDay())%7);if(d>n)return d}};
+const iso=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+const nice=d=>d.toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric'});
+const card=(w,t)=>{const b=(mem.r[key(w)]||[0])[0],ka=w[0]!==w[1];t=t||(b===0?'mean':b===1?'hear':b===2&&ka?'read':'word');
+ const col={mean:3,hear:3,read:1,word:0}[t],pool=ALL.filter(x=>x!==w&&x[col]!==w[col]&&x[3]!==w[3]),same=pool.filter(x=>x[4]&&x[4]===w[4]);
+ const o=[w[col]];for(const x of pick(same.length>=3?same:pool,60)){if(!o.includes(x[col]))o.push(x[col]);if(o.length===4)break}
+ return {w,t,o,ord:mix(o.length)}};
+const plan=extra=>{mem.r=mem.r||{};const t=today(),nw=mem.nw&&mem.nw[0]===t?mem.nw[1]:0,due=ALL.filter(w=>mem.r[key(w)]&&mem.r[key(w)][1]<=t).slice(0,30),fresh=ALL.filter(w=>!mem.r[key(w)]).slice(0,extra||Math.max(0,NEW-nw)),Q=due.map(w=>({w}));
+ for(let i=0;i<fresh.length;i+=4){const g=fresh.slice(i,i+4);g.forEach(w=>Q.push({w,intro:1}));mix(g.length).forEach(k=>Q.push({w:g[k]}))}return Q};
+const rev=()=>{const el=$('rev');mem.r=mem.r||{};el.previousElementSibling.hidden=!!R;
+ if(!R){const Q=plan(),u=dueN(),f=Q.filter(q=>q.intro).length,k=streak(),D=new Set(mem.days||[]),t=today(),ex=mem.exam&&new Date(mem.exam+'T00:00'),left=ex?Math.ceil((ex-new Date())/864e5):0,rest=ALL.length-seen();
+  el.innerHTML=`<div class="two rv"><div class="up ctr"><p class="huge" style="font-size:52px;margin:0">${Q.length?u+f:'✓'}</p><h2 class="h3">${Q.length?'words for today':'Done for today'}</h2><p class="soft">${Q.length?[u?u+' to review':'',f?f+' new':''].filter(Boolean).join(', ')+'. About '+Math.max(2,Math.ceil((u+f*2.5)/6))+' minutes.':rest?'Come back tomorrow, or learn a few more now.':'You’ve met every word on the list.'}</p>${Q.length?'<button class="go" data-rs="1" style="width:100%">Start</button>':rest?'<button data-rs="8" style="width:100%">Learn 8 more</button>':''}</div>
+  <div><div class="dn"><div class="row" style="justify-content:space-between"><h2 class="h3" style="margin:0">${k?k+'-day streak':'Start a streak today'}</h2>${slowB()}</div><div class="wk" aria-label="Last seven days">${[6,5,4,3,2,1,0].map(n=>`<span class="${D.has(t-n)?'on':''}">${'SMTWTFS'[new Date(Date.now()-n*864e5).getDay()]}</span>`).join('')}</div><p class="soft" style="margin:0">${seen()} of ${ALL.length} words started, ${known()} known well.</p></div>
+  <div class="dn" style="margin-top:20px"><h2 class="h3">${ex&&left>0?left+(left===1?' day':' days')+' to your exam':'When is your exam?'}</h2>${ex&&left>0?`<p class="soft">${nice(ex)}. ${rest?`At 8 new words a day, you’ll have met this whole list by ${nice(new Date(Date.now()+Math.ceil(rest/NEW)*864e5))}.`:'You’ve met the whole list, so keep reviewing.'}</p>`:`<p class="soft">The JLPT is usually on the first Sunday of July and December. Check the date with your test centre.</p><button data-ex="${iso(nextExam())}">Use ${nice(nextExam())}</button>`}<label class="soft" style="display:block;margin-top:12px">${ex&&left>0?'Change the date':'Or choose another date'} <input type="date" id="exd" value="${mem.exam||''}" min="${iso(new Date())}"></label></div></div></div>`;return}
+ if(R.i>=R.Q.length){el.innerHTML=`<div class="up ctr" style="padding:34px 20px"><div class="stamp">合格</div><h2 style="margin:12px 0 0">Finished for today</h2><p>${R.n?`${R.ok} of ${R.n} right the first time. `:''}${streak()}-day streak.</p><p class="soft">Words you know well come back later. Words you missed come back tomorrow.</p><div class="row" style="justify-content:center"><a class="btn go" href="/listening">Listening practice</a><button data-rh="1">Back to my review</button></div></div>`;return}
+ const q=R.Q[R.i],w=q.w,ka=w[0]!==w[1],bar=`<div class="pb"><div><span>${q.intro?'New word':q.again?'One you missed':'Review'}</span><span class="soft">${R.i+1} of ${R.Q.length}</span></div><i style="--p:${R.i/R.Q.length}"></i></div>`;
+ if(q.intro){el.innerHTML=bar+`<div class="up ctr"><p class="huge" lang="ja" style="font-size:clamp(40px,11vw,66px)">${w[0]}</p><p class="soft">${ka?w[1]+' · ':''}${w[2]}</p><p class="ex">${w[3]}</p>${spk(wsay(w),'lg')}<button class="go" data-rn="1" style="width:100%;margin-top:18px">Next</button></div><p style="margin-top:14px;text-align:center">${slowB()}</p>`;return}
+ if(!q.c)q.c=card(w,q.again);const c=q.c,sh=q.a!=null,ja=c.t==='read'||c.t==='word';
+ el.innerHTML=bar+`<div class="up"><div class="ctr" style="margin-bottom:18px"><p class="soft">${{mean:'What does it mean?',hear:'Listen. What does it mean?',read:'How do you read it?',word:'Which word is it?'}[c.t]}</p>${c.t==='hear'&&!sh?'':c.t==='word'?`<p class="ex">${w[3]}</p>`:`<p class="huge" lang="ja" style="font-size:clamp(36px,10vw,60px)">${w[0]}</p>`}${sh?`<p class="soft">${ka?w[1]+' · ':''}${w[2]}</p>`:c.t==='mean'&&ka?`<p class="soft">${w[1]}</p>`:''}${sh||c.t==='hear'||c.t==='mean'?spk(wsay(w),'lg'):''}</div><div ${ja?'lang="ja"':''}>${opts(c.o,c.ord,q.a,sh,0)}</div>${sh?`<p class="why"><b>${q.a===0?'Right.':'Not this time.'}</b> <span lang="ja">${w[0]}</span> means “${w[3]}”.</p><div class="nx"><span></span><button class="go" data-rn="1">Next</button></div>`:''}</div>`};
+const auto=()=>{const q=R&&R.Q[R.i];if(q&&(q.intro||(q.c&&(q.c.t==='hear'||q.c.t==='mean'))))say(wsay(q.w))};
+const revTap=(b,D)=>{const t=today();
+ if(D.rs){R={Q:plan(+D.rs>1?+D.rs:0),i:0,ok:0,n:0};rev();auto();scrollTo(0,0)}
+ else if(D.rh){R=null;rev()}
+ else if(D.ex){mem.exam=D.ex;save();rev()}
+ else if(D.rn){const q=R.Q[R.i];if(q.intro){mem.r[key(q.w)]=[0,t];mem.nw=mem.nw&&mem.nw[0]===t?[t,mem.nw[1]+1]:[t,1];save()}R.i++;if(R.i>=R.Q.length&&window.gtag)gtag('event','review_complete',{words:R.n});rev();auto()}
+ else if(D.q&&R){const q=R.Q[R.i],k=key(q.w),x=mem.r[k]||[0,t];q.a=+D.o;mark();
+  if(q.a===0){if(q.again)mem.r[k]=[0,t+1];else{R.ok++;mem.r[k]=[Math.min(x[0]+1,5),t+GAP[Math.min(x[0],5)]]}}else{mem.r[k]=[0,t];R.Q.push({w:q.w,again:q.c.t})}
+  if(!q.again)R.n++;save();rev();say(wsay(q.w))}};
+
+/* listening practice */
+let H=null;
+const lis=()=>{const el=$('lis');
+ if(!H){el.innerHTML=`<div class="up"><p>${HEAR.length} questions. Listen once, like in the exam, and answer. Then read the script and play each line.</p>${mem.hear!=null?`<p class="soft">Your best so far: ${mem.hear} of ${HEAR.length}.</p>`:''}<button class="go" data-hs="1">Start listening</button></div>`;return}
+ if(H.i>=HEAR.length){el.innerHTML=`<div class="up ctr" style="padding:34px 20px"><div class="stamp">${H.ok}/${HEAR.length}</div><h2 style="margin:12px 0 0">${H.ok>=HEAR.length*.7?'Well done':'Keep listening'}</h2><p>${H.ok>=HEAR.length*.7?'Try it again tomorrow without reading the script.':'Go through it again and read each script while you listen.'}</p><div class="row" style="justify-content:center"><button data-hs="1">Start again</button><a class="btn go" href="/n5-practice-test">Practice test</a></div></div>`;return}
+ const h=HEAR[H.i],sh=H.a!=null,main=h.n?'#hear'+(H.i+1):h.c[0][1];
+ el.innerHTML=`<div class="pb"><div><span>Question ${H.i+1}</span><span class="soft">${H.i+1} of ${HEAR.length}</span></div><i style="--p:${H.i/HEAR.length}"></i></div><div class="up"><div class="ctr" style="margin-bottom:18px"><p class="soft">${h.n?'Listen to the question, then the conversation. You’ll hear the question again at the end.':'Someone speaks to you. Choose the best reply.'}</p>${spk(main,'lg')}<p style="margin:12px 0 0">${slowB()}</p></div><div lang="ja">${opts(h.o,H.ord,H.a,sh,0)}</div>${sh?`<p class="why"><b>${H.a===0?'Right.':'Not this time.'}</b> ${h.w}</p><h2 class="h3" style="margin-top:22px">Script</h2>${h.n?`<div class="line">${spk(h.n[0])}<div><b lang="ja">${h.n[0]}</b><p>${h.n[1]}</p></div></div>`:''}${h.c.map(l=>`<div class="line">${spk(l[1])}<div><b lang="ja">${l[1]}</b><p>${l[2]}</p></div></div>`).join('')}<div class="nx"><span></span><button class="go" data-hn="1">${H.i<HEAR.length-1?'Next question':'See my score'}</button></div>`:''}</div>`};
+const hplay=()=>{const h=HEAR[H.i];if(h)say(h.n?'#hear'+(H.i+1):h.c[0][1],$('lis').querySelector('.sp'))};
+const lisTap=(b,D)=>{const go=()=>{H.a=null;const h=HEAR[H.i];if(h)H.ord=mix(h.o.length);lis();hplay();scrollTo(0,0)};
+ if(D.hs){H={i:0,ok:0};go()}
+ else if(D.hn){H.i++;if(H.i>=HEAR.length){mem.hear=Math.max(mem.hear||0,H.ok);mark();save();if(window.gtag)gtag('event','listening_complete',{score:H.ok})}go()}
+ else if(D.q){H.a=+D.o;clip.pause();quiet();if(H.a===0)H.ok++;lis()}};
+
 document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const D=b.dataset;
  if(D.say)say(D.say,b);
+ else if(D.slow){mem.slow=mem.slow?0:1;document.querySelectorAll('[data-slow]').forEach(x=>x.setAttribute('aria-pressed',!!mem.slow));save()}
+ else if(b.closest('#rev'))revTap(b,D);
+ else if(b.closest('#lis'))lisTap(b,D);
  else if(D.ink){b.innerHTML=ink(D.ink,1);if(!D.mute)say(D.ink)}
  else if(D.k||D.re){const x=b.closest('.lb'),i=+(D.k||D.re);if(D.k){x.querySelectorAll('[data-k]').forEach(y=>y.setAttribute('aria-pressed',y===b));say(HI[i])}const p=x.querySelector('.pad');p.innerHTML=padH(x.dataset.kt,i);if(D.k&&innerWidth<=700&&p.getBoundingClientRect().top<120)p.scrollIntoView({block:'center',behavior:'smooth'})}
  else if(D.mi){M[D.mi]=1;mini();say(D.mi==='c'?'ねこ':'いぬ')}
@@ -153,5 +206,7 @@ document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)r
 course();
 if($('mini'))mini();
 if($('mock'))mock();
+if($('rev')){rev();$('rev').addEventListener('change',e=>{if(e.target.id==='exd'&&e.target.value){mem.exam=e.target.value;save();rev()}})}
+if($('lis'))lis();
 if($('cls')){const c=+$('cls').dataset.c,f=CL[c-1].st.findIndex((x,i)=>!done(c,i));P.c=c;open(f<0?0:f)}
 }
