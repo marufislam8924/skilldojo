@@ -33,6 +33,10 @@ Every Japanese text on the site has an MP3 in `public/audio/`. `public/js/audio.
 
 Files that start with `m-` are SkillDojo’s own recordings. The other clips were made with [Kokoro](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0) and checked with two speech recognisers.
 
+## Add a word animation
+
+Put the file in `public/anim/` and name it after its word in Japanese or romaji: `水.mp4`, `みず.mp4` or `mizu.mp4`. MP4, WebM, GIF, WebP and SVG work. Then run `node build.mjs`. It stops if a name matches no word, and lists the micro course words that still have no file. Videos play without sound, because the word's recording plays with them. Keep each file under 1.5 MB. A word without a file keeps its moving pictures.
+
 ## Add a lesson
 
 Add an entry to `LESSONS` in `public/js/lessons.js`. The comment at the top explains each field. New words also need a line in `src/tips.txt`. Then run `node build.mjs` and commit the pages it writes.

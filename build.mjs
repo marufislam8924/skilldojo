@@ -15,7 +15,21 @@ const SETS = read('src/sets.txt').split('\n').filter(l => l && l[0] !== '#').map
 { const all = [...LESSONS.flatMap(l => l.words), ...MORE].map(w => w[0]), used = new Set(SETS.flatMap(x => x[2]));
   for (const x of SETS) if (x[2].length !== 5 || x[2].some(w => !all.includes(w) || !TIPS[w])) throw Error('check set ' + x[0]);
   const left = all.filter(w => !used.has(w)); if (left.length) console.log('not in any set:', left.join(' ')); }
-fs.writeFileSync(new URL('public/js/tips.js', import.meta.url), '/* made from src/tips.txt and src/sets.txt by build.mjs */\nconst TIPS=' + JSON.stringify(TIPS) + ';\nconst SETS=' + JSON.stringify(SETS) + ';\n');
+// Own animations: public/anim/ → word: file name. A file is named after its word: 水.mp4, みず.mp4 or mizu.mp4
+const ANIM = {};
+{ const dir = new URL('public/anim/', import.meta.url), plain = s => s.normalize('NFC').toLowerCase().replace(/[āīūēō]/g, c => 'aiueo'['āīūēō'.indexOf(c)]).replace(/o[ou]/g, 'o').replace(/uu/g, 'u').replace(/[\s_’'-]/g, '');
+  const names = {};
+  for (const w of [...LESSONS.flatMap(l => l.words), ...MORE]) for (const n of [w[0], w[1], ...w[2].split(' / ')]) (names[plain(n)] ||= new Set()).add(w[0]);
+  for (const f of fs.existsSync(dir) ? fs.readdirSync(dir).sort() : []) {
+    if (f[0] === '.') continue;
+    const [, n, type] = f.match(/^(.+)\.(mp4|webm|gif|webp|svg)$/) || [], hit = [...(n && names[plain(n)] || [])];
+    if (hit.length !== 1) throw Error(`public/anim/${f}: ${!type ? 'use mp4, webm, gif, webp or svg' : hit.length ? 'could be ' + hit.join(' or ') : 'no such word'}`);
+    if (ANIM[hit[0]]) throw Error(`public/anim/: two files for ${hit[0]}`);
+    const mb = fs.statSync(new URL(encodeURIComponent(f), dir)).size / 1e6; if (mb > 1.5) console.log(`public/anim/${f} is ${mb.toFixed(1)} MB: slow on a phone`);
+    ANIM[hit[0]] = f;
+  }
+  const n = Object.keys(ANIM).length, set = new Set(SETS.flatMap(x => x[2])); if (n) console.log(`own animations: ${n}. Micro words without one: ${[...set].filter(w => !ANIM[w]).join(' ') || 'none'}`); }
+fs.writeFileSync(new URL('public/js/tips.js', import.meta.url), '/* made from src/tips.txt and src/sets.txt by build.mjs */\nconst TIPS=' + JSON.stringify(TIPS) + ';\nconst SETS=' + JSON.stringify(SETS) + ';\n' + (Object.keys(ANIM).length ? 'const ANIM=' + JSON.stringify(ANIM) + ';\n' : ''));
 const tipText = w => TIPS[w] ? TIPS[w][1].replace(/\*([^*]+)\*/g, '<b>$1</b>') : '';
 const attr = s => s.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;');
 const section = id => { const a = T.indexOf(`<section class="view`, T.lastIndexOf('\n', T.indexOf(`id="v-${id}"`))); return T.slice(a, T.indexOf('</section>', a) + 10); };
