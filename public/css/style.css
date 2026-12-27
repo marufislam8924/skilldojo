@@ -80,7 +80,7 @@ header:has(#acc) nav{margin-left:auto}
 .mp.big{justify-content:center;gap:16px;margin:6px 0 16px}.mp.big img{width:76px;height:76px;animation:m-bob 1.6s infinite}.mp.big img:nth-child(2){animation-delay:.2s}.mp.big img:nth-child(3){animation-delay:.4s}
 .mh{font-size:clamp(26px,4.4vw,38px)}#mic{min-height:430px}#mic .sc{height:190px;max-width:420px}
 .clip{max-width:420px;margin:auto;border-radius:22px;overflow:hidden;box-shadow:var(--dn)}
-.clip video,.clip img{display:block;width:100%;height:auto;max-height:46vh;object-fit:contain}#mic .sc img{width:112px;height:112px}#mic .n3 img{width:88px;height:88px}#mic .sp.lg{width:56px;height:56px;flex:none}.mrow{display:flex;gap:16px;align-items:center;margin-top:16px}.mrow .go{flex:1}
+.clip video,.clip img{display:block;width:100%;height:auto;max-height:36vh;object-fit:contain}#mic .sc img{width:112px;height:112px}#mic .n3 img{width:88px;height:88px}#mic .sp.lg{width:56px;height:56px;flex:none}.mrow{display:flex;gap:16px;align-items:center;margin-top:16px}.mrow .go{flex:1}
 .mdone{text-align:left;margin:0 0 20px}.mdone>div{display:flex;gap:14px;align-items:center;padding:8px 0;border-top:1px solid var(--line)}
 @media(max-width:780px){nav{gap:0;padding:6px 2px}nav a{font-size:12.5px}}
 #mic .dots{grid-template-columns:repeat(10,1fr);gap:5px}
