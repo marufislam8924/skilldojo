@@ -29,9 +29,9 @@ npx serve public
 
 ## Add a recording
 
-Every Japanese text on the site has an MP3 in `public/audio/`. `public/js/audio.js` maps the text to its file name. To use your own voice, replace the MP3 and keep its name. For new text, add the MP3 and a line in `audio.js`. If a text has no file, the visitor’s device voice reads it.
+Every Japanese text on the site has an MP3 in `public/audio/`. `public/js/audio.js` maps the text to its file name. To use your own voice, add an MP3 with a new name and change the line in `audio.js`: browsers keep the old file for a week if the name stays the same. For new text, add the MP3 and a line in `audio.js`. If a text has no file, the visitor’s device voice reads it.
 
-The current clips were made with [Kokoro](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0) and checked with two speech recognisers.
+Most single words are recordings of native speakers, listed with their licences in `public/audio/README.md`. Letters, sentences, conversations and the remaining words were made with [Kokoro](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0). All were checked with two speech recognisers.
 
 ## Add a lesson
 
