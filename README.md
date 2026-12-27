@@ -17,6 +17,7 @@ npx serve public
 | `src/privacy.html` | Privacy policy |
 | `src/guides.mjs` | Reading sections under the charts, words and test |
 | `src/tips.txt` | Memory tip and animation for each word |
+| `src/sets.txt` | Micro course: sets of five words |
 | `public/pics/` | Pictures for the animations, from Fluent Emoji (MIT) |
 | `build.mjs` | Writes the pages and sitemap into `public/` |
 | `public/css/style.css` | All styles, light and dark |

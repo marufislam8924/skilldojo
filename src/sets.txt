@@ -1,0 +1,44 @@
+# Micro course sets of five. address | title | five words
+first-words|Your first five|はい いいえ 私 名前 日本
+animals|Animals and flowers|犬 猫 魚 花 雪
+drinks|Drinks and bread|水 お茶 コーヒー 牛乳 パン
+one-to-five|Count to five|一 二 三 四 五
+six-to-ten|Six to ten|六 七 八 九 十
+family|My family|父 母 家族 子ども 友達
+brothers-and-sisters|Brothers and sisters|兄 姉 弟 妹 大人
+people|People and jobs|学生 先生 会社員 医者 人
+this-and-that|This, that, what?|これ それ あれ 何 だれ
+where|Where is the toilet?|どこ トイレ ここ そこ あそこ
+in-my-bag|In my bag|かばん 鍵 本 傘 電話
+getting-around|Getting around|車 電車 バス 自転車 飛行機
+on-the-plate|On the plate|ご飯 肉 卵 野菜 果物
+meals|Three meals|食べる 飲む 朝ご飯 昼ご飯 晩ご飯
+kitchen|Salt, sugar, tasty|おいしい 塩 砂糖 お菓子 食堂
+parts-of-the-day|Morning to night|朝 昼 夜 午前 午後
+today|Today and tomorrow|今日 明日 昨日 今 毎日
+weekdays|Monday to Friday|月曜日 火曜日 水曜日 木曜日 金曜日
+weekend|The weekend and the week|土曜日 日曜日 今週 来週 先週
+time|Time and birthdays|時間 時計 誕生日 来年 去年
+money|Big numbers and money|お金 いくら 百 千 一万
+around-town|Around town|駅 銀行 病院 店 公園
+school|School and homework|学校 大学 図書館 辞書 宿題
+at-home|At home|家 部屋 窓 机 いす
+directions|Left and right|右 左 前 後ろ 隣
+in-and-out|In, out and about|町 道 国 外 中
+clothes|What to wear|服 靴 帽子 かばん 傘
+colours|Colours|赤い 青い 白い 黒い きれい
+weather|The weather|天気 雨 暑い 寒い 冷たい
+post|Letters and tickets|手紙 郵便局 新聞 切符 電話
+fun|Films, music, fun|映画 音楽 写真 楽しい 好き
+work|A day at work|会社 仕事 働く 忙しい 休む
+coming-and-going|Coming and going|行く 来る 帰る 入る 出る
+read-and-speak|Read, write, speak|読む 書く 話す 聞く 見る
+learning|Learn and forget|勉強する 習う 教える 分かる 忘れる
+daily-routine|Get up, wash, sleep|起きる 洗う する 寝る 薬
+moving|Walk, swim, sit|歩く 泳ぐ 乗る 立つ 座る
+shopping|Going shopping|買う 高い 安い 新しい 古い
+meeting|Meet and wait|会う 待つ 持つ ある いる
+doing|Make it, use it|作る 使う 開ける 閉める 便利
+sizes|Big and small|大きい 小さい 長い 短い 多い
+feelings|Good, bad, easy|いい 悪い 元気 易しい 難しい
+near-and-far|Near, far, famous|近い 遠い 少ない 静か 有名

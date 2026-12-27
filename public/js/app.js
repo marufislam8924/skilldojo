@@ -23,7 +23,7 @@ if(!mem.cl){mem.cl={};mem.done.forEach(n=>[1,2,3].forEach(k=>{const c=1+n*3+k-0;
 const store=()=>{mem.at=Date.now();try{localStorage.setItem('skilldojo',JSON.stringify(mem))}catch(e){}if(window.skill.onsave)window.skill.onsave()};
 const save=()=>{store();course()},stamp=()=>Math.floor(Date.now()/6e4);
 /* used by the sign-in script */
-window.skill={get:()=>mem,set:m=>{mem=m;try{localStorage.setItem('skilldojo',JSON.stringify(mem))}catch(e){}course();if($('rev')&&!R)rev()},clear:()=>{mem={done:[],cl:{}};try{localStorage.removeItem('skilldojo')}catch(e){}course()}};
+window.skill={get:()=>mem,set:m=>{mem=m;try{localStorage.setItem('skilldojo',JSON.stringify(mem))}catch(e){}course();mdone();if($('rev')&&!R)rev()},clear:()=>{mem={done:[],cl:{}};try{localStorage.removeItem('skilldojo')}catch(e){}course()}};
 const today=()=>{const d=new Date();return Math.floor((d-d.getTimezoneOffset()*6e4)/864e5)};
 const mark=()=>{const t=today();mem.days=(mem.days||[]).filter(d=>d>t-400&&d!==t);mem.days.push(t)};
 const streak=()=>{const D=new Set(mem.days||[]),t=today();let d=D.has(t)?t:t-1,n=0;while(D.has(d)){n++;d--}return n};
@@ -183,6 +183,26 @@ const revTap=(b,D)=>{const t=today();
   if(q.a===0){if(q.again)mem.r[k]=[0,t+1,stamp()];else{R.ok++;mem.r[k]=[Math.min(x[0]+1,5),t+GAP[Math.min(x[0],5)],stamp()]}}else{mem.r[k]=[0,t,stamp()];R.Q.push({w:q.w,again:q.c.t})}
   if(!q.again)R.n++;save();rev();say(wsay(q.w))}};
 
+/* micro course: five words, then a quick game. mem.mc: set → best score */
+let U=null;
+const mset=()=>SETS[+$('mic').dataset.i],mword=k=>ALL.find(w=>w[0]===k),rom=w=>`${w[1]} (${w[2]})`;
+const micro=()=>{const el=$('mic'),[slug,,ks]=mset();
+ if(!U){el.innerHTML=`<div class="up ctr"><div class="mp big">${mset()[3].map(x=>`<img src="/pics/${x}.svg" alt="">`).join('')}</div><p class="ex">Five words, about two minutes</p><p class="soft">Turn your sound on.${mem.mc&&mem.mc[slug]!=null?` Your best: ${mem.mc[slug]} of 5.`:''}</p><button class="go" data-ug="1" style="width:100%">Start</button></div>`;return}
+ const dots=`<div class="dots" aria-label="Progress">${Array.from({length:10},(_,i)=>`<i class="${i<(U.q?5+Math.min(U.i,5):U.i+1)?'on':''}"></i>`).join('')}</div>`;
+ if(!U.q){const w=mword(ks[U.i]);el.innerHTML=dots+`<div class="up ctr">${scene(TIPS[w[0]][2])}<p class="huge" lang="ja" style="font-size:clamp(38px,11vw,60px);margin:14px 0 0">${w[1]}</p><p class="soft" style="margin:0">${w[2]}${w[0]!==w[1]?` · <span lang="ja">${w[0]}</span>`:''}</p><p class="ex" style="margin:4px 0 10px">${w[3]}</p><div class="tip" style="margin:0"><p style="margin-top:0">${TIPS[w[0]][1].replace(/\*([^*]+)\*/g,'<b>$1</b>')}</p></div><div class="mrow">${spk(wsay(w),'lg')}<button class="go" data-un="1">${U.i<4?'Next word':'Play the game'}</button></div></div>`;return}
+ if(U.i>=U.q.length){const nx=SETS[(+el.dataset.i+1)%SETS.length];el.innerHTML=`<div class="up ctr"><div class="stamp">${U.ok}/5</div><h2 style="margin:12px 0 4px">${U.ok===5?'All five':U.ok>2?'Nice work':'Good start'}</h2><p>They’ll come back in your daily review tomorrow. ${streak()}-day streak.</p><div class="mdone">${ks.map(k=>{const w=mword(k);return `<div>${spk(wsay(w))}<span><b lang="ja">${w[1]}</b> <span class="soft">${w[2]}</span><br>${w[3]}</span></div>`}).join('')}</div><a class="btn go" href="/micro/${nx[0]}" style="width:100%">Next: ${nx[1]}</a><div class="row" style="justify-content:center;margin-top:14px"><button data-ug="1">Play again</button><a class="btn" href="/micro">All sets</a></div></div>`;return}
+ const q=U.q[U.i],w=mword(q.k),sh=q.a!=null;
+ el.innerHTML=dots+`<div class="up"><p class="soft ctr">${q.pic?'Which word is this?':'Listen. What does it mean?'}</p>${q.pic||sh?scene(TIPS[q.k][2]):''}${q.pic&&!sh?'':`<div class="ctr" style="margin:10px 0">${spk(wsay(w),'lg')}</div>`}<div style="margin-top:14px">${opts(q.o,q.ord,q.a,sh,0)}</div>${sh?`<p class="why"><b>${q.a===0?'Right.':'Not this time.'}</b> ${rom(w)}: ${w[3]}. ${q.a?TIPS[q.k][1].replace(/\*([^*]+)\*/g,'<b>$1</b>'):''}</p><div class="nx"><span></span><button class="go" data-un="1">${U.i<U.q.length-1?'Next':'See my score'}</button></div>`:''}</div>`};
+const usay=()=>{const ks=mset()[2],q=U.q&&U.q[U.i];if(!U.q)say(wsay(mword(ks[U.i])));else if(q&&!q.pic)say(wsay(mword(q.k)),$('mic').querySelector('.sp'))};
+const micTap=(b,D)=>{const [slug,,ks]=mset(),t=today();
+ if(D.ug){U={i:0,ok:0,miss:{}};micro();usay();$('mic').scrollIntoView({block:'center'})}
+ else if(D.un){U.i++;
+  if(!U.q&&U.i>4){U.i=0;U.q=mix(5).map((n,i)=>{const w=mword(ks[n]),p=i%2===0,o=[n,...mix(5).filter(x=>x!==n).slice(0,3)].map(x=>p?rom(mword(ks[x])):mword(ks[x])[3]);return {k:ks[n],pic:p,o,ord:mix(4)}})}
+  if(U.q&&U.i>=U.q.length){mem.r=mem.r||{};ks.forEach(k=>{if(U.miss[k])mem.r[k]=[0,t+1,stamp()];else if(!mem.r[k])mem.r[k]=[1,t+1,stamp()]});mem.mc=mem.mc||{};mem.mc[slug]=Math.max(mem.mc[slug]||0,U.ok);mark();save();if(window.gtag)gtag('event','micro_complete',{set:slug,score:U.ok})}
+  micro();usay()}
+ else if(D.q){const q=U.q[U.i];q.a=+D.o;if(q.a===0){if(!q.again)U.ok++}else{U.miss[q.k]=1;U.q.push({...q,a:null,again:1,ord:mix(4)})}micro();say(wsay(mword(q.k)))}};
+const mdone=()=>{const c=document.querySelectorAll('[data-mc]');c.forEach(x=>x.classList.toggle('ok',!!(mem.mc&&mem.mc[x.dataset.mc]!=null)));if($('mstat')){const n=Object.keys(mem.mc||{}).length;$('mstat').textContent=n?`${n} of ${c.length} sets done.`:''}};
+
 /* listening practice */
 let H=null;
 const lis=()=>{const el=$('lis');
@@ -202,6 +222,7 @@ document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)r
  else if(D.slow){mem.slow=mem.slow?0:1;document.querySelectorAll('[data-slow]').forEach(x=>x.setAttribute('aria-pressed',!!mem.slow));save()}
  else if(b.closest('#rev'))revTap(b,D);
  else if(b.closest('#lis'))lisTap(b,D);
+ else if(b.closest('#mic'))micTap(b,D);
  else if(D.ink){b.innerHTML=ink(D.ink,1);if(!D.mute)say(D.ink)}
  else if(D.k||D.re){const x=b.closest('.lb'),i=+(D.k||D.re);if(D.k){x.querySelectorAll('[data-k]').forEach(y=>y.setAttribute('aria-pressed',y===b));say(HI[i])}const p=x.querySelector('.pad');p.innerHTML=padH(x.dataset.kt,i);if(D.k&&innerWidth<=700&&p.getBoundingClientRect().top<120)p.scrollIntoView({block:'center',behavior:'smooth'})}
  else if(D.mi){M[D.mi]=1;mini();say(D.mi==='c'?'ねこ':'いぬ')}
@@ -218,5 +239,7 @@ if($('mini'))mini();
 if($('mock'))mock();
 if($('rev')){rev();$('rev').addEventListener('change',e=>{if(e.target.id==='exd'&&e.target.value){mem.exam=e.target.value;save();rev()}})}
 if($('lis'))lis();
+if($('mic'))micro();
+mdone();
 if($('cls')){const c=+$('cls').dataset.c,f=CL[c-1].st.findIndex((x,i)=>!done(c,i));P.c=c;open(f<0?0:f)}
 }
