@@ -44,3 +44,12 @@ Progress is kept in the visitor's browser (`localStorage`, key `skilldojo`). The
 ## Credits
 
 Stroke order data comes from [KanjiVG](https://kanjivg.tagaini.net) by Ulrich Apel, under [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). `js/strokes.js` is shared under the same licence. Keep the credit in the site footer.
+
+## Google sign-in
+
+Sign-in is off until `src/firebase.json` exists. It holds the web app settings from the Firebase console (Project settings, Your apps). They are public by design. Then run `node build.mjs`.
+
+After changing `src/account.mjs` or `src/fb.mjs`, rebuild the script:
+
+    npm i --no-save firebase esbuild
+    npx esbuild src/account.mjs --bundle --minify --format=iife --target=es2020 --outfile=public/js/account.js

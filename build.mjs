@@ -65,7 +65,15 @@ add('/listening', 'JLPT N5 listening practice with audio and scripts | SkillDojo
   fill(section('listening'), 'lis', '<div class="up"><p>Listen to short conversations and answer as you would in the exam. Each one has a script and an explanation.</p></div>') + G.listening, '/n5-practice-test');
 add('/live-classes', 'Live Japanese classes | SkillDojo', 'Small online Japanese groups with a teacher. Check here for open dates, and start with the free classes until then.', section('live-classes'));
 add('/japan-guide', 'Studying or working in Japan: which Japanese level you need | SkillDojo', 'Student, Specified Skilled Worker or professional job: the three common routes to Japan and the Japanese level each one needs.', section('japan-guide'));
-add('/privacy', 'Privacy policy | SkillDojo', 'What SkillDojo collects when you use the site, why, and how to turn it off.', `<section class="view band">${read('src/privacy.html')}</section>`);
+// Google sign-in is included only when src/firebase.json exists (the web app settings from the Firebase console).
+const FB = fs.existsSync(new URL('src/firebase.json', import.meta.url)) ? JSON.parse(read('src/firebase.json')) : null;
+if (FB) add('/account', 'Your account | SkillDojo', 'Sign in with Google to keep your Japanese classes, review words and streak on every device.', '<section class="view band"><div class="nar"><h1>Your account</h1><div id="account" aria-live="polite"><div class="up"><p>Loading…</p></div></div></div></section>');
+const privacy = !FB ? read('src/privacy.html') : read('src/privacy.html')
+  .replace('They aren’t sent to us.', 'They aren’t sent to us unless you sign in.')
+  .replace('and we don’t ask for your name, email or phone number.', 'and we don’t ask for your phone number.')
+  .replace('<h2>Google Analytics</h2>', '<h2>If you sign in with Google</h2><p>Signing in is optional. Google gives us your name, email address and profile picture, and we save your class progress, review words, study days and exam date to your account. We use them only to run your account and carry your progress between devices. They’re stored with Firebase, a Google service.</p><p>You can delete your account and its saved progress at any time on the <a href="/account">account page</a>.</p>\n<h2>Google Analytics</h2>')
+  .replace('The new site doesn’t use them. Email us from the same address and we’ll delete them.', 'If you sign in here with the same Google account, deleting your account removes that older progress too. You can also email us from the same address and we’ll delete it.');
+add('/privacy', 'Privacy policy | SkillDojo', 'What SkillDojo collects when you use the site, why, and how to turn it off.', `<section class="view band">${privacy}</section>`);
 add('/404', 'Page not found | SkillDojo', 'This page has moved or no longer exists.', '<section class="view band"><div class="nar"><h1>This page isn’t here any more</h1><p>SkillDojo has a new set of classes, so some old pages are gone. Start with the first class, or look through the full list.</p><div class="row"><a class="btn go" href="/class-1">Start class 1</a><a class="btn" href="/classes">See all classes</a></div></div></section>');
 
 const [head0, rest] = T.split('<main>'), foot = rest.slice(rest.indexOf('</main>'));
@@ -80,7 +88,7 @@ const ld = p => {
   return `<script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@graph': g }).replace(/</g, '\\u003c')}</script>\n`;
 };
 for (const p of pages) {
-  const url = SITE + p.path, nf = p.path === '/404';
+  const url = SITE + p.path, nf = p.path === '/404' || p.path === '/account';
   const head = head0.replace(/<title>[\s\S]*?(?=<meta name="theme-color")/, `<title>${attr(p.title)}</title>
 <meta name="description" content="${attr(p.desc)}">
 ${nf ? '<meta name="robots" content="noindex">' : `<link rel="canonical" href="${url}">
@@ -94,9 +102,11 @@ ${nf ? '<meta name="robots" content="noindex">' : `<link rel="canonical" href="$
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 ${nf ? '' : ld(p)}${p.extra ? p.extra + '\n' : ''}`).replace(p.nav ? `<a href="${p.nav}">` : /$^/, `<a href="${p.nav}" aria-current="page">`);
-  fs.writeFileSync(new URL('public' + (p.path === '/' ? '/index' : p.path) + '.html', import.meta.url), head + '<main>\n' + p.main + '\n' + foot);
+    const out = head + '<main>\n' + p.main + '\n' + foot;
+  const signin = !FB ? out : out.replace('</nav></header>', '</nav><a id="acc" href="/account">Sign in</a></header>').replace('</body>', `<script>window.FIREBASE=${JSON.stringify(FB)};if(${p.path === '/account'}||localStorage.getItem('skilldojo-in'))addEventListener('DOMContentLoaded',()=>{const s=document.createElement('script');s.src='/js/account.js';document.body.append(s)})</script>\n</body>`);
+  fs.writeFileSync(new URL('public' + (p.path === '/' ? '/index' : p.path) + '.html', import.meta.url), signin);
 }
-const live = pages.filter(p => p.path !== '/404');
+const live = pages.filter(p => p.path !== '/404' && p.path !== '/account');
 fs.writeFileSync(new URL('public/sitemap.xml', import.meta.url), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${live.map(p => `<url><loc>${SITE}${p.path}</loc></url>`).join('\n')}\n</urlset>\n`);
 fs.writeFileSync(new URL('public/robots.txt', import.meta.url), `User-agent: *\nAllow: /\n\nSitemap: ${SITE}/sitemap.xml\n`);
 console.log(pages.length + ' pages written');

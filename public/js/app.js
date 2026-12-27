@@ -20,7 +20,10 @@ const HOW={letters:'Tap a letter, listen, and copy the strokes on paper. Go row 
 
 let mem={done:[]};try{const m=JSON.parse(localStorage.getItem('skilldojo')||'null');if(m&&Array.isArray(m.done))mem=m}catch(e){}
 if(!mem.cl){mem.cl={};mem.done.forEach(n=>[1,2,3].forEach(k=>{const c=1+n*3+k-0;if(CL[c-1])mem.cl[c]=CL[c-1].st.map(()=>1)}))}
-const save=()=>{try{localStorage.setItem('skilldojo',JSON.stringify(mem))}catch(e){}course()};
+const store=()=>{mem.at=Date.now();try{localStorage.setItem('skilldojo',JSON.stringify(mem))}catch(e){}if(window.skill.onsave)window.skill.onsave()};
+const save=()=>{store();course()},stamp=()=>Math.floor(Date.now()/6e4);
+/* used by the sign-in script */
+window.skill={get:()=>mem,set:m=>{mem=m;try{localStorage.setItem('skilldojo',JSON.stringify(mem))}catch(e){}course();if($('rev')&&!R)rev()},clear:()=>{mem={done:[],cl:{}};try{localStorage.removeItem('skilldojo')}catch(e){}course()}};
 const today=()=>{const d=new Date();return Math.floor((d-d.getTimezoneOffset()*6e4)/864e5)};
 const mark=()=>{const t=today();mem.days=(mem.days||[]).filter(d=>d>t-400&&d!==t);mem.days.push(t)};
 const streak=()=>{const D=new Set(mem.days||[]),t=today();let d=D.has(t)?t:t-1,n=0;while(D.has(d)){n++;d--}return n};
@@ -73,7 +76,7 @@ const newQuiz=q=>{const Q=make(q);return {q,Q:Q.map(x=>({...x,ord:mix(x.o.length
 let P={v:3,c:0,s:0,z:{}};
 const step=()=>CL[P.c-1].st[P.s];
 const open=(s,go)=>{P.s=s;const x=step();P.z=x.y==='quiz'?{on:0}:x.y==='order'?{i:0,got:[],ord:mix(PR[x.l].order[0].length-1)}:{i:0,show:0};draw();if(go)$('step').scrollIntoView({block:'start',behavior:'smooth'})};
-const tick2=()=>{const c=P.c,was=full(c);(mem.cl[c]=mem.cl[c]||[])[P.s]=1;mem.cl[c]=CL[c-1].st.map((x,i)=>mem.cl[c][i]?1:0);save();mark();if(step().y==='words'){mem.r=mem.r||{};LESSONS[step().l].words.forEach(w=>{if(!mem.r[w[0]])mem.r[w[0]]=[0,today()]})}try{localStorage.setItem('skilldojo',JSON.stringify(mem))}catch(e){}if(!was&&full(c)&&window.gtag)gtag('event','class_complete',{class_number:c})};
+const tick2=()=>{const c=P.c,was=full(c);(mem.cl[c]=mem.cl[c]||[])[P.s]=1;mem.cl[c]=CL[c-1].st.map((x,i)=>mem.cl[c][i]?1:0);save();mark();if(step().y==='words'){mem.r=mem.r||{};LESSONS[step().l].words.forEach(w=>{if(!mem.r[w[0]])mem.r[w[0]]=[0,today(),stamp()]})}store();if(!was&&full(c)&&window.gtag)gtag('event','class_complete',{class_number:c})};
 const draw=()=>{const C=CL[P.c-1],n=C.st.length,end=P.s>=n,dn=C.st.filter((x,i)=>done(P.c,i)).length;
  $('cls').innerHTML=`<a class="btn" href="/classes" style="min-height:44px;padding:8px 16px">All classes</a> ${slowB()}<h1 style="font-size:clamp(28px,4.6vw,40px);margin:20px 0 16px">Class ${P.c} <span class="ht"><span class="tag">${C.t}</span>${C.sub?` <span class="tag">${C.sub}</span>`:''}</span></h1>
  <div class="dn"><div class="row" style="justify-content:space-between"><h2 class="h3" style="margin:0">Today’s class</h2><span class="soft">${n} steps · about ${mins(P.c)} min</span></div><ol class="sl">${C.st.map((x,i)=>`<li><button data-st="${i}" ${i===P.s?'aria-current="step"':''} class="${done(P.c,i)?'ok':''}"><i>${done(P.c,i)?'✓':i+1}</i><span>${x.n}<small>${x.y==='quiz'?make(x.q).length+' questions · 70% to pass':x.d}</small></span><small>${x.m} min</small></button></li>`).join('')}</ol></div>
@@ -108,7 +111,7 @@ const player2=(b,D)=>{const z=P.z,x=step();
  else if(D.on){z.i++;z.got=[];const o=PR[x.l].order[z.i];if(o)z.ord=mix(o.length-1);body()}
  else if(D.qs){P.z=newQuiz(x.q);body()}
  else if(D.qn){z.i++;z.a=null;if(z.i>=z.line.length&&z.ok/z.Q.length>=.7){tick2();const k=P.z;draw();P.z=k}body()}
- else if(D.q){z.a=+D.o;const f=z.i<z.Q.length;if(z.a===0){if(f)z.ok++}else{z.line.push(z.line[z.i]);const k=z.Q[z.line[z.i]].k;if(k){mem.r=mem.r||{};mem.r[k]=[0,today()];save()}}body(1)}};
+ else if(D.q){z.a=+D.o;const f=z.i<z.Q.length;if(z.a===0){if(f)z.ok++}else{z.line.push(z.line[z.i]);const k=z.Q[z.line[z.i]].k;if(k){mem.r=mem.r||{};mem.r[k]=[0,today(),stamp()];save()}}body(1)}};
 
 /* 30-second class on the home page */
 const CAT=`<svg viewBox="0 0 150 140" aria-hidden="true"><g class="tail"><path d="M112 118q28-4 22-34" fill="none" stroke="#e08a3c" stroke-width="11" stroke-linecap="round"/></g><path fill="#e08a3c" d="M40 130q-4-46 34-48 40 2 38 48z"/><path fill="#c9732a" d="M94 92q18 12 18 38H92z"/><path fill="#e08a3c" d="m40 24 20 14h28l20-14 2 38q-2 30-36 30T38 62z"/><path fill="#f7c9a0" d="m46 34 10 8-9 9zM102 34l-10 8 9 9z"/><path fill="#fff4e4" d="M58 70q16-12 32 0-2 18-16 18T58 70zM60 130q0-26 14-28 14 2 14 28z"/><g class="eye" fill="#2b3042"><ellipse cx="60" cy="58" rx="4.5" ry="6"/><ellipse cx="88" cy="58" rx="4.5" ry="6"/></g><path fill="#cf3a2b" d="M70 70h8l-4 5z"/><path d="M50 74H34M50 79l-15 4M98 74h16M98 79l15 4M74 75v4q-5 5-9 1M74 79q5 5 9 1" fill="none" stroke="#2b3042" stroke-width="2" stroke-linecap="round"/></svg>`;
@@ -169,9 +172,9 @@ const revTap=(b,D)=>{const t=today();
  if(D.rs){R={Q:plan(+D.rs>1?+D.rs:0),i:0,ok:0,n:0};rev();auto();scrollTo(0,0)}
  else if(D.rh){R=null;rev()}
  else if(D.ex){mem.exam=D.ex;save();rev()}
- else if(D.rn){const q=R.Q[R.i];if(q.intro){mem.r[key(q.w)]=[0,t];mem.nw=mem.nw&&mem.nw[0]===t?[t,mem.nw[1]+1]:[t,1];save()}R.i++;if(R.i>=R.Q.length&&window.gtag)gtag('event','review_complete',{words:R.n});rev();auto()}
+ else if(D.rn){const q=R.Q[R.i];if(q.intro){mem.r[key(q.w)]=[0,t,stamp()];mem.nw=mem.nw&&mem.nw[0]===t?[t,mem.nw[1]+1]:[t,1];save()}R.i++;if(R.i>=R.Q.length&&window.gtag)gtag('event','review_complete',{words:R.n});rev();auto()}
  else if(D.q&&R){const q=R.Q[R.i],k=key(q.w),x=mem.r[k]||[0,t];q.a=+D.o;mark();
-  if(q.a===0){if(q.again)mem.r[k]=[0,t+1];else{R.ok++;mem.r[k]=[Math.min(x[0]+1,5),t+GAP[Math.min(x[0],5)]]}}else{mem.r[k]=[0,t];R.Q.push({w:q.w,again:q.c.t})}
+  if(q.a===0){if(q.again)mem.r[k]=[0,t+1,stamp()];else{R.ok++;mem.r[k]=[Math.min(x[0]+1,5),t+GAP[Math.min(x[0],5)],stamp()]}}else{mem.r[k]=[0,t,stamp()];R.Q.push({w:q.w,again:q.c.t})}
   if(!q.again)R.n++;save();rev();say(wsay(q.w))}};
 
 /* listening practice */
