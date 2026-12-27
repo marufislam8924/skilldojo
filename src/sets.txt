@@ -42,3 +42,11 @@ doing|Make it, use it|作る 使う 開ける 閉める 便利
 sizes|Big and small|大きい 小さい 長い 短い 多い
 feelings|Good, bad, easy|いい 悪い 元気 易しい 難しい
 near-and-far|Near, far, famous|近い 遠い 少ない 静か 有名
+polite-day|Your day, politely|起きます 働きます 勉強します 寝ます 何時
+polite-going|Go, come, go home|行きます 来ます 帰ります 歩いて いっしょに
+eat-and-buy|Eat, drink, buy|食べます 飲みます 買います 見ます 書きます
+give-and-borrow|Give, lend, borrow|プレゼント あげます もらいます 貸します 借ります
+good-and-bad-at|Good at it, bad at it|スポーツ 歌 上手 下手 嫌い
+languages|Languages and cooking|日本語 英語 料理 分かります 好き
+in-the-room|What’s in the box?|箱 上 下 あります います
+little-words|Little words|とても 少し もう 時 半
