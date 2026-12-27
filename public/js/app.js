@@ -58,6 +58,7 @@ const nextUp=()=>{const c=CL.findIndex((x,i)=>!full(i+1))+1;if(c)return ['/class
 const course=()=>{const n=nextUp(),any=Object.keys(mem.cl).length||Object.keys(mem.ls).length,txt=!n?'Take the practice test':any||n[2]?'Continue: '+n[1]:'Start class 1';
  if($('hi')){const k=streak(),u=dueN();$('hi').hidden=!k&&!u;$('hi').innerHTML=`<b>${k?k+'-day streak':'Welcome back'}</b> <span class="soft">${u?u+(u===1?' word':' words')+' to review':'Nothing due right now'}</span> <a href="/review">${u?'Start':'Learn new words'}</a>`}
  ['cta','cta2'].forEach(i=>{if(!$(i))return;$(i).href=n?n[0]:'/n5-practice-test';$(i).textContent=txt});
+ const l=LESSONS.findIndex((x,i)=>!lfull(i+1))+1||1;document.querySelectorAll('[data-sec]').forEach(x=>x.href='/lesson-'+l+'#'+x.dataset.sec);
  document.querySelectorAll('[data-cl]').forEach(x=>x.classList.toggle('ok',full(+x.dataset.cl)));
  document.querySelectorAll('[data-ls]').forEach(x=>{const p=lparts(+x.dataset.ls);x.classList.toggle('ok',p.every(v=>v));x.querySelectorAll('.lp i').forEach((e,i)=>e.classList.toggle('on',p[i]))});
  document.querySelectorAll('[data-cl],[data-ls]').forEach(x=>x.classList.toggle('now',!!n&&x.getAttribute('href')===n[0]))};
@@ -268,7 +269,9 @@ if($('mock'))mock();
 if($('rev')){rev();$('rev').addEventListener('change',e=>{if(e.target.id==='exd'&&e.target.value){mem.exam=e.target.value;save();rev()}})}
 if($('lis'))lis();
 if($('mic'))micro();
-if($('les'))lesson();
+if($('les')){lesson();
+ /* /lesson-1#grammar opens that section. The hash is then dropped, so a reload shows the lesson cover. */
+ const t=LT.findIndex(x=>'#'+x.toLowerCase()===location.hash);if(t>=0){history.replaceState(null,'',location.pathname);$('les').querySelector(`[data-lt="${t}"]`).click()}}
 mdone();
 if($('cls')){const c=+$('cls').dataset.c,f=CL[c-1].st.findIndex((x,i)=>!done(c,i));P.c=c;open(f<0?0:f)}
 }
