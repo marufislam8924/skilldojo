@@ -103,6 +103,36 @@
       "permanent": true
     },
     {
+      "source": "/hiragana-guide/(.*)",
+      "destination": "/hiragana",
+      "permanent": true
+    },
+    {
+      "source": "/hiragana-chart",
+      "destination": "/hiragana",
+      "permanent": true
+    },
+    {
+      "source": "/blog/hiragana-chart",
+      "destination": "/hiragana",
+      "permanent": true
+    },
+    {
+      "source": "/katakana-chart",
+      "destination": "/katakana",
+      "permanent": true
+    },
+    {
+      "source": "/jlpt-n5-vocabulary",
+      "destination": "/words",
+      "permanent": true
+    },
+    {
+      "source": "/courses",
+      "destination": "/classes",
+      "permanent": true
+    },
+    {
       "source": "/class-5",
       "destination": "/lesson-1",
       "permanent": true
