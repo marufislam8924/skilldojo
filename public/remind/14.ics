@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SkillDojo//Daily reminder//EN
+BEGIN:VEVENT
+UID:daily-14@skilldojojp.com
+DTSTAMP:20261229T000000Z
+DTSTART:20261229T140000
+DURATION:PT10M
+RRULE:FREQ=DAILY
+SUMMARY:Japanese: 8 words are waiting
+DESCRIPTION:https://www.skilldojojp.com/review
+URL:https://www.skilldojojp.com/review
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Japanese: 8 words are waiting
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR

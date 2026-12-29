@@ -251,3 +251,179 @@
 上|ooh, eh|“*Ooh*, *eh*? What’s that up there, above us?”|eyes:sway up-arrow:float
 下|she, ta(-da)|“Where’s *she*?” “*Ta*-da!” Under the table.|woman:peek down-arrow:drop
 箱|ha, co(ld)|“*Ha*! *Co*ld pizza, still in its box.”|face-savoring-food:bob package:hop
+一つ|heat, oats, oo|“*Heat* the *oats*… *oo*!” One bowl is enough.|bowl-with-spoon:pulse keycap-1:hop
+二つ|foot, oats, oo|My *foot*’s in the *oats*. *Oo*! Make that two bowls.|foot:drop keycap-2:hop
+三つ|meets, oo|Everyone *meets* at three. *Oo*, all three of us came!|handshake:shake keycap-3:hop
+一人|hi(t), Tori|The *hi*t singer *Tori* stands on the stage alone.|microphone:shake person-standing:sway
+二人|foo(d), Tari|*Foo*d for *Tari* and me. A table for two people.|fork-and-knife:sway people-hugging:pulse
+枚|my|“That’s *my* photo!” Photos and paper are flat.|framed-picture:tilt page-facing-up:float
+台|die|“The engine will *die*!” Cars and machines.|automobile:run laptop:shake
+りんご|ring, go|“*Ring*!” The bell says *go*, and everyone grabs an apple.|bell:shake red-apple:hop
+切手|kit, tay|The sewing *kit* came by post, with a *te*n-yen stamp on it.|package:hop envelope:fly
+兄弟|Kyo(to), die|In *Kyo*to, brothers would *die* for each other.|people-hugging:pulse map-of-japan:pulse
+全部で|Zen, boo, day|*Zen* monk, a ghost’s “*boo*”, a sunny *day*: count it all together.|person-in-lotus-position:float ghost:float sun:spin
+だけ|da(d), ke(g)|*Da*d has a *ke*g, but only one.|man:bob beer-mug:tilt
+春|ha, ru(n)|“*Ha*! *Ru*n outside!” The flowers are out. It’s spring.|person-running:run cherry-blossom:float
+夏|nuts|It’s so hot that everyone goes *nuts* in summer.|hot-face:shake sun:spin
+秋|a key|I found *a key* under the red autumn leaves.|maple-leaf:drop key:peek
+冬|foo(t), you|My *foo*t is frozen, and *you*? That’s winter.|foot:shake snowman:sway
+季節|kiss it, Sue|“*Kiss it*, *Sue*!” Every season gets a goodbye.|kiss-mark:pulse calendar:tilt
+海|oo, me|“*Oo*, *me* first!” Into the sea.|person-running:run water-wave:sway
+山|yam, ma|“*Yam*, *Ma*?” We eat yams on top of the mountain.|roasted-sweet-potato:hop mountain:still
+速い|high, ya|“*Hi*, *ya*… bye!” He was so fast.|waving-hand:shake racing-car:run
+暖かい|a tatt(oo), a kite|*A tatt*oo of *a ki*te on a warm sunny day.|kite:fly sun:spin
+涼しい|Sue’s, she|“*Sue’s* fan is on. *She* feels cool now.”|woman:bob folding-hand-fan:shake
+どちら|doe, cheer, ah|Two *does*. *Chee*r for one, *ah*, but which?|deer:hop thinking-face:tilt
+一番|itchy, ban|An *itchy ban*dage? It’s the worst. Number one!|adhesive-bandage:shake 1st-place-medal:pulse
+ほしい|ho, she|“*Ho*! *She* wants it!”|woman:hop wrapped-gift:shake
+旅行|rio, ko(ala)|From *Rio* to see a *ko*ala: what a trip!|airplane:fly koala:sway
+週末|shoe, mats|Take off your *shoes* and lie on the *mats*. It’s the weekend.|running-shoe:drop couch-and-lamp:still
+買い物|kai, mono|*Kai* has only one bag, a *mono*-bag, for his shopping.|person-walking:run shopping-bags:hop
+散歩|sun, po(ny)|Walk in the *sun* with a *po*ny.|sun:spin horse:run
+食事|shock, G|“What a *shock*, *gee*! This meal is huge.”|astonished-face:shake pot-of-food:pulse
+プール|pool|It’s the English word *pool*, stretched out.|person-swimming:sway goggles:bob
+遊びます|a sober, mas(k)|Nobody is *a sobe*r face in a *mas*k. We’re playing!|performing-arts:sway kite:fly
+泳ぎます|oh, yogi, mas(ter)|“*Oh*! The *yogi mas*ter can swim!”|person-in-lotus-position:float person-swimming:sway
+会います|I, mas(k)|“*I* wore a *mas*k, but you knew me when we met.”|performing-arts:tilt handshake:shake
+疲れます|scar, ray, mas(sage)|The *scar*y sting*ray* chased me. I need a *mas*sage. I’m tired.|person-running:run tired-face:breathe
+何か|nanny, ka(ngaroo)|*Nanny* has a *ka*ngaroo, or something, in her bag.|kangaroo:peek red-question-mark:pulse
+待ちます|match, ee, mas(ter)|“The *match*… *ee*, *mas*ter, when does it start?” Just wait.|soccer-ball:hop hourglass-not-done:tilt
+話します|Hannah, she, mas(ter)|*Hannah*? *She*’s the *mas*ter of talking.|woman:bob speech-balloon:pulse
+教えます|oh, she, eh, mas(ter)|“*Oh*, *she*, *eh*? She’s the *mas*ter who teaches us.”|woman-teacher:bob books:hop
+手伝います|Ted, sue, die, mas(k)|*Te*d and *Su*e *di*g out the *mas*ks. They always help.|man:bob handshake:pulse
+見せます|me, say, mas(k)|“Show *me*,” I *say*, and she lifts the *mas*k.|performing-arts:tilt eyes:sway
+使います|scar, eye, mas(cara)|She uses *mas*cara to hide the *scar* by her *eye*.|eye:pulse lipstick:sway
+急ぎます|ee, so, gi, mas(ter)|“*Ee*, *so* late! My *gi*, *mas*ter!” He runs to judo.|martial-arts-uniform:shake person-running:run
+住所|ju(ly), show|The *Ju*ly *show* is on at this address.|ticket:tilt house-with-garden:still
+地図|cheese|I drew the map on a slice of *cheese*.|cheese-wedge:sway world-map:tilt
+荷物|knee, mots|My *knee* hurts. Carrying *mo*re *tsu*itcases is hard.|leg:shake luggage:hop
+ゆっくり|you, curry|*You* eat the *curry* slowly, because it’s hot.|curry-rice:pulse turtle:sway
+もう一度|mow, itchy, doe|“*Mow* again?” The *itchy doe* asks for it once more.|deer:shake repeat-button:spin
+座ります|sue, wary, mas(sive)|*Sue* is *wary* of the *mas*sive chair, but she sits down.|woman:bob chair:drop
+立ちます|touchy, mas(ter)|The *touchy mas*ter says, “Stand up!”|angry-face:shake person-standing:hop
+入ります|hi, Harry, mas(ter)|“*Hi*, *Harry*! Come in, *mas*ter.”|waving-hand:shake door:tilt
+撮ります|Tori, mas(ter)|“*Tori*, smile!” The *mas*ter takes a photo.|camera:pulse framed-picture:tilt
+置きます|okey, mas(ter)|“*Okey*-dokey, *mas*ter, I’ll put it here.”|ok-hand:shake package:drop
+触ります|sour, ree(f), mas(ses)|*Saw a ree*f with *mas*ses of coral. Don’t touch!|coral:sway palm-up-hand:peek
+止めます|toe, may, mas(sive)|“My *toe*! It *may* be under that *mas*sive car. Stop!”|foot:shake stop-sign:pulse
+住みます|sue, me, mas(ter)|“*Sue me*, *mas*ter, but I live here now.”|house-with-garden:still person-raising-hand:bob
+知ります|she, re(ads), mas(ses)|*She rea*ds *mas*ses of news, so she gets to know everything.|newspaper:sway light-bulb:pulse
+結婚します|K-con, she, mas(k)|They met at a *K-con*cert. *She* wore a *mas*k. Now they’re married.|ring:pulse people-hugging:bob
+電話番号|denwa + bangō|Telephone (*denwa*) plus *bang*, *go*: the number to dial.|telephone:shake input-numbers:pulse
+大丈夫|die, Joe, boo|“Don’t *die*, *Joe*!” “*Boo*! I’m all right.”|ghost:peek ok-hand:pulse
+シャワー|shower|The English word *shower*, stretched out.|shower:sway soap:float
+浴びます|a bee, mas(k)|*A bee* flew in while I showered. I wish I had a *mas*k.|honeybee:fly shower:shake
+顔|cow|A *cow* looked me in the face.|cow-face:peek relieved-face:still
+洗います|a rye, mas(h)|Wash *a rye* *mas*h off your hands.|sheaf-of-rice:sway soap:shake
+歯|ha|“*Ha*!” When you laugh, everyone sees your teeth.|grinning-face-with-big-eyes:shake tooth:pulse
+磨きます|me, gawky, mas(ter)|“*Me*? *Gawky*?” He brushes until his teeth shine.|toothbrush:shake sparkles:pulse
+乗ります|no, Lee, mas(ter)|“*No*, *Lee*! Get on the other bus!”|person-running:run bus:run
+降ります|oh, Lee, mas(ter)|“*Oh*, *Lee*! This is our stop. Get off!”|bus:still person-walking:hop
+髪|come, me|“*Come* to *me*,” says the barber. “I’ll cut your hair.”|scissors:shake person-getting-haircut:bob
+背|say|“*Say*, how tall are you?”|person-standing:sway straight-ruler:pulse
+若い|wok, eye|A boy with a *wok* and bright *eyes*. So young to cook!|cooking:shake child:hop
+親切|shin, sets|I hit my *shin*. A kind nurse *sets* it right.|leg:shake adhesive-bandage:pulse
+病気|be Yo(da), key|“*Be*, *Yo*da, OK? The *key* is rest.” He’s ill.|key:peek face-with-thermometer:breathe
+風邪|cars, eh|Two *cars*, *eh*? I sneezed at the wheel. It’s a cold.|automobile:shake sneezing-face:shake
+熱|nets|Hot fish in the *nets*. Everything’s hot, even my head: fever.|fishing-pole:sway thermometer:pulse
+払います|Har(ry), I, mas(ter)|“*Harry*, *I* paid, *mas*ter!”|man:bob money-with-wings:fly
+返します|car, eh, she, mas(ter)|“My *car*, *eh*?” *She* gives it back at last.|automobile:run handshake:shake
+出します|da(d), she, mas(ter)|“*Da*d, *she* handed it in first!”|page-facing-up:fly inbox-tray:drop
+脱ぎます|new, gi, mas(ter)|A *new* judo *gi*? Take your coat off, *mas*ter.|martial-arts-uniform:tilt coat:drop
+覚えます|oboe, eh, mas(ter)|He plays the *oboe* from memory, *eh*?|musical-notes:float brain:pulse
+心配します|shin, pie, she, mas(k)|“My *shin*! My *pie*!” *She* worries about everything.|pie:shake worried-face:tilt
+大切|Thai, sets|My *Thai* cooking *sets* are important to me.|curry-rice:pulse red-heart:pulse
+パスポート|passport|The English word *passport*.|passport-control:sway airplane:fly
+趣味|shoe, me|*Shoes* and *me*: collecting them is my hobby.|running-shoe:hop star-struck:pulse
+ピアノ|piano|The English word *piano*.|musical-keyboard:bob musical-notes:float
+弾きます|he, key, mas(ter)|*He* hits each *key*. He’s a *mas*ter pianist.|man:bob musical-keyboard:shake
+歌います|oo, tie, mas(ter)|“*Oo*, nice *tie*!” The *mas*ter singer steps up.|necktie:sway microphone:shake
+集めます|at Sue’s, may|“*At Sue’s*, you *may* collect the rest.”|house-with-garden:still card-index-dividers:hop
+運転します|oon, ten, she|*Ten* cars and *she* drives them all.|keycap-10:hop automobile:run
+予約します|yo, yak, she|“*Yo*! A *yak* booked a table before me!”|ox:peek spiral-calendar:tilt
+漢字|can, G|“*Can* you write *G* in kanji?”|input-latin-letters:hop writing-hand:sway
+日記|Nick, key|*Nick* locks his diary with a *key*.|key:shake notebook:tilt
+動物|dough, boots|*Dough* on its *boots*: which animal did this?|paw-prints:hop lion:peek
+馬|oo, ma|“*Oo*, *Ma*! A horse!”|woman:hop horse:run
+カード|card|The English word *card*.|credit-card:tilt sparkles:pulse
+登ります|no, Bo, Lee|“*No*, *Bo*!” “Let me climb!” says *Lee*.|person-climbing:hop mountain:still
+泊まります|tomato, Lee|*Tomat*o soup at the inn, so *Lee* stays the night.|tomato:drop bed:still
+掃除します|so, G, she|“*So*, *gee*, *she* cleaned everything!”|broom:sway sparkles:pulse
+洗濯します|sent, tack, she|I *sent* my shirt with a *tack* in it. *She* washed it anyway.|pushpin:drop t-shirt:sway
+なります|now, Lee|“*Now*, *Lee*, become a butterfly!”|bug:still butterfly:fly
+一度|itchy, doe|The *itchy doe* scratched just once.|deer:shake keycap-1:hop
+ホテル|hotel|The English word *hotel*.|hotel:still luggage:hop
+温泉|on, Sen|*On Sen*sei’s advice, we sat in the hot spring.|hot-springs:float relieved-face:breathe
+お祭り|oh, mats, Lee|“*Oh*, spread the *mats*, *Lee*! The festival starts!”|red-paper-lantern:sway fireworks:pulse
+眠い|name, ooh, ee|“What’s my *name*? *Ooh*…” I’m that sleepy.|yawning-face:breathe zzz:float
+強い|two, yo, ee|*Two* *yo*-yos in each hand. So strong!|yo-yo:drop flexed-biceps:pulse
+だんだん|dun-dun|“*Dun*… *dun*…” The drum gets louder little by little.|drum:shake chart-increasing:pulse
+うん|oon|“*Oon*.” A nod with your mouth closed.|thumbs-up:hop slightly-smiling-face:bob
+ううん|oo-oon|“*Oo-oon*.” Your voice dips and your head shakes.|person-gesturing-no:shake cross-mark:pulse
+僕|book|“That *book* is mine. *I* wrote it.”|open-book:hop boy:bob
+みんな|mean, nah|“Is everyone *mean*?” “*Nah*!”|people-hugging:pulse smiling-face-with-hearts:float
+けど|K, dough|“O*K*, there’s *dough*, but no oven.”|bread:still thinking-face:tilt
+要ります|ee, Lee|“*Ee*, *Lee*! We need more!”|shopping-cart:run raising-hands:hop
+調べます|she, Rob, eh|*She* and *Rob* look it up, *eh*?|magnifying-glass-tilted-left:sway open-book:hop
+始めます|ha, G, may|“*Ha*! *Gee*, *may* we start?”|clapper-board:shake racing-car:run
+言葉|coat, toe, bar|A *coat*, a *toe*, a *bar*: each one is a word.|coat:sway speech-balloon:pulse
+時々|Toki, dokey|*Toki* says “okey-*dokey*” sometimes.|alarm-clock:shake ok-hand:pulse
+暇|he, ma|“Is *he* free, *Ma*?” “He’s on the sofa.”|woman:bob couch-and-lamp:still
+また|mat, ah|Back on the *mat*, *ah*, again!|martial-arts-uniform:hop repeat-button:spin
+思います|oh, moy|“*Oh*, *moi*? I think so.”|thinking-face:tilt thought-balloon:float
+言います|ee, mas(k)|“*Ee*!” he says through the *mas*k.|performing-arts:tilt speech-balloon:pulse
+たぶん|tab, boon|“Is the *tab* on you? A *boon*!” “Maybe…”|receipt:drop thinking-face:sway
+きっと|kit, toe|My first-aid *kit* has a plaster for your *toe*. You’ll surely be fine.|foot:shake adhesive-bandage:pulse
+本当に|horn, toe, knee|A *horn* on my *toe* and *knee*? Really?|trumpet:shake astonished-face:pulse
+意見|ee, Ken|“*Ee*, *Ken* has an opinion on everything.”|man:bob speech-balloon:pulse
+話|Hannah, she|*Hannah*, *she*’s got a story to tell.|woman:bob books:hop
+ニュース|news|The English word *news*.|newspaper:sway television:shake
+試合|she, eye|*She* keeps her *eye* on the match.|eye:pulse soccer-ball:hop
+勝ちます|catch, ee|*Catch* the ball and win!|baseball:drop trophy:pulse
+負けます|mark, eh|One low *mark*, *eh*? We lost.|memo:drop crying-face:shake
+着ます|key, mas(k)|The *key* is in the shirt I put on.|key:drop t-shirt:sway
+はきます|ha, key|“*Ha*! The *key* was in my shoe when I put it on!”|key:drop running-shoe:hop
+かぶります|cab, booly|In the *cab*, he puts his hat on.|taxi:run top-hat:drop
+眼鏡|mega, neh|*Mega* glasses! *Neh*, they’re too big for my face.|eyes:pulse glasses:shake
+シャツ|shirts|The English word *shirts*.|t-shirt:sway sparkles:pulse
+スカート|skirt|The English word *skirt*.|dress:sway sparkles:pulse
+コート|coat|The English word *coat*.|coat:sway snowflake:spin
+赤ちゃん|a cat, chan|“*A cat*, or a baby?” Both cry at night.|cat-face:peek baby:shake
+生まれます|oo, ma, ray|“*Oo*, *Ma*! A *ray* of light: the baby’s born!”|sun:spin hatching-chick:shake
+約束|yak, soak, oo|The *yak* got *soaked* waiting. A promise is a promise.|ox:shake handshake:pulse
+用事|yo, G|“*Yo*, *gee*, I’ve got something to do.”|person-running:run clipboard:tilt
+押します|oh, she|“*Oh*, *she* pushed the button!”|woman:bob radio-button:pulse
+回します|ma, washy|*Ma* turns the *wash*ing dial.|woman:bob bubbles:spin
+曲がります|mug, Gary|My *mug* tips over as *Gary* turns the corner.|teacup-without-handle:tilt right-arrow-curving-up:spin
+渡ります|water, Lee|Cross the *water*, *Lee*!|water-wave:sway bridge-at-night:still
+動きます|oo, go, key|“*Oo*! *Go*!” Turn the *key* and it moves.|key:spin locomotive:run
+橋|hash, ee|*Hash* browns on a bridge. What a picnic!|potato:hop bridge-at-night:still
+角|card, oh|I dropped my *card* at the corner. *Oh*!|credit-card:drop right-arrow-curving-up:sway
+信号|shin, go|I bumped my *shin*. “*Go*, it’s green!”|leg:shake vertical-traffic-light:pulse
+機械|key, kai|One *key* starts *Kai*’s machine.|key:tilt robot:shake
+ボタン|button|The English word *button*.|radio-button:pulse backhand-index-pointing-right:sway
+困ります|comma, Lee|One *comma* wrong and *Lee* is in trouble.|memo:tilt anxious-face-with-sweat:shake
+まっすぐ|mass, goo|A *mass* of *goo* on both sides, so go straight on.|green-circle:pulse up-arrow:hop
+くれます|cool, ray|“*Cool*! *Ray* gave it to me!”|smiling-face-with-sunglasses:tilt wrapped-gift:hop
+連れて行きます|t(w)o, ray, day|*Two* tickets, a *ray* of sun: a good *day* to take the kids along.|ticket:tilt people-hugging:run
+送ります|oh, cool, Lee|“*Oh*, *cool*! *Lee* sent me a parcel.”|package:run open-mailbox-with-raised-flag:shake
+紹介します|show, kai, she|“I’ll *show* you *Kai*,” *she* says. “Kai, this is Rana.”|woman:bob handshake:shake
+案内します|Anna, eye|*Anna* keeps an *eye* on the map and shows us around.|world-map:tilt triangular-flag:sway
+説明します|sets, may|The teacher *sets* it out so you *may* understand.|woman-teacher:bob light-bulb:pulse
+直します|now, oh, she|“*Now*? *Oh*, *she* fixed it already!”|wrench:shake check-mark-button:pulse
+おじいさん|oh, jeez, san|“*Oh*, *jeez*,” says Grandpa.|old-man:bob glasses:tilt
+おばあさん|oh, bah, san|“*Oh*, *bah*!” says Grandma. “I’m not old.”|old-woman:bob teacup-without-handle:pulse
+引っ越し|he, cosy|*He* found a *cosy* place and moved in.|delivery-truck:run house-with-garden:still
+準備|June, be|“By *June*, *be* ready!”|calendar:tilt backpack:hop
+意味|ee, me|“*Ee*, tell *me* what it means!”|magnifying-glass-tilted-left:sway light-bulb:pulse
+もし|mossy|If the stone is *mossy*, don’t step on it.|rock:still leaf-fluttering-in-wind:float
+着きます|scary, mas(k)|A *scary mas*k was waiting when I arrived.|ogre:peek chequered-flag:sway
+考えます|can, guy, eh|“*Can* the *guy*, *eh*… let him think!”|thinking-face:tilt brain:pulse
+続けます|two, zoo, K|*Two zoo* trips, then a 10*K*. I keep going.|lion:peek person-running:run
+頑張ります|gang, bar, Lee|The whole *gang* lifts the *bar*. “Do your best, *Lee*!”|person-lifting-weights:shake fire:pulse
+留学します|Rio, gawk, she|In *Rio* she stops to *gawk*. *She*’s studying abroad.|airplane:fly graduation-cap:hop
+合格します|go, cake, oo|“*Go* get the *cake*! I passed!”|birthday-cake:hop party-popper:shake
+夢|you, may|“*You may*,” said the dream.|zzz:float rainbow:pulse
+将来|show, rye|A crystal ball *shows* a field of *rye*: your future.|sheaf-of-rice:sway crystal-ball:pulse
+田舎|ee, knock, ah|“*Ee*, no *knock*? *Ah*, doors stay open in the country.”|door:tilt tractor:run
+お正月|oh, show, gats|“*Oh*, the first *show* of the year!”|fireworks:pulse pine-decoration:sway

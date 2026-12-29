@@ -50,3 +50,39 @@ good-and-bad-at|Good at it, bad at it|スポーツ 歌 上手 下手 嫌い
 languages|Languages and cooking|日本語 英語 料理 分かります 好き
 in-the-room|What’s in the box?|箱 上 下 あります います
 little-words|Little words|とても 少し もう 時 半
+one-two-three-things|One, two, three things|一つ 二つ 三つ りんご だけ
+counting-people|Counting people and things|一人 二人 兄弟 枚 台
+seasons|Seasons|春 夏 秋 冬 季節
+nature|Sea, mountains, weather|海 山 暖かい 涼しい 速い
+which-one|Which one? The best!|どちら 一番 全部で 切手 ほしい
+free-time|Free time|週末 旅行 買い物 散歩 プール
+having-fun|Having fun|遊びます 泳ぎます 会います 疲れます 食事
+asking-for-help|Asking for help|待ちます 話します 教えます 手伝います 見せます
+finding-the-way|Finding the way|地図 住所 荷物 急ぎます ゆっくり
+say-it-again|Say it again|もう一度 使います 何か 電話番号 大丈夫
+sit-stand-enter|Sit, stand, go in|座ります 立ちます 入ります 止めます 置きます
+photos-and-people|Photos, homes, weddings|撮ります 触ります 住みます 知ります 結婚します
+morning-routine|Morning routine|シャワー 浴びます 顔 洗います 歯
+on-and-off|On, off, straight on|磨きます 乗ります 降ります まっすぐ 渡ります
+what-people-look-like|What people look like|髪 背 若い 親切 強い
+feeling-ill|Feeling ill|病気 風邪 熱 心配します 大切
+things-you-must-do|Things you must do|払います 返します 出します 脱ぎます 覚えます
+hobbies|Hobbies|趣味 ピアノ 弾きます 歌います 集めます
+driving-and-booking|Driving and booking|運転します 予約します カード パスポート ホテル
+writing-and-animals|Writing and animals|漢字 日記 動物 馬 言葉
+trips-in-japan|Trips in Japan|登ります 泊まります 温泉 お祭り 一度
+housework|Housework and change|掃除します 洗濯します なります だんだん 眠い
+casual-words|Casual words|うん ううん 僕 みんな けど
+everyday-actions|Everyday actions|要ります 調べます 始めます 時々 また
+opinions|Opinions|思います 言います 意見 たぶん きっと
+sports-and-news|Sport and news|試合 勝ちます 負けます ニュース 本当に
+getting-dressed|Getting dressed|着ます はきます かぶります シャツ スカート
+what-they-wear|Coat, glasses, baby|眼鏡 コート 赤ちゃん 生まれます 話
+free-or-busy|Free or busy?|暇 約束 用事 準備 引っ越し
+giving-directions|Giving directions|橋 角 信号 曲がります 困ります
+machines|Machines and buttons|押します 回します 動きます 機械 ボタン
+kind-people|Kind people|くれます 連れて行きます 送ります おじいさん おばあさん
+helping-out|Helping out|紹介します 案内します 説明します 直します 意味
+your-future|Your future|将来 夢 留学します 合格します 頑張ります
+if-and-when|If and when|もし 着きます 考えます 続けます お正月
+going-home|Going home|田舎 お正月 電車 道 家族

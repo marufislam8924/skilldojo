@@ -5,7 +5,7 @@ import * as G from './src/guides.mjs';
 import { make } from './src/pages.mjs';
 const SITE = 'https://www.skilldojojp.com';
 const read = f => fs.readFileSync(new URL(f, import.meta.url), 'utf8');
-const { LESSONS, TOPICS, MORE, KANJI, TEST } = new Function(read('public/js/lessons.js') + read('public/js/content.js') + ';return {LESSONS,TOPICS,MORE,KANJI,TEST}')();
+const { LESSONS, TOPICS, MORE, KANJI, TEST, TESTS } = new Function(read('public/js/lessons.js') + read('public/js/content.js') + read('public/js/tests.js') + ';return {LESSONS,TOPICS,MORE,KANJI,TEST,TESTS}')();
 const app = read('public/js/app.js');
 const { RO, HI, KA, MARK, SMALL, CL } = new Function(app.slice(app.indexOf('const RO='), app.indexOf('const HOW=')) + ';return {RO,HI,KA,MARK,SMALL,CL}')();
 const T = read('src/template.html');
@@ -38,7 +38,7 @@ const notes = c => CL[c - 1].st.map(x => {
 
 // Grammar sentences are stored in coloured pieces: “t 私 watashi/p は wa/…”
 const bits = e => e.split('/').map(x => x.split(' '));
-const jpOf = e => bits(e).map((x, i, a) => x[1] + (i === 0 && a[1][0] !== 'p' && /^(今|今日|毎日|昨日|明日|来週|日曜日)$/.test(x[1]) ? '、' : '')).join('') + '。';
+const jpOf = e => bits(e).map((x, i, a) => x[1] + (i === 0 && a[1][0] !== 'p' && /^(今|今日|毎日|昨日|明日|来週|日曜日)$/.test(x[1]) ? '、' : '')).join('').replace(/([^？])$/, '$1。');
 const roOf = e => bits(e).map(x => x[2].replace(/~/g, ' ')).join(' ');
 const lessonNotes = L => '<h3>Words and examples</h3>' + list(L.words.map((w, i) => [w[0], kanaOf(w), `${w[3]}. <span lang="ja">${L.ex[i][0]}</span> ${L.ex[i][2]}`]))
   + '<h3>Grammar</h3>' + L.gram.map(g => `<p><b lang="ja">${g.n}</b> <span class="soft">${g.r}</span><br>${g.rule}</p>` + list(g.ex.map(x => [jpOf(x[0]), roOf(x[0]), x[1]]))).join('')
@@ -47,13 +47,18 @@ const lessonNotes = L => '<h3>Words and examples</h3>' + list(L.words.map((w, i)
 const ALL = (() => { const M = Object.fromEntries(MORE.map(w => [w[0], w])), seen = new Set(); return [...LESSONS.flatMap(l => l.words).map(w => M[w[0]] || w), ...MORE].filter(w => !seen.has(w[0]) && seen.add(w[0])); })();
 const WORD = Object.fromEntries(ALL.map(w => [w[0], w]));
 const setCard = ([slug, title, w, pics]) => `<a class="up mcard" href="/micro/${slug}" data-mc="${slug}"><span class="mp">${pics.map(x => `<img src="/pics/${x}.svg" alt="" width="52" height="52" loading="lazy">`).join('')}</span><b>${title}</b><span class="soft">${w.map(x => WORD[x][2].split(' /')[0]).join(', ')}</span></a>`;
+// Pages load a small list of lessons; a lesson page also loads its own full lesson.
+fs.mkdirSync(new URL('public/js/lesson', import.meta.url), { recursive: true });
+fs.writeFileSync(new URL('public/js/course.js', import.meta.url), '/* made from lessons.js by build.mjs */\nconst LESSONS=' + JSON.stringify(LESSONS.map(l => ({ t: l.t, words: l.words }))) + ';\n');
+LESSONS.forEach((l, i) => fs.writeFileSync(new URL(`public/js/lesson/${i + 1}.js`, import.meta.url), `LESSONS[${i}]=${JSON.stringify(l)};\n`));
+
 const pages = [];
 const add = (path, title, desc, main, nav = '', extra = '') => pages.push({ path, title, desc, main: main.replace(' hidden>', '>'), nav, extra });
 
 add('/', 'Learn Japanese free online for beginners: hiragana to JLPT N5 | SkillDojo', 'Start Japanese from zero with free, short lessons. Hiragana and katakana with stroke order, then words with pictures, grammar and practice for JLPT N5.', section('home').replace('<!--sets-->', SETS.slice(0, 4).map(setCard).join('')).replace('<!--nsets-->', SETS.length).replace('<!--stats-->', [[LESSONS.length, 'N5 lessons'], [ALL.length, 'words with audio'], [LESSONS.reduce((a, l) => a + l.gram.length, 0), 'grammar patterns'], [SETS.length, 'two-minute sets']].map(([n, t]) => `<div><dt>${n}</dt><dd>${t}</dd></div>`).join('')) + G.home, '', '<script src="/js/oldlinks.js"></script>');
-const NUM = ['zero', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten'][LESSONS.length];
+const NUM = ['zero', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten', '11', '12', '13', '14', '15', '16', '17', '18', '19', '20'][LESSONS.length] || LESSONS.length;
 add('/classes', 'Free Japanese lessons for beginners (JLPT N5) | SkillDojo', `Free Japanese lessons in order: hiragana and katakana first, then ${NUM} JLPT N5 lessons with vocabulary, grammar and practice. No account needed.`,
-  fill(fill(section('courses'), 'clist', `<h2>First, the letters</h2><div class="cg">${CL.map((x, i) => `<a class="up cc" href="/class-${i + 1}" data-cl="${i + 1}"><i lang="ja">${['あ', 'は', 'が', 'ア'][i]}</i><span><em>Class ${i + 1}</em><b>${x.t}</b></span></a>`).join('')}</div><h2>Then the N5 lessons</h2><p>Each one has three sections: vocabulary, grammar and practice. Pass the practice with 70% to finish the lesson.</p><div class="lg">${LESSONS.map((L, i) => `<a class="up lc" href="/lesson-${i + 1}" data-ls="${i + 1}"><i>${i + 1}</i><span><em>Lesson ${i + 1}</em><b>${L.t}</b><span class="soft">${L.goal}</span><span class="lp"><i></i><i></i><i></i></span></span></a>`).join('')}</div>`), 'later', TOPICS.slice(LESSONS.length).map(t => `<li>${t}</li>`).join('')).replace('start="4"', `start="${LESSONS.length + 1}"`), '/classes');
+  fill(section('courses'), 'clist', `<h2>First, the letters</h2><div class="cg">${CL.map((x, i) => `<a class="up cc" href="/class-${i + 1}" data-cl="${i + 1}"><i lang="ja">${['あ', 'は', 'が', 'ア'][i]}</i><span><em>Class ${i + 1}</em><b>${x.t}</b></span></a>`).join('')}</div><h2>Then the N5 lessons</h2><p>Each one has three sections: vocabulary, grammar and practice. Pass the practice with 70% to finish the lesson.</p><div class="lg">${LESSONS.map((L, i) => `<a class="up lc" href="/lesson-${i + 1}" data-ls="${i + 1}"><i>${i + 1}</i><span><em>Lesson ${i + 1}</em><b>${L.t}</b><span class="soft">${L.goal}</span><span class="lp"><i></i><i></i><i></i></span></span></a>`).join('')}</div>`), '/classes');
 
 LESSONS.forEach((L, i) => {
   const n = i + 1;
@@ -85,8 +90,16 @@ add('/words', `JLPT N5 vocabulary: ${ALL.length} words with memory tips | SkillD
   fill(section('vocabulary').replace('<h1>Words</h1>', '<h1>Beginner Japanese words</h1>'), 'vocab', ALL.map(w => `<div class="w"><div><strong lang="ja">${w[0]}</strong><small>${kanaOf(w)}</small>${w[3]}<details class="tipd"><summary>Memory tip</summary><p>${tipText(w[0])}</p></details></div></div>`).join('')) + G.words, '/words');
 add('/kanji', 'First 24 kanji for beginners, with stroke order | SkillDojo', 'Your first 24 kanji: numbers, days and everyday words. Watch each one being written and learn it inside a real word.',
   fill(section('kanji'), 'kj', KANJI.map(k => `<div><b class="huge" lang="ja">${k[0]}</b><div><strong>${k[1]}</strong><small lang="ja">${k[2]} (${k[3]})</small><small>${k[4]}</small></div></div>`).join('')) + G.kanji, '/words');
-add('/n5-practice-test', 'Free JLPT N5 practice test with answers | SkillDojo', 'Take a free 20-question JLPT N5 practice test: vocabulary, grammar, reading and listening, with every answer explained.',
-  fill(section('mock-test'), 'mock', `<div class="band"><div class="in"><h1>N5 practice test</h1><p>${TEST.length} questions, 20 minutes: vocabulary, grammar, reading and listening. Every answer is explained at the end.</p></div></div>`) + G.test, '/n5-practice-test');
+const MOCK = TESTS.find(t => t.id === 'mock');
+add('/n5-practice-test', 'Free JLPT N5 practice tests with answers (5 tests) | SkillDojo', 'Five free JLPT N5 practice tests with audio: vocabulary, grammar, reading and listening. 20 questions each, scored by section, every answer explained.',
+  fill(section('mock-test'), 'mock', `<div class="band"><div class="nar"><h1>N5 practice tests</h1><p>Five short tests with 20 questions each: vocabulary, grammar, reading and listening. Every answer is explained at the end.</p></div></div>`) + G.test, '/n5-practice-test');
+add('/n5-mock-exam', `Free JLPT N5 mock exam online: ${MOCK.q.length} questions, full length | SkillDojo`, `A free full-length JLPT N5 mock exam with audio. ${MOCK.q.length} questions in ${MOCK.min} minutes, scored by section, with every answer explained. No sign-up.`,
+  fill(section('mock-test'), 'mock', `<div class="band"><div class="nar"><h1>Full JLPT N5 mock exam</h1><p>${MOCK.q.length} questions in ${MOCK.min} minutes: vocabulary, grammar, reading and listening.</p></div></div>`).replace('id="mock"', 'id="mock" data-t="mock"') + G.test, '/n5-practice-test');
+add('/start', 'Where should I start with Japanese? Free 1-minute level quiz | SkillDojo', 'Not sure what Japanese level you are? Answer up to ten quick questions and get the right free lesson to start with, from hiragana to JLPT N5.',
+  `<section class="view band"><div class="nar"><h1>Where should I start?</h1><div id="start"><div class="up"><p>A few quick questions, from easy to hard. You’ll get the lesson that fits you.</p></div></div></div></section>`, '/classes');
+// Daily reminders: one calendar file per hour, in the visitor’s own time zone
+fs.mkdirSync(new URL('public/remind', import.meta.url), { recursive: true });
+for (let h = 6; h < 24; h++) { const p = String(h).padStart(2, '0'); fs.writeFileSync(new URL(`public/remind/${h}.ics`, import.meta.url), ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//SkillDojo//Daily reminder//EN', 'BEGIN:VEVENT', `UID:daily-${h}@skilldojojp.com`, 'DTSTAMP:20261229T000000Z', `DTSTART:20261229T${p}0000`, 'DURATION:PT10M', 'RRULE:FREQ=DAILY', 'SUMMARY:Japanese: 8 words are waiting', 'DESCRIPTION:https://www.skilldojojp.com/review', 'URL:https://www.skilldojojp.com/review', 'BEGIN:VALARM', 'ACTION:DISPLAY', 'DESCRIPTION:Japanese: 8 words are waiting', 'TRIGGER:PT0M', 'END:VALARM', 'END:VEVENT', 'END:VCALENDAR', ''].join('\r\n')); }
 add('/review', 'JLPT N5 vocabulary: daily review with spaced repetition | SkillDojo', `Learn ${ALL.length} beginner Japanese words with audio, 8 a day. Words come back just before you forget them. Free, with an exam countdown.`,
   fill(section('review'), 'rev', '<div class="up"><p>Loading your words…</p></div>') + G.review, '/review');
 add('/listening', 'JLPT N5 listening practice with audio and scripts | SkillDojo', 'Free JLPT N5 listening practice: 12 questions with audio, two-voice conversations, answers explained and a full script with English.',
@@ -144,9 +157,12 @@ ${nf ? '<meta name="robots" content="noindex">' : `<link rel="canonical" href="$
 <meta property="og:image:height" content="${p.img ? 1414 : 630}">
 <meta name="twitter:card" content="summary_large_image">
 ${nf ? '' : ld(p)}${p.extra ? p.extra + '\n' : ''}`).replace(p.nav ? `<a href="${p.nav}">` : /$^/, `<a href="${p.nav}" aria-current="page">`);
+    if (/^\/n5-(practice-test|mock-exam)$/.test(p.path)) p.tests = 1;
     if (/^\/(words|review|lesson-\d+|micro\/.+)$/.test(p.path)) p.tips = 1;
   const out = head + '<main>\n' + p.main + '\n' + (p.tips ? foot.replace('<script defer src="/js/app.js">', '<script defer src="/js/tips.js"></script>\n<script defer src="/js/app.js">') : foot);
-  const signin = !FB ? out : out.replace('</nav></header>', '</nav><a id="acc" href="/account">Sign in</a></header>').replace('</body>', `<script>window.FIREBASE=${JSON.stringify(FB)};if(${p.path === '/account'}||localStorage.getItem('skilldojo-in'))addEventListener('DOMContentLoaded',()=>{const s=document.createElement('script');s.src='/js/account.js';document.body.append(s)})</script>\n</body>`);
+  const out3 = p.tests ? out.replace('<script defer src="/js/app.js">', '<script defer src="/js/tests.js"></script>\n<script defer src="/js/app.js">') : out;
+  const ln = p.path.match(/^\/lesson-(\d+)$/), out4 = ln ? out3.replace('<script defer src="/js/course.js"></script>', `<script defer src="/js/course.js"></script>\n<script defer src="/js/lesson/${ln[1]}.js"></script>`) : out3;
+  const signin = !FB ? out4 : out4.replace('</nav></header>', '</nav><a id="acc" href="/account">Sign in</a></header>').replace('</body>', `<script>window.FIREBASE=${JSON.stringify(FB)};if(${p.path === '/account'}||localStorage.getItem('skilldojo-in'))addEventListener('DOMContentLoaded',()=>{const s=document.createElement('script');s.src='/js/account.js';document.body.append(s)})</script>\n</body>`);
   if (p.path.lastIndexOf('/') > 0) fs.mkdirSync(new URL('public' + p.path.slice(0, p.path.lastIndexOf('/')), import.meta.url), { recursive: true });
   fs.writeFileSync(new URL('public' + (p.path === '/' ? '/index' : p.path) + '.html', import.meta.url), signin);
 }

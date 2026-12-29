@@ -11,6 +11,8 @@ export const merge = (a, b) => {
   m.cl = {}; for (const c of new Set([...Object.keys(a.cl || {}), ...Object.keys(b.cl || {})])) { const x = (a.cl || {})[c] || [], y = (b.cl || {})[c] || []; m.cl[c] = Array.from({ length: Math.max(x.length, y.length) }, (_, i) => x[i] || y[i] ? 1 : 0); }
   m.r = { ...(b.r || {}) }; for (const [k, v] of Object.entries(a.r || {})) if (!m.r[k] || (v[2] || 0) >= (m.r[k][2] || 0)) m.r[k] = v;
   m.days = [...new Set([...(a.days || []), ...(b.days || [])])].sort((x, y) => x - y);
+  m.tb = {}; for (const k of new Set([...Object.keys(a.tb || {}), ...Object.keys(b.tb || {})])) m.tb[k] = Math.max((a.tb || {})[k] || 0, (b.tb || {})[k] || 0);
+  for (const k of ['from', 'rh']) { const v = b[k] ?? a[k]; if (v != null) m[k] = v; }
   m.ls = {}; for (const l of new Set([...Object.keys(a.ls || {}), ...Object.keys(b.ls || {})])) m.ls[l] = [0, 1, 2].map(i => Math.max(((a.ls || {})[l] || [])[i] || 0, ((b.ls || {})[l] || [])[i] || 0));
   m.mc = { ...(b.mc || {}) }; for (const [k, v] of Object.entries(a.mc || {})) m.mc[k] = Math.max(v, m.mc[k] ?? 0);
   for (const k of ['best', 'hear']) { const v = Math.max(a[k] ?? -1, b[k] ?? -1); if (v >= 0) m[k] = v; }
