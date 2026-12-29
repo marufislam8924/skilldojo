@@ -21,7 +21,7 @@ npx serve public
 | `public/pics/` | Pictures for the animations, from Fluent Emoji (MIT) |
 | `build.mjs` | Writes the pages and sitemap into `public/` |
 | `public/css/style.css` | All styles, light and dark |
-| `public/js/lessons.js` | Lessons 1 to 5: vocabulary, grammar and practice |
+| `public/js/lessons.js` | Lessons 1 to 10: vocabulary, grammar and practice |
 | `public/js/content.js` | Word list, kanji, listening and the N5 test |
 | `public/js/strokes.js` | Stroke order for kana and 24 kanji |
 | `public/js/app.js` | Classes, quizzes, daily review, listening, audio and progress |

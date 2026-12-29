@@ -49,12 +49,12 @@
     },
     {
       "source": "/grammar",
-      "destination": "/classes",
+      "destination": "/jlpt-n5-grammar",
       "permanent": true
     },
     {
       "source": "/grammar/(.+)",
-      "destination": "/classes",
+      "destination": "/jlpt-n5-grammar",
       "permanent": true
     },
     {
@@ -84,7 +84,7 @@
     },
     {
       "source": "/learn-japanese-n5",
-      "destination": "/classes",
+      "destination": "/jlpt-n5",
       "permanent": true
     },
     {
@@ -100,6 +100,36 @@
     {
       "source": "/privacy-policy",
       "destination": "/privacy",
+      "permanent": true
+    },
+    {
+      "source": "/hiragana-guide/(.*)",
+      "destination": "/hiragana",
+      "permanent": true
+    },
+    {
+      "source": "/hiragana-chart",
+      "destination": "/hiragana",
+      "permanent": true
+    },
+    {
+      "source": "/blog/hiragana-chart",
+      "destination": "/hiragana",
+      "permanent": true
+    },
+    {
+      "source": "/katakana-chart",
+      "destination": "/katakana",
+      "permanent": true
+    },
+    {
+      "source": "/jlpt-n5-vocabulary",
+      "destination": "/words",
+      "permanent": true
+    },
+    {
+      "source": "/courses",
+      "destination": "/classes",
       "permanent": true
     },
     {
@@ -145,6 +175,61 @@
     {
       "source": "/class-13",
       "destination": "/lesson-3",
+      "permanent": true
+    },
+    {
+      "source": "/blog",
+      "destination": "/how-to-learn-japanese",
+      "permanent": true
+    },
+    {
+      "source": "/blog/(.+)",
+      "destination": "/how-to-learn-japanese",
+      "permanent": true
+    },
+    {
+      "source": "/contact",
+      "destination": "/about",
+      "permanent": true
+    },
+    {
+      "source": "/terms",
+      "destination": "/privacy",
+      "permanent": true
+    },
+    {
+      "source": "/flashcards",
+      "destination": "/review",
+      "permanent": true
+    },
+    {
+      "source": "/anime-phrases",
+      "destination": "/classes",
+      "permanent": true
+    },
+    {
+      "source": "/anime-phrases/(.+)",
+      "destination": "/classes",
+      "permanent": true
+    },
+    {
+      "source": "/japanese-basic-conversation",
+      "destination": "/introduce-yourself-in-japanese",
+      "permanent": true
+    },
+    {
+      "source": "/conversation-guide/(.+)",
+      "destination": "/introduce-yourself-in-japanese",
+      "permanent": true
+    },
+    {
+      "source": "/student/(.+)",
+      "destination": "/account",
+      "permanent": true
+    },
+    {
+      "source": "/dashboard",
+      "destination": "/account",
       "permanent": true
     }
   ],
