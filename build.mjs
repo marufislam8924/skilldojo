@@ -49,7 +49,7 @@ const WORD = Object.fromEntries(ALL.map(w => [w[0], w]));
 const setCard = ([slug, title, w, pics]) => `<a class="up mcard" href="/micro/${slug}" data-mc="${slug}"><span class="mp">${pics.map(x => `<img src="/pics/${x}.svg" alt="" width="52" height="52" loading="lazy">`).join('')}</span><b>${title}</b><span class="soft">${w.map(x => WORD[x][2].split(' /')[0]).join(', ')}</span></a>`;
 // Pages load a small list of lessons; a lesson page also loads its own full lesson.
 fs.mkdirSync(new URL('public/js/lesson', import.meta.url), { recursive: true });
-fs.writeFileSync(new URL('public/js/course.js', import.meta.url), '/* made from lessons.js by build.mjs */\nconst LESSONS=' + JSON.stringify(LESSONS.map(l => ({ t: l.t, words: l.words }))) + ';\n');
+fs.writeFileSync(new URL('public/js/course.js', import.meta.url), '/* made from lessons.js by build.mjs */\nconst LESSONS=' + JSON.stringify(LESSONS.map(l => ({ t: l.t, can: l.can, words: l.words }))) + ';\n');
 LESSONS.forEach((l, i) => fs.writeFileSync(new URL(`public/js/lesson/${i + 1}.js`, import.meta.url), `LESSONS[${i}]=${JSON.stringify(l)};\n`));
 
 const pages = [];
@@ -108,7 +108,7 @@ add('/live-classes', 'Live Japanese classes | SkillDojo', 'Small online Japanese
 add('/japan-guide', 'Studying or working in Japan: which Japanese level you need | SkillDojo', 'Student, Specified Skilled Worker or professional job: the three common routes to Japan and the Japanese level each one needs.', section('japan-guide'));
 // Google sign-in is included only when src/firebase.json exists (the web app settings from the Firebase console).
 const FB = fs.existsSync(new URL('src/firebase.json', import.meta.url)) ? JSON.parse(read('src/firebase.json')) : null;
-if (FB) add('/account', 'Your account | SkillDojo', 'Sign in with Google to keep your Japanese classes, review words and streak on every device.', '<section class="view band"><div class="nar"><h1>Your account</h1><div id="account" aria-live="polite"><div class="up"><p>Loading…</p></div></div></div></section>');
+if (FB) add('/account', 'My progress | SkillDojo', 'See the letters, words, grammar and test scores you have finished, and save them to a free account.', '<section class="view band"><div class="nar prof"><h1 id="pname">My progress</h1><div id="dash"></div><h2 id="save">Save your progress</h2><div id="account" aria-live="polite"><div class="up"><p>Loading…</p></div></div></div></section>');
 const privacy = !FB ? read('src/privacy.html') : read('src/privacy.html')
   .replace('They aren’t sent to us.', 'They aren’t sent to us unless you sign in.')
   .replace('and we don’t ask for your name, email or phone number.', 'and we don’t ask for your phone number.')

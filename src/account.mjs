@@ -34,7 +34,8 @@ app.onsave = () => { if (user && pulled) { clearTimeout(timer); timer = setTimeo
 document.addEventListener('visibilitychange', () => { if (document.hidden && timer && user && pulled) sync(); });
 
 const draw = () => {
-  const l = $('acc'); if (l) { l.textContent = user ? (user.displayName || user.email || 'A').trim()[0].toUpperCase() : 'Sign in'; l.classList.toggle('on', !!user); l.setAttribute('aria-label', user ? 'Your account' : 'Sign in'); }
+  const l = $('acc'); if (l) { const m = app.get(); l.textContent = user ? (user.displayName || user.email || 'A').trim()[0].toUpperCase() : Object.keys({ ...m.r, ...m.cl, ...m.ls }).length ? 'Progress' : 'Sign in'; l.classList.toggle('on', !!user); l.setAttribute('aria-label', user ? 'My progress' : l.textContent); }
+  if ($('pname')) { $('pname').textContent = user && user.displayName ? user.displayName.trim().split(/\s+/)[0] + '’s progress' : 'My progress'; $('save').textContent = user ? 'Your account' : 'Save your progress'; }
   const el = $('account'); if (!el) return;
   if (!ready) return;
   el.innerHTML = user
