@@ -182,7 +182,7 @@
 いる|ee, roo|“*Ee*, a *roo*!” There is something alive in here.|astonished-face:shake kangaroo:hop
 大きい|oh, key|“*Oh*, a *key*!” It’s bigger than you are.|flushed-face:shake old-key:grow
 小さい|cheese, sigh|“That’s all the *chee*se?” *Sigh*. It’s so small.|disappointed-face:breathe cheese-wedge:peek
-新しい|ah, ta, rah, she|“*Ah*, *ta*! *Rah*!” *She* cheers for her new shoes.|raising-hands:bob running-shoe:hop sparkles:pulse
+新しい|ah, ta, rah, she|“*Ah*, *ta*! *Rah*!” *She* cheers for her new shoes.|raising-hands:bob sparkles:pulse running-shoe:hop
 古い|fur, ooh, ee|“*Fur*! *Ooh*! *Ee*!” What an old coat.|face-with-hand-over-mouth:shake coat:sway
 高い|ta, kite|“*Ta*!” The *ki*te goes high, and so does the price.|kite:fly money-with-wings:float
 安い|ya, sweet|*Ya*, *swee*t deal! It’s so cheap.|winking-face:bob label:sway
@@ -223,3 +223,31 @@
 来ます|key mas(ter)|The *key mas*ter is coming.|key:sway man-walking:run
 帰ります|ca(b), airy, mas(ter)|“The *ca*b is *airy*, *mas*ter. Let’s go home.”|taxi:run house-with-garden:still
 歩いて|a roo, eat, eh|*A roo eat*s while it walks, *eh*? It’s on foot.|kangaroo:run footprints:pulse
+食べます|tabby, mas(ter)|The *tabby* won’t wait for its *mas*ter. It wants to eat now.|cat:hop fork-and-knife-with-plate:pulse
+飲みます|no, me, mas(ter)|“*No*, *me*, *mas*ter!” Everybody wants to drink first.|person-raising-hand:bob cup-with-straw:sway
+買います|Kai, mas(sive)|*Kai* went to buy milk and came back with a *mas*sive bag.|person-walking:run shopping-bags:hop
+見ます|me, mas(k)|“Is that *me* in the *mas*k?” Look and see.|mirror:still eyes:sway
+いっしょに|it’s show, knee|“*It’s show* time!” We dance *knee* to *knee*, together.|woman-dancing:bob people-hugging:pulse
+あげます|ah, ge(t), mas(ter)|“*Ah*, *ge*t this to the *mas*ter.” You give the present away.|wrapped-gift:fly palm-up-hand:bob
+もらいます|more rye, mas(ter)|“*More rye*, *mas*ter?” Yes! You receive another loaf.|bread:hop raising-hands:bob
+貸します|cash, ee, mas(ter)|“*Cash*? *Ee*… all right, *mas*ter, I’ll lend you some.”|money-with-wings:fly handshake:shake
+借ります|carry, mas(sive)|I *carry* home a *mas*sive pile of books I borrowed.|person-walking:run books:hop
+書きます|khaki, mas(ter)|“*Khaki* ink, *mas*ter?” He writes every letter in it.|paintbrush:tilt writing-hand:shake
+プレゼント|present|It’s the English word *present*, with a vowel after almost every letter.|partying-face:bob wrapped-gift:shake
+もう|mow|“I’ve *mow*ed the grass already!”|seedling:sway check-mark-button:pulse
+とても|tote, mo(re)|“*Tote mo*re bags!” They’re very, very heavy.|handbag:hop hundred-points:pulse
+嫌い|key, rye|There’s a *key* in my *rye* bread. I hate that!|bread:shake unamused-face:shake
+上手|Joe, zoo|*Joe* juggles at the *zoo*. He’s so good at it!|man:bob person-juggling:bob
+下手|he(n), ta(-da)|The *he*n sings, “*Ta*-da!” She’s bad at it.|chicken:hop weary-face:shake
+分かります|wow, carry, mas(ter)|“*Wow*! *Carry* on, *mas*ter. Now I understand!”|astonished-face:bob light-bulb:pulse
+日本語|nihon + go|Japan (*nihon*) plus language (*go*) makes the Japanese language.|speech-balloon:pulse map-of-japan:pulse
+英語|eh, go|“*Eh*? *Go* on, say it in English.”|speech-balloon:pulse input-latin-letters:bob
+料理|Rio, ree(k)|*Rio*, that *ree*ks! What are you cooking?|fire:pulse cooking:shake
+スポーツ|sports|It’s the English word *sports*, stretched out.|person-cartwheeling:hop soccer-ball:run
+歌|ooh, ta(-da)|“*Ooh*… *ta*-da!” That’s the end of her song.|woman:bob microphone:shake
+少し|skosh, ee|“Just a *skosh*.” English borrowed this word, and it still means a little.|salt:tilt pinching-hand:peek
+あります|Ari, mas(sive)|*Ari* has a *mas*sive sofa. There is one in every room.|door:tilt couch-and-lamp:bob
+います|ee, mas(k)|“*Ee*! There is somebody there, in a *mas*k!”|face-screaming-in-fear:shake bust-in-silhouette:peek
+上|ooh, eh|“*Ooh*, *eh*? What’s that up there, above us?”|eyes:sway up-arrow:float
+下|she, ta(-da)|“Where’s *she*?” “*Ta*-da!” Under the table.|woman:peek down-arrow:drop
+箱|ha, co(ld)|“*Ha*! *Co*ld pizza, still in its box.”|face-savoring-food:bob package:hop
