@@ -14,6 +14,7 @@ export const merge = (a, b) => {
   m.tb = {}; for (const k of new Set([...Object.keys(a.tb || {}), ...Object.keys(b.tb || {})])) m.tb[k] = Math.max((a.tb || {})[k] || 0, (b.tb || {})[k] || 0);
   for (const k of ['from', 'rh']) { const v = b[k] ?? a[k]; if (v != null) m[k] = v; }
   m.ls = {}; for (const l of new Set([...Object.keys(a.ls || {}), ...Object.keys(b.ls || {})])) m.ls[l] = [0, 1, 2].map(i => Math.max(((a.ls || {})[l] || [])[i] || 0, ((b.ls || {})[l] || [])[i] || 0));
+  m.kj = { ...(b.kj || {}) }; for (const [k, v] of Object.entries(a.kj || {})) m.kj[k] = Math.max(v, m.kj[k] || 0);
   m.mc = { ...(b.mc || {}) }; for (const [k, v] of Object.entries(a.mc || {})) m.mc[k] = Math.max(v, m.mc[k] ?? 0);
   for (const k of ['best', 'hear']) { const v = Math.max(a[k] ?? -1, b[k] ?? -1); if (v >= 0) m[k] = v; }
   if (a.nw && b.nw) m.nw = a.nw[0] === b.nw[0] ? [a.nw[0], Math.max(a.nw[1], b.nw[1])] : a.nw[0] > b.nw[0] ? a.nw : b.nw;
