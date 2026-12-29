@@ -161,7 +161,7 @@ See also the Audio section of the main README. Native clips were trimmed, volume
 
 ## SkillDojo
 
-Files that start with `m-` are SkillDojo’s own recordings.
+Files that start with `m-` were supplied by SkillDojo.
 
 ## Everything else
 
