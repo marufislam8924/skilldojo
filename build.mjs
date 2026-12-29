@@ -1,6 +1,8 @@
 // Writes one HTML page per class and section into public/. Run: node build.mjs
 import fs from 'node:fs';
+import { createHash } from 'node:crypto';
 import * as G from './src/guides.mjs';
+import { make } from './src/pages.mjs';
 const SITE = 'https://www.skilldojojp.com';
 const read = f => fs.readFileSync(new URL(f, import.meta.url), 'utf8');
 const { LESSONS, TOPICS, MORE, KANJI, TEST } = new Function(read('public/js/lessons.js') + read('public/js/content.js') + ';return {LESSONS,TOPICS,MORE,KANJI,TEST}')();
@@ -48,7 +50,7 @@ const setCard = ([slug, title, w, pics]) => `<a class="up mcard" href="/micro/${
 const pages = [];
 const add = (path, title, desc, main, nav = '', extra = '') => pages.push({ path, title, desc, main: main.replace(' hidden>', '>'), nav, extra });
 
-add('/', 'SkillDojo: learn Japanese from zero to JLPT N5', 'Free Japanese classes in plain English. Learn hiragana and katakana with stroke order, then words, sentences and quizzes for JLPT N5.', section('home').replace('<!--sets-->', SETS.slice(0, 4).map(setCard).join('')).replace('<!--nsets-->', SETS.length) + G.home, '', '<script src="/js/oldlinks.js"></script>');
+add('/', 'Learn Japanese free online for beginners: hiragana to JLPT N5 | SkillDojo', 'Start Japanese from zero with free, short lessons. Hiragana and katakana with stroke order, then words with pictures, grammar and practice for JLPT N5.', section('home').replace('<!--sets-->', SETS.slice(0, 4).map(setCard).join('')).replace('<!--nsets-->', SETS.length) + G.home, '', '<script src="/js/oldlinks.js"></script>');
 const NUM = ['zero', 'one', 'two', 'three', 'four', 'five'][LESSONS.length];
 add('/classes', 'Free Japanese lessons for beginners (JLPT N5) | SkillDojo', `Free Japanese lessons in order: hiragana and katakana first, then ${NUM} JLPT N5 lessons with vocabulary, grammar and practice. No account needed.`,
   fill(fill(section('courses'), 'clist', `<h2>First, the letters</h2><div class="cg">${CL.map((x, i) => `<a class="up cc" href="/class-${i + 1}" data-cl="${i + 1}"><i lang="ja">${['あ', 'は', 'が', 'ア'][i]}</i><span><em>Class ${i + 1}</em><b>${x.t}</b></span></a>`).join('')}</div><h2>Then the N5 lessons</h2><p>Each one has three sections: vocabulary, grammar and practice. Pass the practice with 70% to finish the lesson.</p><div class="lg">${LESSONS.map((L, i) => `<a class="up lc" href="/lesson-${i + 1}" data-ls="${i + 1}"><i>${i + 1}</i><span><em>Lesson ${i + 1}</em><b>${L.t}</b><span class="soft">${L.goal}</span><span class="lp"><i></i><i></i><i></i></span></span></a>`).join('')}</div>`), 'later', TOPICS.slice(LESSONS.length).map(t => `<li>${t}</li>`).join('')).replace('start="4"', `start="${LESSONS.length + 1}"`), '/classes');
@@ -102,6 +104,13 @@ const privacy = !FB ? read('src/privacy.html') : read('src/privacy.html')
 add('/privacy', 'Privacy policy | SkillDojo', 'What SkillDojo collects when you use the site, why, and how to turn it off.', `<section class="view band">${privacy}</section>`);
 add('/404', 'Page not found | SkillDojo', 'This page has moved or no longer exists.', '<section class="view band"><div class="nar"><h1>This page isn’t here any more</h1><p>SkillDojo has a new set of classes, so some old pages are gone. Start with the first class, or look through the full list.</p><div class="row"><a class="btn go" href="/class-1">Start class 1</a><a class="btn" href="/classes">See all classes</a></div></div></section>');
 
+// Search guides (src/pages.mjs)
+const REC = new Function(read('public/js/audio.js') + ';return REC')();
+const GUIDES = make({ LESSONS, WORD, REC, HI, KA, RO, bits, jpOf, roOf });
+const glinks = not => GUIDES.filter(g => g.path !== not && g.path !== '/about').map(g => `<a href="${g.path}">${g.name}</a>`).join('');
+pages[0].main = pages[0].main.replace('<!--guides-->', () => glinks());
+for (const g of GUIDES) { add(g.path, g.title, g.desc, g.html + `<section class="band more"><div class="nar"><h2>More guides</h2><div class="gl">${glinks(g.path)}</div></div></section>`, g.nav); Object.assign(pages.at(-1), { name: g.name, guide: 1, img: /printable/.test(g.path) ? '/print/hiragana-chart.png' : '' }); }
+
 const [head0, rest] = T.split('<main>'), foot = rest.slice(rest.indexOf('</main>'));
 // Structured data: tells search engines what each page is.
 const org = { '@type': 'EducationalOrganization', '@id': SITE + '/#org', name: 'SkillDojo', url: SITE + '/', logo: SITE + '/icon-512.png', sameAs: ['https://www.youtube.com/@skilldojo-b2t'] };
@@ -112,9 +121,14 @@ const ld = p => {
   if (c) { crumbs.push(['Classes', '/classes']); g.push({ '@type': 'LearningResource', name: `Class ${c}: ${CL[c - 1].t}`, description: p.desc, url, inLanguage: 'en', teaches: CL[c - 1].sub || CL[c - 1].t, educationalLevel: 'Beginner', learningResourceType: 'Lesson', isAccessibleForFree: true, timeRequired: 'PT' + CL[c - 1].st.reduce((b, y) => b + y.m, 0) + 'M', provider: org }); }
   if (n) { crumbs.push(['Classes', '/classes']); g.push({ '@type': 'LearningResource', name: `Lesson ${n}: ${LESSONS[n - 1].t}`, description: p.desc, url, inLanguage: 'en', teaches: LESSONS[n - 1].goal, educationalLevel: 'Beginner', learningResourceType: 'Lesson', isAccessibleForFree: true, timeRequired: 'PT26M', provider: org }); }
   if (p.path.startsWith('/micro/')) crumbs.push(['Micro course', '/micro']);
-  if (p.path !== '/') { crumbs.push([c ? 'Class ' + c : n ? 'Lesson ' + n : p.title.split(/ \||:/)[0], p.path]); g.push({ '@type': 'BreadcrumbList', itemListElement: crumbs.map(([name, x], i) => ({ '@type': 'ListItem', position: i + 1, name, item: SITE + x })) }); }
+  if (p.guide && p.path !== '/about') { g.push({ '@type': 'Article', headline: p.title.replace(' | SkillDojo', ''), description: p.desc, url, inLanguage: 'en', image: SITE + (p.img || '/share.png'), dateModified: DATES[p.path].d, author: org, publisher: org }); }
+  if (p.path !== '/') { crumbs.push([p.name ? p.name : c ? 'Class ' + c : n ? 'Lesson ' + n : p.title.split(/ \||:/)[0], p.path]); g.push({ '@type': 'BreadcrumbList', itemListElement: crumbs.map(([name, x], i) => ({ '@type': 'ListItem', position: i + 1, name, item: SITE + x })) }); }
   return `<script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@graph': g }).replace(/</g, '\\u003c')}</script>\n`;
 };
+// Last real change of each page, for the sitemap: kept in src/dates.json
+const DF = new URL('src/dates.json', import.meta.url), old = fs.existsSync(DF) ? JSON.parse(fs.readFileSync(DF)) : {}, DATES = {}, now = new Date().toISOString().slice(0, 10);
+for (const p of pages) { const h = createHash('sha1').update(p.title + p.desc + p.main).digest('hex').slice(0, 10); DATES[p.path] = old[p.path]?.h === h ? old[p.path] : { h, d: now }; }
+fs.writeFileSync(DF, JSON.stringify(DATES, null, 1) + '\n');
 for (const p of pages) {
   const url = SITE + p.path, nf = p.path === '/404' || p.path === '/account';
   const head = head0.replace(/<title>[\s\S]*?(?=<meta name="theme-color")/, `<title>${attr(p.title)}</title>
@@ -125,9 +139,9 @@ ${nf ? '<meta name="robots" content="noindex">' : `<link rel="canonical" href="$
 <meta property="og:type" content="website">
 <meta property="og:title" content="${attr(p.title.replace(' | SkillDojo', ''))}">
 <meta property="og:description" content="${attr(p.desc)}">
-<meta property="og:image" content="${SITE}/share.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
+<meta property="og:image" content="${SITE}${p.img || '/share.png'}">
+<meta property="og:image:width" content="${p.img ? 1000 : 1200}">
+<meta property="og:image:height" content="${p.img ? 1414 : 630}">
 <meta name="twitter:card" content="summary_large_image">
 ${nf ? '' : ld(p)}${p.extra ? p.extra + '\n' : ''}`).replace(p.nav ? `<a href="${p.nav}">` : /$^/, `<a href="${p.nav}" aria-current="page">`);
     if (/^\/(words|review|lesson-\d+|micro\/.+)$/.test(p.path)) p.tips = 1;
@@ -137,6 +151,6 @@ ${nf ? '' : ld(p)}${p.extra ? p.extra + '\n' : ''}`).replace(p.nav ? `<a href="$
   fs.writeFileSync(new URL('public' + (p.path === '/' ? '/index' : p.path) + '.html', import.meta.url), signin);
 }
 const live = pages.filter(p => p.path !== '/404' && p.path !== '/account');
-fs.writeFileSync(new URL('public/sitemap.xml', import.meta.url), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${live.map(p => `<url><loc>${SITE}${p.path}</loc></url>`).join('\n')}\n</urlset>\n`);
+fs.writeFileSync(new URL('public/sitemap.xml', import.meta.url), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${live.map(p => `<url><loc>${SITE}${p.path}</loc><lastmod>${DATES[p.path].d}</lastmod></url>`).join('\n')}\n</urlset>\n`);
 fs.writeFileSync(new URL('public/robots.txt', import.meta.url), `User-agent: *\nAllow: /\n\nSitemap: ${SITE}/sitemap.xml\n`);
 console.log(pages.length + ' pages written');
