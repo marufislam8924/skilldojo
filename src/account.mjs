@@ -16,6 +16,7 @@ export const merge = (a, b) => {
   m.ls = {}; for (const l of new Set([...Object.keys(a.ls || {}), ...Object.keys(b.ls || {})])) m.ls[l] = [0, 1, 2].map(i => Math.max(((a.ls || {})[l] || [])[i] || 0, ((b.ls || {})[l] || [])[i] || 0));
   m.kj = { ...(b.kj || {}) }; for (const [k, v] of Object.entries(a.kj || {})) m.kj[k] = Math.max(v, m.kj[k] || 0);
   m.mc = { ...(b.mc || {}) }; for (const [k, v] of Object.entries(a.mc || {})) m.mc[k] = Math.max(v, m.mc[k] ?? 0);
+  m.sp = { ...(b.sp || {}) }; for (const [k, v] of Object.entries(a.sp || {})) m.sp[k] = Math.max(v, m.sp[k] ?? 0);
   for (const k of ['best', 'hear']) { const v = Math.max(a[k] ?? -1, b[k] ?? -1); if (v >= 0) m[k] = v; }
   if (a.nw && b.nw) m.nw = a.nw[0] === b.nw[0] ? [a.nw[0], Math.max(a.nw[1], b.nw[1])] : a.nw[0] > b.nw[0] ? a.nw : b.nw;
   if (newer.exam) m.exam = newer.exam; m.slow = a.slow; m.at = Math.max(a.at || 0, b.at || 0);
@@ -35,7 +36,7 @@ app.onsave = () => { if (user && pulled) { clearTimeout(timer); timer = setTimeo
 document.addEventListener('visibilitychange', () => { if (document.hidden && timer && user && pulled) sync(); });
 
 const draw = () => {
-  const l = $('acc'); if (l) { const m = app.get(); l.textContent = user ? (user.displayName || user.email || 'A').trim()[0].toUpperCase() : Object.keys({ ...m.r, ...m.cl, ...m.ls }).length ? 'Progress' : 'Sign in'; l.classList.toggle('on', !!user); l.setAttribute('aria-label', user ? 'My progress' : l.textContent); }
+  const l = $('acc'); if (l) { const m = app.get(); l.textContent = user ? (user.displayName || user.email || 'A').trim()[0].toUpperCase() : Object.keys({ ...m.r, ...m.cl, ...m.ls, ...m.sp }).length ? 'Progress' : 'Sign in'; l.classList.toggle('on', !!user); l.setAttribute('aria-label', user ? 'My progress' : l.textContent); }
   if ($('pname')) { $('pname').textContent = user && user.displayName ? user.displayName.trim().split(/\s+/)[0] + '’s progress' : 'My progress'; $('save').textContent = user ? 'Your account' : 'Save your progress'; }
   const el = $('account'); if (!el) return;
   if (!ready) return;

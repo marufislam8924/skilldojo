@@ -1,0 +1,343 @@
+# Speaking course. "= slug | level | title | goal"; p phrase, w pattern title, x pattern example, a partner line, b your line, n how it really sounds, t talk on your own
+= first-meeting | 1 | Meet someone | Say hello, give your name and say where you’re from.
+p はじめまして。ラナです。 | Hajimemashite. Rana desu. | Nice to meet you. I’m Rana.
+p よろしくお願いします。 | Yoroshiku onegai shimasu. | Please be good to me. (It ends every introduction.)
+p おはようございます。 | Ohayō gozaimasu. | Good morning.
+p お元気ですか。 | O-genki desu ka. | How are you?
+p はい、元気です。 | Hai, genki desu. | Yes, I’m well.
+p じゃあ、また明日。 | Jā, mata ashita. | See you tomorrow, then.
+w Say where you’re from: put the place before kara kimashita.
+x インドから来ました。 | Indo kara kimashita. | I’m from India.
+x アメリカから来ました。 | Amerika kara kimashita. | I’m from America.
+x バングラデシュから来ました。 | Banguradeshu kara kimashita. | I’m from Bangladesh.
+a こんにちは。はじめまして、田中です。 | Konnichiwa. Hajimemashite, Tanaka desu. | Hello. Nice to meet you, I’m Tanaka.
+b はじめまして。ラナです。 | Hajimemashite. Rana desu. | Nice to meet you. I’m Rana.
+a ラナさん、どちらからですか。 | Rana-san, dochira kara desu ka. | Where are you from, Rana?
+b バングラデシュから来ました。 | Banguradeshu kara kimashita. | I’m from Bangladesh.
+a そうですか。よろしくお願いします。 | Sō desu ka. Yoroshiku onegai shimasu. | Oh, really? Good to meet you.
+b こちらこそ、よろしくお願いします。 | Kochira koso, yoroshiku onegai shimasu. | Good to meet you too.
+n The u in desu almost disappears, so it sounds like “dess”. The same happens at the end of -masu.
+t Introduce yourself in three sentences: greeting, name, country. End with yoroshiku onegai shimasu.
+= when-youre-lost | 1 | When you don’t understand | Keep a conversation going even when you’ve lost the thread.
+p すみません、分かりません。 | Sumimasen, wakarimasen. | Sorry, I don’t understand.
+p もう一度お願いします。 | Mō ichido onegai shimasu. | Once more, please.
+p ゆっくり話してください。 | Yukkuri hanashite kudasai. | Please speak slowly.
+p これは日本語で何ですか。 | Kore wa Nihongo de nan desu ka. | What is this in Japanese?
+p 日本語は少しだけ話せます。 | Nihongo wa sukoshi dake hanasemasu. | I can speak just a little Japanese.
+p ちょっと待ってください。 | Chotto matte kudasai. | Just a moment, please.
+w Ask what a word means: say the word, then tte nan desu ka.
+x 駅前って何ですか。 | Ekimae tte nan desu ka. | What does “ekimae” mean?
+x 残業って何ですか。 | Zangyō tte nan desu ka. | What does “zangyō” mean?
+x 定食って何ですか。 | Teishoku tte nan desu ka. | What does “teishoku” mean?
+a ポイントカードはお持ちですか。 | Pointo kādo wa o-mochi desu ka. | Do you have a point card?
+b すみません、もう一度お願いします。 | Sumimasen, mō ichido onegai shimasu. | Sorry, once more, please.
+a ポイントカードはありますか。 | Pointo kādo wa arimasu ka. | Do you have a point card?
+b ポイントカードって何ですか。 | Pointo kādo tte nan desu ka. | What’s a “point card”?
+a 買い物をすると、ポイントがたまるカードです。 | Kaimono o suru to, pointo ga tamaru kādo desu. | It’s a card that collects points when you shop.
+b ああ、分かりました。持っていません。 | Ā, wakarimashita. Motte imasen. | Ah, I see. I don’t have one.
+n Don’t go silent. Say ēto (“um…”) while you think. It tells the other person to wait for you.
+t Point at three things in your room and ask what each one is in Japanese. Then look them up.
+= shops-and-food | 1 | Shop and order food | Order, ask the price and pay without using your hands.
+p これをください。 | Kore o kudasai. | This one, please.
+p いくらですか。 | Ikura desu ka. | How much is it?
+p おすすめは何ですか。 | Osusume wa nan desu ka. | What do you recommend?
+p カードで払えますか。 | Kādo de haraemasu ka. | Can I pay by card?
+p 袋はいりません。 | Fukuro wa irimasen. | I don’t need a bag.
+p お会計をお願いします。 | O-kaikei o onegai shimasu. | The bill, please.
+w Say what isn’t in it: the food, then nashi de onegai shimasu.
+x 肉なしでお願いします。 | Niku nashi de onegai shimasu. | Without meat, please.
+x 氷なしでお願いします。 | Kōri nashi de onegai shimasu. | No ice, please.
+x 砂糖なしでお願いします。 | Satō nashi de onegai shimasu. | No sugar, please.
+a いらっしゃいませ。ご注文はお決まりですか。 | Irasshaimase. Go-chūmon wa o-kimari desu ka. | Welcome. Are you ready to order?
+b おすすめは何ですか。 | Osusume wa nan desu ka. | What do you recommend?
+a 野菜カレーが人気です。 | Yasai karē ga ninki desu. | The vegetable curry is popular.
+b じゃあ、それを一つください。 | Jā, sore o hitotsu kudasai. | One of those, then, please.
+a お飲み物はいかがですか。 | O-nomimono wa ikaga desu ka. | Would you like a drink?
+b お水で大丈夫です。 | O-mizu de daijōbu desu. | Just water is fine.
+n Daijōbu desu often means “no, thank you”. Staff use it, and so can you.
+t Order a full meal out loud: one dish, one drink, one thing you don’t want in it, then the bill.
+= finding-your-way | 1 | Find your way | Ask for directions and follow the answer.
+p すみません、駅はどこですか。 | Sumimasen, eki wa doko desu ka. | Excuse me, where is the station?
+p まっすぐ行ってください。 | Massugu itte kudasai. | Please go straight.
+p 右に曲がってください。 | Migi ni magatte kudasai. | Please turn right.
+p ここから遠いですか。 | Koko kara tōi desu ka. | Is it far from here?
+p 歩いて何分ですか。 | Aruite nanpun desu ka. | How many minutes on foot?
+p この電車は新宿に行きますか。 | Kono densha wa Shinjuku ni ikimasu ka. | Does this train go to Shinjuku?
+w Say you want to get somewhere: the place, then ni ikitai n desu ga. Then wait for help.
+x 空港に行きたいんですが。 | Kūkō ni ikitai n desu ga. | I’d like to get to the airport…
+x 病院に行きたいんですが。 | Byōin ni ikitai n desu ga. | I’d like to get to a hospital…
+x 市役所に行きたいんですが。 | Shiyakusho ni ikitai n desu ga. | I’d like to get to the city office…
+b すみません。空港に行きたいんですが。 | Sumimasen. Kūkō ni ikitai n desu ga. | Excuse me. I’d like to get to the airport…
+a 空港ですか。あの青い電車に乗ってください。 | Kūkō desu ka. Ano aoi densha ni notte kudasai. | The airport? Take that blue train.
+b 青い電車ですね。何分かかりますか。 | Aoi densha desu ne. Nanpun kakarimasu ka. | The blue train, right. How many minutes does it take?
+a 四十分ぐらいです。 | Yonjuppun gurai desu. | About forty minutes.
+b 分かりました。ありがとうございます。 | Wakarimashita. Arigatō gozaimasu. | Got it. Thank you.
+a どういたしまして。お気をつけて。 | Dō itashimashite. O-ki o tsukete. | You’re welcome. Take care.
+n Repeat the key part back with desu ne: aoi densha desu ne. It proves you understood and gives you time.
+t Explain how to walk from your home to the nearest shop. Use massugu, migi (right) and hidari (left).
+= about-you | 1 | Talk about yourself | Say what you do, what you like and who’s in your family.
+p 仕事は何ですか。 | Shigoto wa nan desu ka. | What do you do for work?
+p 会社で働いています。 | Kaisha de hataraite imasu. | I work at a company.
+p 大学で化学を勉強しています。 | Daigaku de kagaku o benkyō shite imasu. | I’m studying chemistry at university.
+p 趣味は料理です。 | Shumi wa ryōri desu. | My hobby is cooking.
+p 四人家族です。 | Yonin kazoku desu. | We’re a family of four.
+p 休みの日は何をしますか。 | Yasumi no hi wa nani o shimasu ka. | What do you do on your days off?
+w Say what you like doing: the verb, then no ga suki desu.
+x 映画を見るのが好きです。 | Eiga o miru no ga suki desu. | I like watching films.
+x 音楽を聞くのが好きです。 | Ongaku o kiku no ga suki desu. | I like listening to music.
+x 写真を撮るのが好きです。 | Shashin o toru no ga suki desu. | I like taking photos.
+a ラナさん、仕事は何ですか。 | Rana-san, shigoto wa nan desu ka. | What do you do, Rana?
+b 会社で働いています。田中さんは？ | Kaisha de hataraite imasu. Tanaka-san wa? | I work at a company. And you?
+a 高校の先生です。休みの日は何をしますか。 | Kōkō no sensei desu. Yasumi no hi wa nani o shimasu ka. | I’m a high school teacher. What do you do on your days off?
+b 映画を見るのが好きです。 | Eiga o miru no ga suki desu. | I like watching films.
+a いいですね。私もです。 | Ii desu ne. Watashi mo desu. | Nice. Me too.
+b どんな映画が好きですか。 | Donna eiga ga suki desu ka. | What kind of films do you like?
+n Answer, then hand the question back: Tanaka-san wa? A name and wa is a whole question.
+t Talk about yourself for thirty seconds: work or study, one thing you like, your family.
+= small-talk | 1 | Small talk and reactions | Sound interested, so people keep talking to you.
+p 今日は暑いですね。 | Kyō wa atsui desu ne. | It’s hot today, isn’t it?
+p 本当ですか。 | Hontō desu ka. | Really?
+p すごいですね。 | Sugoi desu ne. | That’s amazing.
+p 大変ですね。 | Taihen desu ne. | That sounds hard.
+p よかったですね。 | Yokatta desu ne. | I’m glad for you.
+p それで、どうなりましたか。 | Sorede, dō narimashita ka. | And then what happened?
+w Agree with someone: say the word back, with desu yo ne or desu ne.
+x 寒いですよね。 | Samui desu yo ne. | It is cold, isn’t it?
+x おいしいですよね。 | Oishii desu yo ne. | It’s tasty, isn’t it?
+x 難しいですよね。 | Muzukashii desu yo ne. | It’s difficult, isn’t it?
+a 今日は寒いですね。 | Kyō wa samui desu ne. | It’s cold today, isn’t it?
+b 寒いですよね。雪が降りそうです。 | Samui desu yo ne. Yuki ga furisō desu. | It really is. It looks like snow.
+a 来週、北海道に行くんです。 | Raishū, Hokkaidō ni iku n desu. | I’m going to Hokkaido next week.
+b 本当ですか。いいですね。 | Hontō desu ka. Ii desu ne. | Really? How nice.
+a でも、仕事なんです。 | Demo, shigoto nan desu. | It’s for work, though.
+b そうなんですか。大変ですね。 | Sō nan desu ka. Taihen desu ne. | Oh, is it? That sounds hard.
+n Japanese listeners make small sounds all the time: hai, ē, sō desu ne. If you stay silent, people think you’re lost.
+t Play any Japanese video for one minute and react out loud after every sentence.
+= making-plans | 2 | Make plans | Invite someone, agree a time and change it if you have to.
+p 土曜日、空いていますか。 | Doyōbi, aite imasu ka. | Are you free on Saturday?
+p 一緒にご飯を食べませんか。 | Issho ni gohan o tabemasen ka. | Shall we get something to eat together?
+p 何時がいいですか。 | Nanji ga ii desu ka. | What time is good?
+p 三時に駅で会いましょう。 | Sanji ni eki de aimashō. | Let’s meet at the station at three.
+p すみません、少し遅れます。 | Sumimasen, sukoshi okuremasu. | Sorry, I’ll be a little late.
+p 楽しみにしています。 | Tanoshimi ni shite imasu. | I’m looking forward to it.
+w Suggest something: the te form, then mimasen ka. It means “shall we try…?”
+x 新しいカフェに行ってみませんか。 | Atarashii kafe ni itte mimasen ka. | Shall we try the new café?
+x お好み焼きを食べてみませんか。 | Okonomiyaki o tabete mimasen ka. | Shall we try okonomiyaki?
+x 一緒に作ってみませんか。 | Issho ni tsukutte mimasen ka. | Shall we try making it together?
+b 田中さん、土曜日、空いていますか。 | Tanaka-san, doyōbi, aite imasu ka. | Tanaka, are you free on Saturday?
+a 土曜日はちょっと。日曜日なら大丈夫です。 | Doyōbi wa chotto. Nichiyōbi nara daijōbu desu. | Saturday’s a bit difficult. Sunday would be fine.
+b じゃあ、日曜日に新しいカフェに行ってみませんか。 | Jā, nichiyōbi ni atarashii kafe ni itte mimasen ka. | Then shall we try the new café on Sunday?
+a いいですね。何時にしますか。 | Ii desu ne. Nanji ni shimasu ka. | Sounds good. What time shall we make it?
+b 二時はどうですか。 | Niji wa dō desu ka. | How about two?
+a はい。楽しみにしています。 | Hai. Tanoshimi ni shite imasu. | Yes. I’m looking forward to it.
+n Doyōbi wa chotto… is a complete “no”. The sentence trails off on purpose, and nobody asks why.
+t Invite a friend out loud. They say no to your first day, so offer another one.
+= what-you-did | 2 | Talk about what you did | Tell someone about your weekend or a trip.
+p 週末はどうでしたか。 | Shūmatsu wa dō deshita ka. | How was your weekend?
+p 友達と京都に行きました。 | Tomodachi to Kyōto ni ikimashita. | I went to Kyoto with a friend.
+p とても楽しかったです。 | Totemo tanoshikatta desu. | It was a lot of fun.
+p 人が多くて、疲れました。 | Hito ga ōkute, tsukaremashita. | It was crowded and I got tired.
+p 日本に行ったことがありますか。 | Nihon ni itta koto ga arimasu ka. | Have you ever been to Japan?
+p また行きたいです。 | Mata ikitai desu. | I want to go again.
+w List a few things you did: tari … tari shimashita.
+x 掃除をしたり、料理をしたりしました。 | Sōji o shitari, ryōri o shitari shimashita. | I cleaned, cooked and so on.
+x 買い物をしたり、映画を見たりしました。 | Kaimono o shitari, eiga o mitari shimashita. | I went shopping, saw a film and so on.
+x 本を読んだり、寝たりしました。 | Hon o yondari, netari shimashita. | I read, slept and so on.
+a 週末はどうでしたか。 | Shūmatsu wa dō deshita ka. | How was your weekend?
+b 友達と京都に行きました。 | Tomodachi to Kyōto ni ikimashita. | I went to Kyoto with a friend.
+a いいですね。何をしましたか。 | Ii desu ne. Nani o shimashita ka. | Nice. What did you do?
+b お寺を見たり、お菓子を食べたりしました。 | O-tera o mitari, o-kashi o tabetari shimashita. | We saw temples, ate sweets and so on.
+a 天気はどうでしたか。 | Tenki wa dō deshita ka. | How was the weather?
+b 雨でしたが、とても楽しかったです。 | Ame deshita ga, totemo tanoshikatta desu. | It rained, but it was a lot of fun.
+n Start with the feeling, then the reason. Tanoshikatta desu is enough to make someone ask you more.
+t Tell the story of your last day off in five sentences. Use tari … tari once.
+= with-friends | 2 | Talk with friends | Drop the desu and masu and sound relaxed.
+p 元気？ | Genki? | How’s it going?
+p 今、何してるの？ | Ima, nani shiteru no? | What are you doing now?
+p 一緒に行こうよ。 | Issho ni ikō yo. | Come on, let’s go together.
+p うん、いいよ。 | Un, ii yo. | Yeah, sure.
+p ごめん、今日は無理。 | Gomen, kyō wa muri. | Sorry, I can’t today.
+p またね。 | Mata ne. | See you.
+w Ask casually: use the plain verb and raise your voice at the end. No ka.
+x もう食べた？ | Mō tabeta? | Have you eaten yet?
+x 明日、来る？ | Ashita, kuru? | Are you coming tomorrow?
+x これ、知ってる？ | Kore, shitteru? | Do you know this?
+a ねえ、今、何してるの？ | Nē, ima, nani shiteru no? | Hey, what are you doing now?
+b うちでテレビを見てる。どうしたの？ | Uchi de terebi o miteru. Dō shita no? | Watching TV at home. What’s up?
+a ラーメン食べに行かない？ | Rāmen tabe ni ikanai? | Want to go and eat ramen?
+b いいね。行く行く。どこで会う？ | Ii ne. Iku iku. Doko de au? | Nice. I’m in. Where shall we meet?
+a じゃあ、七時に駅の前でいい？ | Jā, shichiji ni eki no mae de ii? | Then is seven, in front of the station, okay?
+b うん、分かった。またあとでね。 | Un, wakatta. Mata ato de ne. | Yeah, got it. See you later.
+n Friends drop wa, o and the i in -te iru: miteru, not mite iru. Use this only with people your age or younger who already do it with you.
+t Take the conversation from “Make plans” and say it again the way you’d say it to a close friend.
+= doctor-and-phone | 2 | The doctor and the phone | Book a visit and explain what’s wrong.
+p もしもし、予約をしたいんですが。 | Moshi moshi, yoyaku o shitai n desu ga. | Hello, I’d like to make a booking…
+p 今日、診てもらえますか。 | Kyō, mite moraemasu ka. | Can the doctor see me today?
+p 昨日から熱があります。 | Kinō kara netsu ga arimasu. | I’ve had a fever since yesterday.
+p ここが痛いです。 | Koko ga itai desu. | It hurts here.
+p 薬のアレルギーがあります。 | Kusuri no arerugī ga arimasu. | I’m allergic to a medicine.
+p 英語が話せる人はいますか。 | Eigo ga hanaseru hito wa imasu ka. | Is there someone who speaks English?
+w Say what hurts: the body part, then ga itai desu.
+x 頭が痛いです。 | Atama ga itai desu. | My head hurts.
+x お腹が痛いです。 | Onaka ga itai desu. | My stomach hurts.
+x のどが痛いです。 | Nodo ga itai desu. | My throat hurts.
+a はい、さくら病院です。 | Hai, Sakura byōin desu. | Hello, Sakura Hospital.
+b もしもし、予約をしたいんですが。 | Moshi moshi, yoyaku o shitai n desu ga. | Hello, I’d like to make a booking…
+a どうしましたか。 | Dō shimashita ka. | What’s the matter?
+b 昨日から熱があって、のどが痛いです。 | Kinō kara netsu ga atte, nodo ga itai desu. | I’ve had a fever since yesterday, and my throat hurts.
+a 今日の四時に来られますか。 | Kyō no yoji ni koraremasu ka. | Can you come at four today?
+b はい、大丈夫です。お願いします。 | Hai, daijōbu desu. Onegai shimasu. | Yes, that’s fine. Thank you.
+n On the phone nobody sees you nod, so say hai after each piece of information. In Japan, the number for an ambulance is 119.
+t Pretend to call a clinic. Say what’s wrong, since when, and ask for a time.
+= asking-favours | 2 | Ask for a favour | Ask politely, get permission and thank someone properly.
+p ちょっといいですか。 | Chotto ii desu ka. | Do you have a moment?
+p 手伝ってもらえますか。 | Tetsudatte moraemasu ka. | Could you help me?
+p ここに座ってもいいですか。 | Koko ni suwatte mo ii desu ka. | May I sit here?
+p 写真を撮っていただけませんか。 | Shashin o totte itadakemasen ka. | Would you mind taking a photo?
+p 助かりました。ありがとうございます。 | Tasukarimashita. Arigatō gozaimasu. | You really helped me. Thank you.
+p すみません、それはちょっと難しいです。 | Sumimasen, sore wa chotto muzukashii desu. | I’m sorry, that’s a little difficult.
+w Ask someone to do something: the te form, then moraemasu ka.
+x 教えてもらえますか。 | Oshiete moraemasu ka. | Could you tell me?
+x もう少し待ってもらえますか。 | Mō sukoshi matte moraemasu ka. | Could you wait a little longer?
+x ここに書いてもらえますか。 | Koko ni kaite moraemasu ka. | Could you write it here?
+b 田中さん、ちょっといいですか。 | Tanaka-san, chotto ii desu ka. | Tanaka, do you have a moment?
+a はい、何でしょう。 | Hai, nan deshō. | Yes, what is it?
+b この漢字の読み方を教えてもらえますか。 | Kono kanji no yomikata o oshiete moraemasu ka. | Could you tell me how to read this kanji?
+a ああ、これは「きって」です。 | Ā, kore wa “kitte” desu. | Ah, this is “kitte” (stamp).
+b 助かりました。ありがとうございます。 | Tasukarimashita. Arigatō gozaimasu. | You really helped me. Thank you.
+a いつでも聞いてください。 | Itsu demo kiite kudasai. | Ask me any time.
+n The longer the ending, the politer it is: kudasai, then moraemasu ka, then itadakemasen ka. Use the last one with strangers.
+t Ask for three things out loud: something small, something big, and something from a stranger.
+= giving-reasons | 2 | Give reasons and tell a story | Join your sentences, so you don’t speak in short bursts.
+p 電車が止まったので、遅れました。 | Densha ga tomatta node, okuremashita. | The train stopped, so I was late.
+p 実は、来月引っ越すんです。 | Jitsu wa, raigetsu hikkosu n desu. | Actually, I’m moving next month.
+p 最初は難しかったけど、慣れました。 | Saisho wa muzukashikatta kedo, naremashita. | It was hard at first, but I got used to it.
+p そのとき、びっくりしました。 | Sono toki, bikkuri shimashita. | I was so surprised at that moment.
+p 結局、行きませんでした。 | Kekkyoku, ikimasen deshita. | In the end, I didn’t go.
+p だから、今は元気です。 | Dakara, ima wa genki desu. | So I’m fine now.
+w Explain why: the reason, then node, then what happened.
+x 忙しかったので、行けませんでした。 | Isogashikatta node, ikemasen deshita. | I was busy, so I couldn’t go.
+x 雨が降ったので、うちにいました。 | Ame ga futta node, uchi ni imashita. | It rained, so I stayed home.
+x 道が分からなかったので、人に聞きました。 | Michi ga wakaranakatta node, hito ni kikimashita. | I didn’t know the way, so I asked someone.
+a 昨日、来ませんでしたね。どうしたんですか。 | Kinō, kimasen deshita ne. Dō shita n desu ka. | You didn’t come yesterday. What happened?
+b すみません。実は、財布をなくしたんです。 | Sumimasen. Jitsu wa, saifu o nakushita n desu. | Sorry. Actually, I lost my wallet.
+a えっ、本当ですか。見つかりましたか。 | E, hontō desu ka. Mitsukarimashita ka. | What, really? Did you find it?
+b はい。電車で落としたので、駅に電話しました。 | Hai. Densha de otoshita node, eki ni denwa shimashita. | Yes. I’d dropped it on the train, so I called the station.
+a それで、ありましたか。 | Sorede, arimashita ka. | And was it there?
+b ありました。お金も全部入っていて、びっくりしました。 | Arimashita. O-kane mo zenbu haitte ite, bikkuri shimashita. | It was. All the money was still in it, and I was so surprised.
+n Endings like n desu mean “here’s the story behind it”. Use it when you explain, not for plain facts.
+t Tell a story about something you lost. Use jitsu wa, node and kekkyoku.
+= your-opinion | 3 | Give your opinion | Agree, disagree and change your mind without upsetting anyone.
+p 私はいい考えだと思います。 | Watashi wa ii kangae da to omoimasu. | I think it’s a good idea.
+p 確かにそうですね。 | Tashika ni sō desu ne. | That’s certainly true.
+p そうかもしれませんが、少し心配です。 | Sō kamo shiremasen ga, sukoshi shinpai desu. | That may be so, but I’m a little worried.
+p どちらかというと、反対です。 | Dochira ka to iu to, hantai desu. | If I had to choose, I’m against it.
+p 理由は二つあります。 | Riyū wa futatsu arimasu. | There are two reasons.
+p それについて、どう思いますか。 | Sore ni tsuite, dō omoimasu ka. | What do you think about that?
+w Soften an opinion: end it with n ja nai deshō ka. It means “isn’t it perhaps…?”
+x もう少し安いほうがいいんじゃないでしょうか。 | Mō sukoshi yasui hō ga ii n ja nai deshō ka. | Wouldn’t a slightly cheaper one be better?
+x 少し早いんじゃないでしょうか。 | Sukoshi hayai n ja nai deshō ka. | Isn’t it perhaps a little early?
+x みんな困るんじゃないでしょうか。 | Minna komaru n ja nai deshō ka. | Wouldn’t that be a problem for everyone?
+a 会議を朝七時にしたいんですが、どう思いますか。 | Kaigi o asa shichiji ni shitai n desu ga, dō omoimasu ka. | I’d like to hold the meeting at seven in the morning. What do you think?
+b 少し早いんじゃないでしょうか。 | Sukoshi hayai n ja nai deshō ka. | Isn’t that perhaps a little early?
+a でも、朝のほうが静かですよ。 | Demo, asa no hō ga shizuka desu yo. | But it’s quieter in the morning.
+b 確かにそうですね。でも、遠くから来る人もいます。 | Tashika ni sō desu ne. Demo, tōku kara kuru hito mo imasu. | That’s certainly true. But some people come from far away.
+a なるほど。じゃあ、九時はどうですか。 | Naruhodo. Jā, kuji wa dō desu ka. | I see. How about nine, then?
+b それなら、私もいい考えだと思います。 | Sore nara, watashi mo ii kangae da to omoimasu. | In that case, I think it’s a good idea too.
+n Agree with one part first, then disagree: tashika ni…, demo…. Going straight to iie can sound harsh.
+t Pick a side: city or countryside. Give two reasons, then say one good thing about the other side.
+= polite-at-work | 3 | Polite Japanese at work | Use the respectful phrases you’ll hear in every office and shop.
+p お世話になっております。 | O-sewa ni natte orimasu. | Thank you for your continued support. (It opens almost every work call.)
+p 少々お待ちください。 | Shōshō o-machi kudasai. | One moment, please.
+p 申し訳ございません。 | Mōshiwake gozaimasen. | I’m very sorry.
+p かしこまりました。 | Kashikomarimashita. | Certainly.
+p ご確認をお願いいたします。 | Go-kakunin o onegai itashimasu. | Please check this.
+p お先に失礼します。 | O-saki ni shitsurei shimasu. | I’m leaving before you. (Say it when you go home.)
+w Offer to do something for a customer: o, the verb stem, then shimasu.
+x お手伝いします。 | O-tetsudai shimasu. | I’ll help you.
+x 明日までにお送りします。 | Ashita made ni o-okuri shimasu. | I’ll send it by tomorrow.
+x のちほどお電話します。 | Nochihodo o-denwa shimasu. | I’ll call you later.
+a お世話になっております。山田と申します。 | O-sewa ni natte orimasu. Yamada to mōshimasu. | Thank you for your support. My name is Yamada.
+b お世話になっております。 | O-sewa ni natte orimasu. | Thank you for yours.
+a 田中様はいらっしゃいますか。 | Tanaka-sama wa irasshaimasu ka. | Is Mr Tanaka in?
+b 申し訳ございません。田中は今、席を外しております。 | Mōshiwake gozaimasen. Tanaka wa ima, seki o hazushite orimasu. | I’m very sorry. Tanaka is away from his desk just now.
+a では、お電話をいただけますか。 | Dewa, o-denwa o itadakemasu ka. | Then could he call me?
+b かしこまりました。そのように伝えます。 | Kashikomarimashita. Sono yō ni tsutaemasu. | Certainly. I’ll pass that on.
+n To a customer, your own boss is just “Tanaka”, with no san. Your side goes down, their side goes up.
+t Answer an imaginary work call. Your colleague is out, so take a message.
+= job-interview | 3 | A job interview | Introduce your experience and answer the usual questions.
+p 本日はよろしくお願いいたします。 | Honjitsu wa yoroshiku onegai itashimasu. | Thank you for seeing me today.
+p 大学で化学を専攻しました。 | Daigaku de kagaku o senkō shimashita. | I majored in chemistry at university.
+p 三年間、営業の仕事をしていました。 | Sannenkan, eigyō no shigoto o shite imashita. | I worked in sales for three years.
+p 新しいことを学ぶのが得意です。 | Atarashii koto o manabu no ga tokui desu. | I’m good at learning new things.
+p 御社で経験を生かしたいです。 | Onsha de keiken o ikashitai desu. | I’d like to use my experience at your company.
+p 一つ質問してもよろしいでしょうか。 | Hitotsu shitsumon shite mo yoroshii deshō ka. | May I ask one question?
+w Say what you’ve learned to do: the verb, then yō ni narimashita.
+x 日本語で説明できるようになりました。 | Nihongo de setsumei dekiru yō ni narimashita. | I became able to explain things in Japanese.
+x 一人で仕事ができるようになりました。 | Hitori de shigoto ga dekiru yō ni narimashita. | I became able to work on my own.
+x お客様と話せるようになりました。 | O-kyaku-sama to hanaseru yō ni narimashita. | I became able to talk with customers.
+a まず、自己紹介をお願いします。 | Mazu, jiko shōkai o onegai shimasu. | First, please introduce yourself.
+b ラナと申します。三年間、営業の仕事をしていました。 | Rana to mōshimasu. Sannenkan, eigyō no shigoto o shite imashita. | My name is Rana. I worked in sales for three years.
+a なぜ日本で働きたいんですか。 | Naze Nihon de hatarakitai n desu ka. | Why do you want to work in Japan?
+b 日本の技術に興味があるからです。 | Nihon no gijutsu ni kyōmi ga aru kara desu. | Because I’m interested in Japanese technology.
+a あなたの長所は何ですか。 | Anata no chōsho wa nan desu ka. | What are your strengths?
+b 新しいことを学ぶのが得意です。 | Atarashii koto o manabu no ga tokui desu. | I’m good at learning new things.
+n Give the answer first, then the reason, and stop. Two good sentences beat a long one you get lost in.
+t Answer out loud: who are you, why Japan, what are you good at? Time yourself: one minute each.
+= solving-problems | 3 | Explain a problem | Complain calmly and get something fixed.
+p 注文したものと違うんですが。 | Chūmon shita mono to chigau n desu ga. | This isn’t what I ordered…
+p エアコンが動かないんです。 | Eakon ga ugokanai n desu. | The air conditioner isn’t working.
+p 交換していただけますか。 | Kōkan shite itadakemasu ka. | Could you exchange it?
+p いつごろ直りますか。 | Itsu goro naorimasu ka. | About when will it be fixed?
+p もう少し詳しく説明していただけますか。 | Mō sukoshi kuwashiku setsumei shite itadakemasu ka. | Could you explain in a little more detail?
+p それでは困ります。 | Sore de wa komarimasu. | That would be a problem for me.
+w Say it broke or went wrong by itself: the te form, then shimaimashita.
+x 携帯が壊れてしまいました。 | Keitai ga kowarete shimaimashita. | My phone has broken.
+x 鍵をなくしてしまいました。 | Kagi o nakushite shimaimashita. | I’ve lost my key.
+x 電車に乗り遅れてしまいました。 | Densha ni noriokurete shimaimashita. | I’ve missed my train.
+b すみません。部屋のエアコンが動かないんです。 | Sumimasen. Heya no eakon ga ugokanai n desu. | Excuse me. The air conditioner in my room isn’t working.
+a 申し訳ございません。いつからですか。 | Mōshiwake gozaimasen. Itsu kara desu ka. | I’m very sorry. Since when?
+b 昨日の夜からです。いつごろ直りますか。 | Kinō no yoru kara desu. Itsu goro naorimasu ka. | Since last night. About when will it be fixed?
+a 明日の午後になります。 | Ashita no gogo ni narimasu. | It will be tomorrow afternoon.
+b それでは困ります。別の部屋に変えていただけますか。 | Sore de wa komarimasu. Betsu no heya ni kaete itadakemasu ka. | That would be a problem for me. Could you change me to another room?
+a かしこまりました。すぐにご用意します。 | Kashikomarimashita. Sugu ni go-yōi shimasu. | Certainly. I’ll get one ready right away.
+n Komarimasu is firm and still polite. Say it quietly and then wait. The silence does the work.
+t Your parcel arrived broken. Explain what happened, say what you want, and ask when.
+= between-the-lines | 3 | What people really mean | Hear a polite “no”, and give one.
+p 考えておきます。 | Kangaete okimasu. | I’ll think about it. (Often a “no”.)
+p 今回は遠慮しておきます。 | Konkai wa enryo shite okimasu. | I’ll pass this time.
+p せっかくですが、予定があります。 | Sekkaku desu ga, yotei ga arimasu. | It’s kind of you, but I have plans.
+p お気持ちだけいただきます。 | O-kimochi dake itadakimasu. | It’s the thought that counts, thank you.
+p また誘ってください。 | Mata sasotte kudasai. | Please invite me again.
+p つまり、難しいということですか。 | Tsumari, muzukashii to iu koto desu ka. | So you mean it would be difficult?
+w Say you wish you could: the ta-i form, then n desu ga, and stop.
+x 行きたいんですが、その日は仕事で。 | Ikitai n desu ga, sono hi wa shigoto de. | I’d love to go, but I’m working that day…
+x 手伝いたいんですが、時間がなくて。 | Tetsudaitai n desu ga, jikan ga nakute. | I’d love to help, but I don’t have time…
+x 食べたいんですが、お腹がいっぱいで。 | Tabetai n desu ga, onaka ga ippai de. | I’d love to eat it, but I’m full…
+a 今晩、みんなで飲みに行きませんか。 | Konban, minna de nomi ni ikimasen ka. | Shall we all go out for drinks tonight?
+b 行きたいんですが、明日の朝が早くて。 | Ikitai n desu ga, ashita no asa ga hayakute. | I’d love to, but I have an early morning tomorrow…
+a 一時間だけでも、どうですか。 | Ichijikan dake demo, dō desu ka. | How about just an hour?
+b せっかくですが、今回は遠慮しておきます。 | Sekkaku desu ga, konkai wa enryo shite okimasu. | It’s kind of you, but I’ll pass this time.
+a そうですか。残念です。 | Sō desu ka. Zannen desu. | I see. That’s a shame.
+b また誘ってください。 | Mata sasotte kudasai. | Please invite me again.
+n The reason can stay half finished: shigoto de…, hayakute…. Leaving the end off sounds softer than explaining.
+t Turn down three invitations in three ways, and make the person want to ask again.
+= keep-talking | 3 | Talk for five minutes | Hold the floor: open a topic, give examples and sum up.
+p 今日は食べ物について話したいと思います。 | Kyō wa tabemono ni tsuite hanashitai to omoimasu. | Today I’d like to talk about food.
+p 例えば、私の国では手で食べます。 | Tatoeba, watashi no kuni de wa te de tabemasu. | In my country, for example, we eat with our hands.
+p 日本と比べると、少し辛いです。 | Nihon to kuraberu to, sukoshi karai desu. | Compared with Japan, it’s a little spicy.
+p 何と言えばいいでしょうか。 | Nan to ieba ii deshō ka. | How should I put it?
+p 話は変わりますが、週末はどうでしたか。 | Hanashi wa kawarimasu ga, shūmatsu wa dō deshita ka. | To change the subject, how was your weekend?
+p 要するに、どちらも大切だということです。 | Yōsuru ni, dochira mo taisetsu da to iu koto desu. | In short, both are important.
+w Pass on what you heard: the plain sentence, then sō desu.
+x 来年、新しい駅ができるそうです。 | Rainen, atarashii eki ga dekiru sō desu. | I hear a new station will open next year.
+x 日本では一人で食べる人が増えているそうです。 | Nihon de wa hitori de taberu hito ga fuete iru sō desu. | I hear more people in Japan are eating alone.
+x この店はとても有名だそうです。 | Kono mise wa totemo yūmei da sō desu. | I hear this shop is very famous.
+a 日本とあなたの国と、何が一番違いますか。 | Nihon to anata no kuni to, nani ga ichiban chigaimasu ka. | What’s the biggest difference between Japan and your country?
+b そうですね。例えば、私の国では手で食べます。 | Sō desu ne. Tatoeba, watashi no kuni de wa te de tabemasu. | Let me see. In my country, for example, we eat with our hands.
+a へえ、面白いですね。味はどうですか。 | Hē, omoshiroi desu ne. Aji wa dō desu ka. | Oh, that’s interesting. What about the taste?
+b 日本と比べると、少し辛いです。 | Nihon to kuraberu to, sukoshi karai desu. | Compared with Japan, it’s a little spicy.
+a 食べてみたいです。 | Tabete mitai desu. | I’d like to try it.
+b ぜひ。今度、一緒に作りましょう。 | Zehi. Kondo, issho ni tsukurimashō. | Please do. Let’s cook it together some time.
+n Stuck for a word? Say nan to ieba ii deshō ka and describe it another way. Fluent speakers do this too.
+t Talk for five minutes about food in your country. Record it, listen once, then do it again.
