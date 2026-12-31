@@ -341,5 +341,5 @@ if($('mic'))micro();
 if($('les')){lesson();if(location.hash==='#kanji')$('les').querySelector('[data-lt=k]').click()}
 mdone();
 if($('cls')){const c=+$('cls').dataset.c,f=CL[c-1].st.findIndex((x,i)=>!done(c,i));P.c=c;open(f<0?0:f)}
-window.SDK={get mem(){return mem},say,spk,save,mark,streak,toast,mix,clip,quiet,slowB};
+window.SDK={get mem(){return mem},HI,KA,RO,say,spk,save,mark,streak,toast,mix,clip,quiet,slowB};
 }
