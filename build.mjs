@@ -8,7 +8,7 @@ const read = f => fs.readFileSync(new URL(f, import.meta.url), 'utf8');
 const { LESSONS, TOPICS, MORE, TEST, TESTS } = new Function(read('public/js/lessons.js') + read('public/js/content.js') + read('public/js/tests.js') + ';return {LESSONS,TOPICS,MORE,TEST,TESTS}')();
 const app = read('public/js/app.js');
 const { RO, HI, KA, MARK, SMALL, CL } = new Function(app.slice(app.indexOf('const RO='), app.indexOf('const HOW=')) + ';return {RO,HI,KA,MARK,SMALL,CL}')();
-const T = read('src/template.html');
+const LOGO = read('src/logo.svg'), T = read('src/template.html').replace('<!--logo-->', () => LOGO.replace('aria-hidden="true">', 'aria-hidden="true"><g id="lgo">').replace('</svg>', '</g></svg>')).replace('<!--logo-->', () => LOGO.replace(/>.*/s, '><use href="#lgo"/></svg>'));
 // Memory tips: src/tips.txt → public/js/tips.js
 const TIPS = Object.fromEntries(read('src/tips.txt').split('\n').filter(l => l && l[0] !== '#').map(l => { const [w, cue, s, sc] = l.split('|'); return [w, [cue, s, sc]]; }));
 const pic = w => w === '三' ? 'keycap-3' : TIPS[w][2].split(' ').map(x => x.split(':')[0]).pop(); // the picture that stands for a word

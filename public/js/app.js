@@ -132,7 +132,7 @@ const finish=()=>{T.fin=true;mem.test=1;mark();const n=T.t.q.filter((q,i)=>T.a[i
 /* score card: a square picture to share */
 const shareCard=async o=>{const c=document.createElement('canvas');c.width=c.height=1080;const x=c.getContext('2d'),F='"Zen Maru Gothic",sans-serif';try{await Promise.all([document.fonts.load('900 60px "Zen Maru Gothic"'),document.fonts.load('900 60px "Zen Maru Gothic"','道')])}catch(e){}
  x.fillStyle='#a9794a';x.fillRect(0,0,1080,1080);x.fillStyle='#235343';x.fillRect(24,24,1032,1032);
- const rr=(a,b,w,h,r)=>{x.beginPath();x.roundRect(a,b,w,h,r);x.fill()};x.fillStyle='#c4301d';rr(80,80,92,92,12);x.fillStyle='#fff';x.textAlign='center';x.font='900 56px "Zen Maru Gothic",sans-serif';x.fillText('道',126,146);x.textAlign='left';x.fillStyle='#fff';x.font='900 50px '+F;x.fillText('SkillDojo',196,143);
+ const rr=(a,b,w,h,r)=>{x.beginPath();x.roundRect(a,b,w,h,r);x.fill()};const lg=new Image();lg.src='/logo.svg';try{await lg.decode();x.drawImage(lg,80,80,426,108)}catch(e){}x.textAlign='left';x.fillStyle='#fff';
  x.font='700 46px '+F;x.fillStyle='#f3dc82';x.fillText(o.top,80,320);x.fillStyle='#fff';let z=250;do{x.font='800 '+z+'px '+F;z-=10}while(x.measureText(o.big).width>920);x.fillText(o.big,72,550);x.font='700 46px '+F;x.fillText(o.sub,80,640);
  (o.bars||[]).forEach(([n,p],i)=>{const y=720+i*56;x.font='600 32px '+F;x.fillStyle='#dcebe3';x.fillText(n,80,y+22);x.fillStyle='#ffffff33';rr(330,y,670,24,12);if(p){x.fillStyle='#f3dc82';rr(330,y,Math.max(24,670*p),24,12)}});
  x.fillStyle='#fff';x.font='800 40px '+F;x.fillText('Try it free: skilldojojp.com',80,1005);
