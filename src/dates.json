@@ -1,6 +1,6 @@
 {
  "/": {
-  "h": "8ee6df66a2",
+  "h": "3febc782ec",
   "d": "2026-12-31"
  },
  "/classes": {
@@ -459,6 +459,82 @@
   "h": "6cc58fd746",
   "d": "2026-12-31"
  },
+ "/speaking": {
+  "h": "b49700e25c",
+  "d": "2026-12-31"
+ },
+ "/speaking/first-meeting": {
+  "h": "c9a03b809b",
+  "d": "2026-12-31"
+ },
+ "/speaking/when-youre-lost": {
+  "h": "503de49932",
+  "d": "2026-12-31"
+ },
+ "/speaking/shops-and-food": {
+  "h": "47f376e0d1",
+  "d": "2026-12-31"
+ },
+ "/speaking/finding-your-way": {
+  "h": "26eb1aed25",
+  "d": "2026-12-31"
+ },
+ "/speaking/about-you": {
+  "h": "ccf0577149",
+  "d": "2026-12-31"
+ },
+ "/speaking/small-talk": {
+  "h": "46558b5755",
+  "d": "2026-12-31"
+ },
+ "/speaking/making-plans": {
+  "h": "992eaf8f9b",
+  "d": "2026-12-31"
+ },
+ "/speaking/what-you-did": {
+  "h": "918d184808",
+  "d": "2026-12-31"
+ },
+ "/speaking/with-friends": {
+  "h": "99499a5388",
+  "d": "2026-12-31"
+ },
+ "/speaking/doctor-and-phone": {
+  "h": "dc434beb1f",
+  "d": "2026-12-31"
+ },
+ "/speaking/asking-favours": {
+  "h": "6f6e6629db",
+  "d": "2026-12-31"
+ },
+ "/speaking/giving-reasons": {
+  "h": "8d89e0ffbe",
+  "d": "2026-12-31"
+ },
+ "/speaking/your-opinion": {
+  "h": "e76c5f9a38",
+  "d": "2026-12-31"
+ },
+ "/speaking/polite-at-work": {
+  "h": "ab6657c5f5",
+  "d": "2026-12-31"
+ },
+ "/speaking/job-interview": {
+  "h": "4f9e6e5def",
+  "d": "2026-12-31"
+ },
+ "/speaking/solving-problems": {
+  "h": "1505dae9da",
+  "d": "2026-12-31"
+ },
+ "/speaking/between-the-lines": {
+  "h": "9a563a196d",
+  "d": "2026-12-31"
+ },
+ "/speaking/keep-talking": {
+  "h": "2ff4cb4a44",
+  "d": "2026-12-31"
+ },
  "/credits": {
   "h": "7cd80c5037",
   "d": "2026-12-29"
@@ -488,7 +564,7 @@
   "d": "2026-12-29"
  },
  "/words": {
-  "h": "4719dfaac2",
+  "h": "48ce8307ff",
   "d": "2026-12-31"
  },
  "/kanji": {
@@ -516,8 +592,8 @@
   "d": "2026-12-29"
  },
  "/live-classes": {
-  "h": "b09bc5c077",
-  "d": "2026-12-29"
+  "h": "00b9d6ba87",
+  "d": "2026-12-31"
  },
  "/japan-guide": {
   "h": "8613c11c8b",
@@ -528,87 +604,91 @@
   "d": "2026-12-29"
  },
  "/privacy": {
-  "h": "ed4d89760b",
-  "d": "2026-12-29"
+  "h": "4244a546b5",
+  "d": "2026-12-31"
  },
  "/404": {
   "h": "90fc245c55",
   "d": "2026-12-29"
  },
  "/how-to-learn-japanese": {
-  "h": "3d7ebbd500",
+  "h": "5744625966",
+  "d": "2026-12-31"
+ },
+ "/how-to-speak-japanese": {
+  "h": "e9215321f3",
   "d": "2026-12-31"
  },
  "/japanese-numbers": {
-  "h": "7d6ffa067e",
+  "h": "ca196e9864",
   "d": "2026-12-31"
  },
  "/days-of-the-week-in-japanese": {
-  "h": "b973fcbda3",
+  "h": "24e949020a",
   "d": "2026-12-31"
  },
  "/telling-time-in-japanese": {
-  "h": "807af65029",
+  "h": "95bc7c8c08",
   "d": "2026-12-31"
  },
  "/introduce-yourself-in-japanese": {
-  "h": "3187044356",
+  "h": "7e6b7cf2fe",
   "d": "2026-12-31"
  },
  "/japanese-particles": {
-  "h": "f541bafa30",
+  "h": "aaacfc42c3",
   "d": "2026-12-31"
  },
  "/family-in-japanese": {
-  "h": "26141ac025",
+  "h": "0c3c928b83",
   "d": "2026-12-31"
  },
  "/japanese-greetings": {
-  "h": "0ef90a0c85",
+  "h": "a92493e73f",
   "d": "2026-12-31"
  },
  "/japanese-colors": {
-  "h": "fa091ebf4e",
+  "h": "d3e7da7adc",
   "d": "2026-12-31"
  },
  "/counting-in-japanese": {
-  "h": "a075a02012",
+  "h": "68d8b3fed5",
   "d": "2026-12-31"
  },
  "/japanese-verbs": {
-  "h": "aabb6aed31",
+  "h": "36a4bf90af",
   "d": "2026-12-31"
  },
  "/jlpt-n5-grammar": {
-  "h": "a2a7cae1c5",
+  "h": "8c50f6e890",
   "d": "2026-12-31"
  },
  "/jlpt-n5": {
-  "h": "3cc436dfc9",
+  "h": "cc461014a7",
   "d": "2026-12-31"
  },
  "/te-form": {
-  "h": "a31845b427",
+  "h": "7ef68fb432",
   "d": "2026-12-31"
  },
  "/japanese-adjectives": {
-  "h": "a1af201c53",
+  "h": "bba6cbfdb3",
   "d": "2026-12-31"
  },
  "/japanese-question-words": {
-  "h": "bd0ae0cb48",
+  "h": "c5b2c7e639",
   "d": "2026-12-31"
  },
  "/months-and-dates-in-japanese": {
-  "h": "120feefca5",
+  "h": "71fbc499fe",
   "d": "2026-12-31"
  },
  "/printable-hiragana-katakana": {
-  "h": "dc25d76c20",
+  "h": "f0f588ddd3",
   "d": "2026-12-31"
  },
  "/about": {
-  "h": "504fe619d6",
+  "h": "978d941fa1",
   "d": "2026-12-31"
  }
 }

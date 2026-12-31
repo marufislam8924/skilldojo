@@ -55,7 +55,7 @@ const opts=(o,ord,a,show,i)=>`<div class="opts">${ord.map(k=>`<button data-q="${
 const done=(c,s)=>!!(mem.cl[c]&&mem.cl[c][s]),full=c=>CL[c-1].st.every((x,i)=>done(c,i)),mins=c=>CL[c-1].st.reduce((a,x)=>a+x.m,0);
 const LS=l=>mem.ls[l]||[0,0,0],lparts=l=>LS(l).map((v,i)=>i===2?v>=70:!!v),lfull=l=>lparts(l).every(x=>x);
 const nextUp=()=>{const F=mem.from||0,c=CL.findIndex((x,i)=>i>=F&&!full(i+1))+1;if(c)return ['/class-'+c,'class '+c,!!mem.cl[c]||c>1];const l=LESSONS.findIndex((x,i)=>i>=F-CL.length&&!lfull(i+1))+1;return l?['/lesson-'+l,'lesson '+l,1]:0};
-const course=()=>{if($('dash')&&go1)dash();if($('acc')&&!$('acc').classList.contains('on')&&(Object.keys(mem.r||{}).length||Object.keys(mem.cl).length||Object.keys(mem.ls).length))$('acc').textContent='Progress';const n=nextUp(),any=Object.keys(mem.cl).length||Object.keys(mem.ls).length,txt=!n?'Take the practice test':any||n[2]?'Continue: '+n[1]:'Start class 1';
+const course=()=>{if($('dash')&&go1)dash();if($('acc')&&!$('acc').classList.contains('on')&&(Object.keys(mem.r||{}).length||Object.keys(mem.cl).length||Object.keys(mem.ls).length||mem.sp))$('acc').textContent='Progress';const n=nextUp(),any=Object.keys(mem.cl).length||Object.keys(mem.ls).length,txt=!n?'Take the practice test':any||n[2]?'Continue: '+n[1]:'Start class 1';
  if($('hi')){const k=streak(),u=dueN();$('hi').hidden=!k&&!u;$('hi').innerHTML=`<b>${k?k+'-day streak':'Welcome back'}</b> <span class="soft">${u?u+(u===1?' word':' words')+' to review':'Nothing due right now'}</span> <a href="/account">My progress</a> <a href="/review">${u?'Start':'Learn new words'}</a>`}
  ['cta','cta2'].forEach(i=>{if(!$(i))return;$(i).href=n?n[0]:'/n5-practice-test';$(i).textContent=txt});
  document.querySelectorAll('[data-cl]').forEach(x=>x.classList.toggle('ok',full(+x.dataset.cl)));
@@ -130,18 +130,18 @@ const startT=t=>{T={t,a:[],ord:t.q.map(q=>mix(q[2].length)),end:Date.now()+t.min
 const finish=()=>{T.fin=true;mem.test=1;mark();const n=T.t.q.filter((q,i)=>T.a[i]===0).length,b=tb();b[T.t.id]=Math.max(b[T.t.id]||0,n);if(T.t.id==='1')mem.best=b['1'];save();if(window.gtag)gtag('event','test_complete',{test:T.t.id,score:n});mock();scrollTo(0,0)};
 
 /* score card: a square picture to share */
-const shareCard=async o=>{const c=document.createElement('canvas');c.width=c.height=1080;const x=c.getContext('2d'),F='"Plus Jakarta Sans",sans-serif';try{await Promise.all([document.fonts.load('800 60px "Plus Jakarta Sans"'),document.fonts.load('900 60px "Zen Maru Gothic"','道')])}catch(e){}
- const g=x.createLinearGradient(0,0,1080,1080);g.addColorStop(0,'#2641d8');g.addColorStop(1,'#6a4df2');x.fillStyle=g;x.fillRect(0,0,1080,1080);x.fillStyle='#ffffff22';for(let i=30;i<1080;i+=44)for(let j=30;j<1080;j+=44){x.beginPath();x.arc(i,j,2,0,7);x.fill()}
- const rr=(a,b,w,h,r)=>{x.beginPath();x.roundRect(a,b,w,h,r);x.fill()};x.fillStyle='#fff';rr(80,80,92,92,26);x.fillStyle='#3654f4';x.textAlign='center';x.font='900 56px "Zen Maru Gothic",sans-serif';x.fillText('道',126,146);x.textAlign='left';x.fillStyle='#fff';x.font='800 50px '+F;x.fillText('SkillDojo',196,143);
- x.font='700 46px '+F;x.fillStyle='#dfe5ff';x.fillText(o.top,80,320);x.fillStyle='#fff';let z=250;do{x.font='800 '+z+'px '+F;z-=10}while(x.measureText(o.big).width>920);x.fillText(o.big,72,550);x.font='700 46px '+F;x.fillText(o.sub,80,640);
- (o.bars||[]).forEach(([n,p],i)=>{const y=720+i*56;x.font='600 32px '+F;x.fillStyle='#e6ebff';x.fillText(n,80,y+22);x.fillStyle='#ffffff33';rr(330,y,670,24,12);if(p){x.fillStyle='#fff';rr(330,y,Math.max(24,670*p),24,12)}});
+const shareCard=async o=>{const c=document.createElement('canvas');c.width=c.height=1080;const x=c.getContext('2d'),F='"Zen Maru Gothic",sans-serif';try{await Promise.all([document.fonts.load('900 60px "Zen Maru Gothic"'),document.fonts.load('900 60px "Zen Maru Gothic"','道')])}catch(e){}
+ x.fillStyle='#a9794a';x.fillRect(0,0,1080,1080);x.fillStyle='#235343';x.fillRect(24,24,1032,1032);
+ const rr=(a,b,w,h,r)=>{x.beginPath();x.roundRect(a,b,w,h,r);x.fill()};const lg=new Image();lg.src='/logo.svg';try{await lg.decode();x.drawImage(lg,80,80,426,108)}catch(e){}x.textAlign='left';x.fillStyle='#fff';
+ x.font='700 46px '+F;x.fillStyle='#f3dc82';x.fillText(o.top,80,320);x.fillStyle='#fff';let z=250;do{x.font='800 '+z+'px '+F;z-=10}while(x.measureText(o.big).width>920);x.fillText(o.big,72,550);x.font='700 46px '+F;x.fillText(o.sub,80,640);
+ (o.bars||[]).forEach(([n,p],i)=>{const y=720+i*56;x.font='600 32px '+F;x.fillStyle='#dcebe3';x.fillText(n,80,y+22);x.fillStyle='#ffffff33';rr(330,y,670,24,12);if(p){x.fillStyle='#f3dc82';rr(330,y,Math.max(24,670*p),24,12)}});
  x.fillStyle='#fff';x.font='800 40px '+F;x.fillText('Try it free: skilldojojp.com',80,1005);
  const b=await new Promise(r=>c.toBlob(r,'image/png')),f=new File([b],'skilldojo-score.png',{type:'image/png'}),text=o.text+' '+location.origin+o.url;
  if(window.gtag)gtag('event','share',{method:'score_card'});
  if(navigator.canShare&&navigator.canShare({files:[f]})){try{await navigator.share({files:[f],text})}catch(e){}return}
  const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='skilldojo-score.png';a.click();try{await navigator.clipboard.writeText(text)}catch(e){}toast('Picture saved. Your text and link are copied, ready to paste.')};
 const shareNow=()=>{if(T&&T.fin){const Q=T.t.q,n=Q.filter((q,i)=>T.a[i]===0).length;shareCard({top:'JLPT N5: '+T.t.t.toLowerCase(),big:n+'/'+Q.length,sub:'Can you beat my score?',bars:[...new Set(Q.map(q=>q[0]))].map(s=>[s,Q.filter((q,i)=>q[0]===s&&T.a[i]===0).length/Q.filter(q=>q[0]===s).length]),text:`I got ${n} of ${Q.length} on a JLPT N5 practice test. Can you beat it?`,url:T.t.id==='mock'?'/n5-mock-exam':'/n5-practice-test'})}
- else if($('dash')){const [w,p,bars]=JSON.parse($('dash').dataset.s||'[0,0,[]]');shareCard({top:'My Japanese so far',big:w+' words',sub:p+'% of the N5 course done',bars,text:`I’ve started ${w} Japanese words and finished ${p}% of the free N5 course on SkillDojo.`,url:'/'})}
+ else if($('dash')){const [w,p,bars]=JSON.parse($('dash').dataset.s||'[0,0,[]]');shareCard({top:'My Japanese so far',big:w+(w===1?' word':' words'),sub:p+'% of the N5 course done',bars,text:`I’ve started ${w} Japanese words and finished ${p}% of the free N5 course on SkillDojo.`,url:'/'})}
  else if($('les')){const n=+$('les').dataset.n,L=LESSONS[n-1];shareCard({top:'I finished lesson '+n,big:LS(n)[2]+'%',sub:L.t,text:`I just finished lesson ${n} of the free Japanese course on SkillDojo.`,url:'/lesson-'+n})}};
 
 /* where should I start? One question per stage, from easy to hard. The first miss is where you begin. */
@@ -270,7 +270,7 @@ const micTap=(b,D)=>{const [slug,,ks]=mset(),t=today();
   if(U.q&&U.i>=U.q.length){mem.r=mem.r||{};ks.forEach(k=>{if(U.miss[k])mem.r[k]=[0,t+1,stamp()];else if(!mem.r[k])mem.r[k]=[1,t+1,stamp()]});mem.mc=mem.mc||{};mem.mc[slug]=Math.max(mem.mc[slug]||0,U.ok);mark();save();if(window.gtag)gtag('event','micro_complete',{set:slug,score:U.ok})}
   micro();usay()}
  else if(D.q){const q=U.q[U.i];q.a=+D.o;if(q.a===0){if(!q.again)U.ok++}else{U.miss[q.k]=1;U.q.push({...q,a:null,again:1,ord:mix(4)})}micro();say(wsay(mword(q.k)))}};
-const mdone=()=>{const c=document.querySelectorAll('[data-mc]');c.forEach(x=>x.classList.toggle('ok',!!(mem.mc&&mem.mc[x.dataset.mc]!=null)));if($('mstat')){const n=Object.keys(mem.mc||{}).length;$('mstat').textContent=n?`${n} of ${c.length} sets done.`:''}};
+const mdone=()=>{const c=document.querySelectorAll('[data-mc]');c.forEach(x=>x.classList.toggle('ok',!!(mem.mc&&mem.mc[x.dataset.mc]!=null)));const sl=[...document.querySelectorAll('[data-sp]')],sd=mem.sp||{};sl.forEach(x=>x.classList.toggle('ok',sd[x.dataset.sp]!=null));if($('spgo')){const n=sl.findIndex(x=>sd[x.dataset.sp]==null),k=sl.filter(x=>sd[x.dataset.sp]!=null).length;if(k){$('spgo').textContent=n<0?'Practise unit 1 again':'Continue: unit '+(n+1);$('spgo').href=sl[Math.max(0,n)].getAttribute('href');$('spst').textContent=`${k} of ${sl.length} units done.`}}if($('mstat')){const n=Object.keys(mem.mc||{}).length;$('mstat').textContent=n?`${n} of ${c.length} sets done.`:''}};
 
 /* listening practice */
 let H=null;
@@ -321,7 +321,7 @@ const dash=()=>{const el=$('dash');if(!el)return;
  const TT=[['1','Test 1',20],['2','Test 2',20],['3','Test 3',20],['4','Test 4',20],['5','Test 5',20],['mock','Full mock exam',67]],tk=TT.filter(x=>b[x[0]]!=null);
  el.innerHTML=`<div class="phero"><div class="ringp" style="--p:${pct}" role="img" aria-label="${pct}% of the course done"><b>${pct}%</b></div><div><h2>${pct>=100?'You finished the course':'of the N5 course done'}</h2><p>${ld} of ${LN} lessons finished${mem.from>4&&ld<mem.from-4?`. You started from lesson ${Math.min(LN,mem.from-3)}`:''}.</p></div><div class="row">${go}${u?`<a class="btn" href="/review">Review ${u} ${u===1?'word':'words'}</a>`:''}</div></div>
  <dl class="pst4"><div><dt>Words started</dt><dd>${sn}</dd></div><div><dt>Known well</dt><dd>${kn}</dd></div><div><dt>Day streak</dt><dd>${st}</dd></div><div><dt>Days studied</dt><dd>${days.length}</dd></div></dl>
- <h2>What you’ve learned</h2><div class="up pbars">${bar('Letters',lt,92,'/hiragana')}${bar('Words',sn,ALL.length,'/words')}${bar('Kanji',LESSONS.filter((l,i)=>kjd(i+1)).length*4,LN*4,'/kanji')}${bar('Grammar patterns',gr,LN*4,'/jlpt-n5-grammar')}${bar('Lessons',ld,LN,'/classes')}</div>
+ <h2>What you’ve learned</h2><div class="up pbars">${bar('Letters',lt,92,'/hiragana')}${bar('Words',sn,ALL.length,'/words')}${bar('Kanji',LESSONS.filter((l,i)=>kjd(i+1)).length*4,LN*4,'/kanji')}${bar('Grammar patterns',gr,LN*4,'/jlpt-n5-grammar')}${bar('Lessons',ld,LN,'/classes')}${mem.sp?bar('Speaking units',Object.keys(mem.sp).length,SPN,'/speaking'):''}</div>
  ${can.length?`<h2>You can now</h2><ul class="cank">${can.slice(0,6).map(c=>`<li>${c[0]} <a href="/lesson-${c[1]}">Lesson ${c[1]}</a></li>`).join('')}</ul>${can.length>6?`<details class="tipd"><summary>Show all ${can.length}</summary><ul class="cank">${can.slice(6).map(c=>`<li>${c[0]} <a href="/lesson-${c[1]}">Lesson ${c[1]}</a></li>`).join('')}</ul></details>`:''}`:''}
  <h2>Your lessons</h2><p>Each bar is one section: vocabulary, grammar, practice.</p><div class="lmap">${LESSONS.map((l,i)=>{const p=lparts(i+1),s=LS(i+1)[2];return `<a href="/lesson-${i+1}" class="${p.every(x=>x)?'ok':p.some(x=>x)?'half':''}" title="${l.t}" aria-label="Lesson ${i+1}, ${l.t}, ${p.filter(x=>x).length} of 3 sections done"><b>${i+1}</b><span class="lp">${p.map(x=>`<i class="${x?'on':''}"></i>`).join('')}</span><small>${s?s+'%':'&nbsp;'}</small></a>`}).join('')}</div>
  <h2>Study days</h2><div class="up"><div class="heat" role="img" aria-label="${recent} of the last 7 days studied">${cells}</div><p style="margin:14px 0 0"><b>${recent} of the last 7 days.</b> <span class="soft">The grid shows the last 12 weeks. Your longest streak is ${best} ${best===1?'day':'days'}.</span></p></div>
@@ -341,4 +341,5 @@ if($('mic'))micro();
 if($('les')){lesson();if(location.hash==='#kanji')$('les').querySelector('[data-lt=k]').click()}
 mdone();
 if($('cls')){const c=+$('cls').dataset.c,f=CL[c-1].st.findIndex((x,i)=>!done(c,i));P.c=c;open(f<0?0:f)}
+window.SDK={get mem(){return mem},say,spk,save,mark,streak,toast,mix,clip,quiet,slowB};
 }
