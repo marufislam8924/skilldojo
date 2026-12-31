@@ -145,8 +145,8 @@ ${cta('Where are you now?', 'Take a free 20-question test and see which part nee
 ${cta('Learn them with sound', 'The free classes teach every letter with stroke order, audio and a quiz.', '/class-1', 'Start class 1')}`), '/hiragana');
 
   en('/about', 'About', 'About SkillDojo', 'SkillDojo is a free website for people starting Japanese from zero, made in Dhaka, Bangladesh by Maruf Islam.',
-    pg('About SkillDojo', 'SkillDojo is a free place to start Japanese from zero, in plain English.',
-      `<p>It’s made in Dhaka, Bangladesh, by Maruf Islam. The lessons are short on purpose: learn a few words with pictures, see how a sentence is built, then use it. The aim is JLPT N5.</p><h2>How the lessons are made</h2><p>Lessons follow the usual N5 order. Much of the Japanese audio is computer-made, then checked for correct readings. If something looks or sounds wrong, please tell us and we’ll fix it.</p><h2>What it costs</h2><p>Nothing. You don’t need an account either.</p><h2>Contact</h2><p>Write to <a href="mailto:marufislam8924@gmail.com">marufislam8924@gmail.com</a>. Teachers are welcome to use the lessons and the <a href="/printable-hiragana-katakana">printable sheets</a> in class.</p>`));
+    pg('About SkillDojo', 'I’m Maruf Islam, and I make SkillDojo in Dhaka, Bangladesh. It’s a free place to start Japanese from zero, in plain English.',
+      `<p>The lessons are short on purpose: learn a few words with pictures, see how a sentence is built, then use it. The aim is JLPT N5.</p><h2>How the lessons are made</h2><p>Lessons follow the usual N5 order. Much of the Japanese audio is computer-made, then checked for correct readings. If something looks or sounds wrong, tell me and I’ll fix it.</p><h2>What it costs</h2><p>Nothing. You don’t need an account either.</p><h2>Contact</h2><p>Write to me at <a href="mailto:marufislam8924@gmail.com">marufislam8924@gmail.com</a>. Teachers are welcome to use the lessons and the <a href="/printable-hiragana-katakana">printable sheets</a> in class.</p>`));
 
   return out;
 };

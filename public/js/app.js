@@ -130,18 +130,18 @@ const startT=t=>{T={t,a:[],ord:t.q.map(q=>mix(q[2].length)),end:Date.now()+t.min
 const finish=()=>{T.fin=true;mem.test=1;mark();const n=T.t.q.filter((q,i)=>T.a[i]===0).length,b=tb();b[T.t.id]=Math.max(b[T.t.id]||0,n);if(T.t.id==='1')mem.best=b['1'];save();if(window.gtag)gtag('event','test_complete',{test:T.t.id,score:n});mock();scrollTo(0,0)};
 
 /* score card: a square picture to share */
-const shareCard=async o=>{const c=document.createElement('canvas');c.width=c.height=1080;const x=c.getContext('2d'),F='"Plus Jakarta Sans",sans-serif';try{await Promise.all([document.fonts.load('800 60px "Plus Jakarta Sans"'),document.fonts.load('900 60px "Zen Maru Gothic"','道')])}catch(e){}
- const g=x.createLinearGradient(0,0,1080,1080);g.addColorStop(0,'#2641d8');g.addColorStop(1,'#6a4df2');x.fillStyle=g;x.fillRect(0,0,1080,1080);x.fillStyle='#ffffff22';for(let i=30;i<1080;i+=44)for(let j=30;j<1080;j+=44){x.beginPath();x.arc(i,j,2,0,7);x.fill()}
- const rr=(a,b,w,h,r)=>{x.beginPath();x.roundRect(a,b,w,h,r);x.fill()};x.fillStyle='#fff';rr(80,80,92,92,26);x.fillStyle='#3654f4';x.textAlign='center';x.font='900 56px "Zen Maru Gothic",sans-serif';x.fillText('道',126,146);x.textAlign='left';x.fillStyle='#fff';x.font='800 50px '+F;x.fillText('SkillDojo',196,143);
- x.font='700 46px '+F;x.fillStyle='#dfe5ff';x.fillText(o.top,80,320);x.fillStyle='#fff';let z=250;do{x.font='800 '+z+'px '+F;z-=10}while(x.measureText(o.big).width>920);x.fillText(o.big,72,550);x.font='700 46px '+F;x.fillText(o.sub,80,640);
- (o.bars||[]).forEach(([n,p],i)=>{const y=720+i*56;x.font='600 32px '+F;x.fillStyle='#e6ebff';x.fillText(n,80,y+22);x.fillStyle='#ffffff33';rr(330,y,670,24,12);if(p){x.fillStyle='#fff';rr(330,y,Math.max(24,670*p),24,12)}});
+const shareCard=async o=>{const c=document.createElement('canvas');c.width=c.height=1080;const x=c.getContext('2d'),F='"Zen Maru Gothic",sans-serif';try{await Promise.all([document.fonts.load('900 60px "Zen Maru Gothic"'),document.fonts.load('900 60px "Zen Maru Gothic"','道')])}catch(e){}
+ x.fillStyle='#a9794a';x.fillRect(0,0,1080,1080);x.fillStyle='#235343';x.fillRect(24,24,1032,1032);
+ const rr=(a,b,w,h,r)=>{x.beginPath();x.roundRect(a,b,w,h,r);x.fill()};x.fillStyle='#c4301d';rr(80,80,92,92,12);x.fillStyle='#fff';x.textAlign='center';x.font='900 56px "Zen Maru Gothic",sans-serif';x.fillText('道',126,146);x.textAlign='left';x.fillStyle='#fff';x.font='900 50px '+F;x.fillText('SkillDojo',196,143);
+ x.font='700 46px '+F;x.fillStyle='#f3dc82';x.fillText(o.top,80,320);x.fillStyle='#fff';let z=250;do{x.font='800 '+z+'px '+F;z-=10}while(x.measureText(o.big).width>920);x.fillText(o.big,72,550);x.font='700 46px '+F;x.fillText(o.sub,80,640);
+ (o.bars||[]).forEach(([n,p],i)=>{const y=720+i*56;x.font='600 32px '+F;x.fillStyle='#dcebe3';x.fillText(n,80,y+22);x.fillStyle='#ffffff33';rr(330,y,670,24,12);if(p){x.fillStyle='#f3dc82';rr(330,y,Math.max(24,670*p),24,12)}});
  x.fillStyle='#fff';x.font='800 40px '+F;x.fillText('Try it free: skilldojojp.com',80,1005);
  const b=await new Promise(r=>c.toBlob(r,'image/png')),f=new File([b],'skilldojo-score.png',{type:'image/png'}),text=o.text+' '+location.origin+o.url;
  if(window.gtag)gtag('event','share',{method:'score_card'});
  if(navigator.canShare&&navigator.canShare({files:[f]})){try{await navigator.share({files:[f],text})}catch(e){}return}
  const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='skilldojo-score.png';a.click();try{await navigator.clipboard.writeText(text)}catch(e){}toast('Picture saved. Your text and link are copied, ready to paste.')};
 const shareNow=()=>{if(T&&T.fin){const Q=T.t.q,n=Q.filter((q,i)=>T.a[i]===0).length;shareCard({top:'JLPT N5: '+T.t.t.toLowerCase(),big:n+'/'+Q.length,sub:'Can you beat my score?',bars:[...new Set(Q.map(q=>q[0]))].map(s=>[s,Q.filter((q,i)=>q[0]===s&&T.a[i]===0).length/Q.filter(q=>q[0]===s).length]),text:`I got ${n} of ${Q.length} on a JLPT N5 practice test. Can you beat it?`,url:T.t.id==='mock'?'/n5-mock-exam':'/n5-practice-test'})}
- else if($('dash')){const [w,p,bars]=JSON.parse($('dash').dataset.s||'[0,0,[]]');shareCard({top:'My Japanese so far',big:w+' words',sub:p+'% of the N5 course done',bars,text:`I’ve started ${w} Japanese words and finished ${p}% of the free N5 course on SkillDojo.`,url:'/'})}
+ else if($('dash')){const [w,p,bars]=JSON.parse($('dash').dataset.s||'[0,0,[]]');shareCard({top:'My Japanese so far',big:w+(w===1?' word':' words'),sub:p+'% of the N5 course done',bars,text:`I’ve started ${w} Japanese words and finished ${p}% of the free N5 course on SkillDojo.`,url:'/'})}
  else if($('les')){const n=+$('les').dataset.n,L=LESSONS[n-1];shareCard({top:'I finished lesson '+n,big:LS(n)[2]+'%',sub:L.t,text:`I just finished lesson ${n} of the free Japanese course on SkillDojo.`,url:'/lesson-'+n})}};
 
 /* where should I start? One question per stage, from easy to hard. The first miss is where you begin. */
