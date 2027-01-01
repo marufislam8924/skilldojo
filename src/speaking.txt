@@ -340,4 +340,4 @@ b 日本と比べると、少し辛いです。 | Nihon to kuraberu to, sukoshi 
 a 食べてみたいです。 | Tabete mitai desu. | I’d like to try it.
 b ぜひ。今度、一緒に作りましょう。 | Zehi. Kondo, issho ni tsukurimashō. | Please do. Let’s cook it together some time.
 n Stuck for a word? Say nan to ieba ii deshō ka and describe it another way. Fluent speakers do this too.
-t Talk for five minutes about food in your country. Record it, listen once, then do it again.
+t Talk for five minutes about food in your country. Rest for a minute, then do it again.
