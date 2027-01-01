@@ -1,0 +1,292 @@
+= plans-and-goals|Plans and goals|Say what you’re planning, and what you’re doing it for.|Say what you’re thinking of doing;Say why you’re doing it;Share news that’s been decided|This lesson has a new verb form: 行こう, 食べよう, しよう. You’ve used its polite twin, 行きましょう, since N5.
+w 試験|しけん|exam|明日、試験があります。|I have an exam tomorrow.
+w 受ける|うける|to take (an exam)|七月に試験を受けます。|I’ll take the exam in July.
+w 卒業する|そつぎょうする|to graduate|去年、大学を卒業しました。|I graduated from university last year.
+w 入学する|にゅうがくする|to enter a school|四月に入学します。|I start school in April.
+w 研究する|けんきゅうする|to research|日本の歴史を研究しています。|I research Japanese history.
+w 専門|せんもん|speciality, major|専門は何ですか。|What’s your major?
+w 経済|けいざい|economics, economy|大学で経済を勉強しました。|I studied economics at university.
+w 講義|こうぎ|lecture|先生の講義は面白いです。|The professor’s lectures are interesting.
+w 必要|ひつよう|necessary|パスポートが必要です。|You need a passport.
+w 選ぶ|えらぶ|to choose|好きな色を選んでください。|Please choose a colour you like.
+w 貯金する|ちょきんする|to save money|毎月、一万円貯金します。|I save ten thousand yen every month.
+w 相談する|そうだんする|to ask for advice|父に相談しました。|I asked my father for advice.
+k 勉|effort|–|ベン|On the right, 力 is strength. You need some to study.|勉強 べんきょう study|べんきょ べんぎょう へんきょう|晩 免 力
+k 強|strong|つよ(い)|キョウ|A bow 弓 that even an insect 虫 can’t bend.|強い つよい strong;勉強 べんきょう study|づよい つようい よわい|弱 引 張
+k 試|try, test|ため(す)|シ|Words 言 in a set form 式. A test.|試験 しけん exam;試合 しあい match, game|しげん じけん しっけん|式 話 計
+k 験|examine|–|ケン|A horse 馬, and people under a roof checking it.|試験 しけん exam;経験 けいけん experience|しげん じけん しっけん|駅 険 馬
+k 研|sharpen, study|と(ぐ)|ケン|A stone 石 on the left. You sharpen your mind on it.|研究 けんきゅう research|けんきゅ げんきゅう けんきょう|石 所 形
+k 究|go deep|きわ(める)|キュウ|Nine 九 people going deep into a hole 穴.|研究 けんきゅう research;研究室 けんきゅうしつ research office|けんきゅ げんきゅう けんきょう|空 突 穴
+k 考|think|かんが(える)|コウ|An old man 老 with a bent stick, thinking.|考える かんがえる to think;考え かんがえ idea|かながえる がんがえる かえる|老 者 孝
+k 思|think, feel|おも(う)|シ|A field 田 above a heart 心. Thoughts growing out of your heart.|思う おもう to think;思い出す おもいだす to remember|おもおう あう もらう|意 悪 田
+k 合|fit, meet|あ(う)|ゴウ|A lid 𠆢 that fits a mouth 口 exactly.|間に合う まにあう to be in time;試合 しあい match, game|まにやう まにう まあう|会 今 台
+g 〜ようと思います|行く → 行こう, 食べる → 食べよう, する → しよう, 来る → 来よう + と思います|A plan you have in mind.|と思っています means you’ve had the plan for a while.
+x 来年、留学しようと思います。|I’m thinking of studying abroad next year.
+x 今夜、兄に相談しようと思います。|I’m going to ask my brother for advice tonight.
+x 車を買おうと思っています。|I’ve been thinking of buying a car.
+f 夏に試験を（　）と思います。|I’m thinking of taking the exam in the summer.|受けよう;受けて;受け|受ける is a る verb: drop る and add よう.
+g 〜ために|dictionary form + ために, or noun + の + ために|For a purpose, or for someone’s sake.|Use it for something you control. For “so that I can”, use ように. That’s in lesson 17.
+x 家を買うために、働いています。|I’m working so that I can buy a house.
+x 留学するために、貯金しています。|I’m saving money to study abroad.
+x 家族のために、毎日料理します。|I cook every day for my family.
+f 試験に（　）ために、毎日勉強します。|I study every day in order to pass the exam.|合格する;合格して;合格します|ために follows the dictionary form.
+g 〜ことになりました|dictionary form or ない form + ことになる|It’s been decided. Often it wasn’t only your choice.|It also sounds modest, so people use it for their own news: 結婚することになりました.
+x 来月、東京へ引っ越すことになりました。|I’m moving to Tokyo next month.
+x 大阪の会社で働くことになりました。|I’m going to work for a company in Osaka.
+x 会議は来週することになりました。|It’s been decided to hold the meeting next week.
+f 四月から京都に（　）ことになりました。|I’m going to live in Kyoto from April.|住む;住んで;住み|ことになる follows a plain form, here the dictionary form.
+g 〜ようとしました|行こう, 食べよう, しよう + とする|You were just about to do it, or you tried to.|Something usually gets in the way: 帰ろうとしたら、雨が降りました.
+x 家を出ようとしたとき、電話が鳴りました。|I was about to leave home when the phone rang.
+x 寝ようとしましたが、寝られませんでした。|I tried to sleep, but I couldn’t.
+x 帰ろうとしたら、急に雨が降りました。|I was about to go home when it suddenly rained.
+f 電車に（　）としたとき、ドアが閉まりました。|The doors closed just as I was about to get on the train.|乗ろう;乗る;乗って|“Just about to” is the 〜う form + とする: 乗ろうとした.
+a 卒業したら、どうするんですか。|What will you do after you graduate?
+b 大学院で経済を研究しようと思っています。|I’m thinking of researching economics at graduate school.
+a すごいですね。試験は難しいですか。|That’s impressive. Is the exam difficult?
+b はい。合格するために、毎日図書館で勉強しています。|Yes. I study at the library every day so that I pass.
+a 頑張ってください。私は、来月から大阪で働くことになりました。|Good luck. I’m going to work in Osaka from next month.
+b えっ、そうなんですか。おめでとうございます。|Oh, really? Congratulations.
+q What does Rana want to do after she graduates?|Research economics;Work in Osaka;Teach at a school|She says 大学院で経済を研究しようと思っています.
+o I’m saving money to buy a car.|車を 買う ために 貯金して います
+o I’m going to ask my teacher for advice tomorrow.|明日 先生に 相談しよう と 思います
+o My friend came just as I was about to eat.|食べよう と したとき 友達が 来ました
+r Mina’s plan|ミナさんは、日本の大学に入学するために、来年の六月に試験を受けようと思っています。専門は経済です。今、週に三回、日本語の学校に通[かよ]っています。でも、仕事もあるので、勉強の時間が足りません。だから、来月から仕事を少し休むことにしました。|ミナさんは、どうして仕事を休みますか。|勉強の時間が必要だから;病気だから;日本へ行くから;学校が遠いから|勉強の時間が足りません: she doesn’t have enough time to study.|Mina is planning to take an exam next June to get into a Japanese university. Her subject is economics. She goes to a Japanese school three times a week now. But she also has a job, so she doesn’t have enough time to study. So she’s decided to take some time off work from next month.
+e Reading kanji|来週、<u>試験</u>があります。|しけん;しげん;じけん;しっけん|試験 is しけん, “exam”. じけん is 事件, “incident”.
+e Writing in kanji|よく<u>かんがえて</u>ください。|考えて;老えて;者えて;孝えて|考える is “to think”.
+e Choosing the word|旅行にはパスポートが（　）です。|必要;専門;講義;経済|You need one: 必要.
+e Grammar|子ども（　）、たばこをやめました。|のために;ために;のので;なのに|ために after a noun needs の.
+e Same meaning|<u>来月、国へ帰ることになりました。</u>|来月、国へ帰ることが決まりました。;来月、国へ帰ったほうがいいです。;来月、国へ帰ってもいいです。;来月、国へ帰らないことにしました。|ことになりました means it’s been decided.
+
+= advice-and-warnings|Advice and warnings|Give advice, read signs and understand an order in an emergency.|Give friendly advice;Say something might happen;Understand signs and orders|Orders like 止まれ sound rude from you, but you’ll hear and read them. Learn to understand them first.
+w 危険|きけん|danger, dangerous|この川は危険です。|This river is dangerous.
+w 安全|あんぜん|safe, safety|この町は安全です。|This town is safe.
+w 注意する|ちゅういする|to be careful, to warn|車に注意してください。|Please watch out for cars.
+w 規則|きそく|rule|学校の規則は多いです。|The school has a lot of rules.
+w 守る|まもる|to keep, to protect|約束を守ります。|I keep my promises.
+w 地震|じしん|earthquake|昨日の夜、地震がありました。|There was an earthquake last night.
+w 火事|かじ|fire|近くで火事がありました。|There was a fire nearby.
+w 逃げる|にげる|to run away, to escape|猫が逃げました。|The cat ran away.
+w 止まる|とまる|to stop|車が止まりました。|The car stopped.
+w 運転手|うんてんしゅ|driver|父はバスの運転手です。|My father is a bus driver.
+w 駐車場|ちゅうしゃじょう|car park|駐車場はどこですか。|Where’s the car park?
+w 無理|むり|impossible, too much|一人では無理です。|I can’t do it alone.
+k 注|pour, pay attention|そそ(ぐ)|チュウ|Water 氵 and a master 主. Pour it carefully.|注意 ちゅうい care, attention;注文 ちゅうもん order|ちゅい じゅうい ちょうい|住 主 洗
+k 走|run|はし(る)|ソウ|Earth 土 on top, and legs running underneath.|走る はしる to run|ばしる はする わしる|起 足 歩
+k 歩|walk|ある(く)|ホ|Stop 止, then a little 少. One step at a time.|歩く あるく to walk;散歩 さんぽ walk|あろく かるく はるく|止 少 走
+k 乗|ride, get on|の(る)|ジョウ|Someone who’s climbed to the top of a tree 木.|乗る のる to get on, to ride;乗り物 のりもの vehicle|なる とる はのる|果 集 東
+k 運|carry, luck|はこ(ぶ)|ウン|A cart 車 under a cover, moving along a road.|運転 うんてん driving;運動 うんどう exercise|うんでん うてん おんてん|連 転 道
+k 転|roll, turn|ころ(がる)|テン|A car 車, and wheels that turn.|自転車 じてんしゃ bicycle;運転 うんてん driving|じでんしゃ してんしゃ じてんしゃあ|軽 伝 車
+k 暗|dark|くら(い)|アン|The sun 日 is on one side, and only its sound 音 is left.|暗い くらい dark|ぐらい くろい からい|音 晴 明
+k 度|time, degree|–|ド|A building where people count on their hands.|今度 こんど next time, this time;一度 いちど once|こんと こんどう いまど|席 広 店
+g 〜たほうがいいです|た form + ほうがいい, or ない form + ほうがいい|You’d better. Friendly but strong advice.|“Do it” advice uses the た form, even though it’s about the future.
+x 早く寝たほうがいいですよ。|You should go to bed early.
+x 暗い道は、一人で歩かないほうがいいです。|You’d better not walk alone on dark roads.
+x 医者に見てもらったほうがいいですよ。|You should see a doctor.
+f 地震のときは、机の下に（　）ほうがいいです。|In an earthquake, you’d better get under a desk.|入った;入って;入り|Advice to do something: た form + ほうがいい.
+g 〜かもしれません|plain form + かもしれません (no だ after nouns and な-adjectives)|Maybe. You’re about half sure.|Friends cut it short: 雨かも.
+x 午後、雨が降るかもしれません。|It might rain in the afternoon.
+x 今から行っても、間に合わないかもしれません。|Even if we go now, we might not make it.
+x この道は危険かもしれません。|This road might be dangerous.
+f あの人は先生（　）。|That person might be a teacher.|かもしれません;だかもしれません;なかもしれません|After a noun, add かもしれません with nothing in between.
+g 止まれ・入るな|止まる → 止まれ, 食べる → 食べろ, する → しろ. Don’t: dictionary form + な|An order. You’ll hear them in emergencies and sports, and read them on signs.|They sound rude to people you don’t know. Say 〜てください instead.
+x 火事だ！逃げろ！|Fire! Get out!
+x ここで走るな。|Don’t run here.
+x 頑張れ！|Go on, you can do it!
+f 危ない！（　）！|Look out! Stop!|止まれ;止まろ;止まり|止まる is a う verb, so the last sound moves to え: 止まれ.
+g 〜という意味です|what it says + という意味です|Explains what a word or a sign means.|Ask with どういう意味ですか.
+x これは「止まれ」という意味です。|This means “stop”.
+x この漢字はどういう意味ですか。|What does this kanji mean?
+x これは、ここで写真を撮るなという意味です。|This means don’t take photos here.
+f これは、ここに車を止めてはいけない（　）意味です。|This means you mustn’t park here.|という;と;の|という joins the explanation to 意味.
+b あれは、どういう意味ですか。|What does that sign mean?
+a 「ゆっくり走れ」という意味です。この道は、子どもが多いんですよ。|It means “drive slowly”. There are a lot of children on this road.
+b じゃ、注意したほうがいいですね。|Then we’d better be careful.
+a ええ。あ、暗くなりましたね。雨が降るかもしれません。|Yes. Oh, it’s got dark. It might rain.
+b あそこの駐車場で、少し休みましょうか。|Shall we rest in that car park for a bit?
+a そうですね。無理をしないで、休みましょう。|Good idea. Let’s not push ourselves.
+q Why does the sign say to drive slowly?|There are many children;It’s dark;The road is wet|She asks about the sign, and he says 子どもが多いんですよ.
+o You’d better not drink alcohol today.|今日は お酒を 飲まない ほうが いいです
+o Tanaka might not come.|田中さんは 来ない かも しれません
+o What does this kanji mean?|この 漢字は どういう 意味 ですか
+r Pool rules|プールの規則です。プールの中では走らないでください。水に入る前に、シャワーを浴びてください。食べ物は、外のテーブルで食べてください。具合が悪いときは、無理をしないで、すぐに水から出たほうがいいです。地震のときは、ゆっくり外へ出てください。|プールでしてはいけないことは何ですか。|中で走ること;シャワーを浴びること;外で食べること;水から出ること|プールの中では走らないでください.|Pool rules. Please don’t run inside. Take a shower before you get in the water. Please eat at the tables outside. If you feel unwell, don’t push yourself, and get out of the water straight away. In an earthquake, go outside slowly.
+e Reading kanji|夜の道は<u>暗い</u>です。|くらい;くろい;ぐらい;あかるい|暗い is くらい, “dark”. 黒い is くろい, “black”.
+e Writing in kanji|毎朝、公園を<u>はしります</u>。|走ります;歩ります;足ります;起ります|走る is “to run”. 歩く is “to walk”.
+e Choosing the word|学校の（　）を守ってください。|規則;火事;地震;運転手|You keep rules: 規則を守る.
+e Grammar|寒いですから、窓を（　）ほうがいいですよ。|開けない;開けなく;開けて;開けないで|“Better not” is the ない form + ほうがいい.
+e Same meaning|<u>ここに入るな。</u>|ここに入ってはいけません。;ここに入ってください。;ここに入ってもいいです。;ここに入らなければなりません。|入るな is an order not to go in.
+
+= weather-and-news|Weather and news|Pass on what you heard, and say what you can work out.|Pass on news;Say how things seem;Say what should be true|Four patterns here all mean “it seems” or “I hear”. The difference is how you know: you were told, you can see it, or you have a reason.
+w 天気予報|てんきよほう|weather forecast|天気予報を見ましたか。|Did you see the weather forecast?
+w 台風|たいふう|typhoon|台風が来ます。|A typhoon is coming.
+w 晴れる|はれる|to be sunny, to clear up|明日は晴れます。|It’ll be sunny tomorrow.
+w 曇る|くもる|to get cloudy|午後から曇ります。|It’ll get cloudy in the afternoon.
+w 吹く|ふく|to blow|強い風が吹いています。|A strong wind is blowing.
+w 濡れる|ぬれる|to get wet|雨で服が濡れました。|My clothes got wet in the rain.
+w 乾く|かわく|to dry|シャツが乾きました。|The shirt is dry now.
+w 倒れる|たおれる|to fall over|大きい木が倒れました。|A big tree fell over.
+w 暖房|だんぼう|heating|暖房をつけましょう。|Let’s put the heating on.
+w 原因|げんいん|cause|事故の原因は何ですか。|What was the cause of the accident?
+w 連絡する|れんらくする|to contact|あとで連絡します。|I’ll contact you later.
+w 放送する|ほうそうする|to broadcast|ニュースを放送しています。|They’re broadcasting the news.
+k 風|wind|かぜ|フウ|An insect 虫 caught inside a gust of wind.|風 かぜ wind;台風 たいふう typhoon|がぜ かせ あめ|虫 凧 同
+k 空|sky, empty|そら, あ(く)|クウ|A hole 穴 in the roof, and the sky above it.|空 そら sky;空港 くうこう airport|ぞら そろ うみ|究 穴 突
+k 寒|cold (weather)|さむ(い)|カン|A house packed with straw, and ice on the ground.|寒い さむい cold|さぶい ざむい あつい|塞 実 冬
+k 暑|hot (weather)|あつ(い)|ショ|The sun 日 above a person 者. Too hot to work.|暑い あつい hot|はつい あづい さむい|者 署 早
+k 春|spring|はる|シュン|Three people 三人 out in the sun 日.|春 はる spring;春休み はるやすみ spring holiday|ばる はろ なつ|青 夏 奏
+k 夏|summer|なつ|カ|A head under a big hat, and legs walking slowly in the heat.|夏 なつ summer;夏休み なつやすみ summer holiday|なづ なす はる|春 頁 百
+k 秋|autumn|あき|シュウ|Rice plants 禾 the colour of fire 火.|秋 あき autumn|あぎ はき ふゆ|林 和 科
+k 冬|winter|ふゆ|トウ|Someone walking, with two drops of ice below.|冬 ふゆ winter;冬休み ふゆやすみ winter holiday|ふゆう ぶゆ あき|終 各 夕
+g 〜そうです (I hear)|plain form + そうです|Passes on what you heard or read.|雪だそうです is what you heard. 降りそうです is what you can see.
+x 明日は雪だそうです。|I hear it’ll snow tomorrow.
+x 天気予報によると、台風が来るそうです。|According to the forecast, a typhoon is coming.
+x 北海道はとても寒いそうです。|I hear Hokkaido is very cold.
+f 田中さんは来週（　）そうです。|I hear Tanaka is going on a trip next week.|旅行する;旅行し;旅行して|For news, そう follows a full plain form. 旅行しそう means it looks that way to you.
+g 〜ようです|plain form + ようです (noun + の, な-adjective + な)|You worked it out from what you see, hear or feel.|It sounds more careful than みたいです, so it’s better at work.
+x だれもいないようです。|It seems nobody’s there.
+x みんなコートを着ています。外は寒いようです。|Everyone’s wearing a coat. It must be cold outside.
+x この時計は壊れているようです。|This watch seems to be broken.
+f 隣の人は留守（　）ようです。|It seems the neighbour is out.|の;だ;な|留守 is a noun, and a noun takes の before よう.
+g 〜はずです|plain form + はずです (noun + の, な-adjective + な)|It should be true, because you have a good reason.|はずがありません means “that can’t be true”.
+x 田中さんは知っているはずです。|Tanaka should know.
+x 荷物は今日着くはずです。|The parcel should arrive today.
+x もう四月ですから、暖かいはずです。|It’s April already, so it should be warm.
+f 三時に約束したので、もうすぐ（　）はずです。|We agreed on three, so she should be here soon.|来る;来て;来よう|はず works like a noun, so a plain form goes in front.
+g 〜みたいです|plain form + みたいです (nothing extra after nouns and な-adjectives)|Looks like, seems like. The everyday version of ようです.|It also compares things: 春みたいです, “it’s like spring”.
+x 雨が止[や]んだみたいです。|It looks like the rain has stopped.
+x ミナさんは風邪みたいです。|Mina seems to have a cold.
+x 今日は春みたいですね。|It’s like spring today, isn’t it?
+f 外は雨（　）です。|It looks like it’s raining outside.|みたい;のみたい;だみたい|みたい goes straight after a noun. ようです is the one that needs の.
+a 天気予報を見ましたか。明日、台風が来るそうですよ。|Did you see the forecast? I hear a typhoon is coming tomorrow.
+b 本当ですか。でも、空は晴れていますね。|Really? But the sky’s clear.
+a ええ。でも、夜から風が強くなるそうです。|Yes. But they say the wind will get stronger tonight.
+b じゃ、明日の試合はないはずですね。|Then there shouldn’t be a match tomorrow.
+a まだ連絡がありません。先生も考えているようです。|We haven’t been told yet. The teacher seems to be thinking about it.
+b 分かりました。家で連絡を待ちます。|All right. I’ll wait at home to hear.
+q What does she think about tomorrow’s match?|It probably won’t happen;It will start at night;It has already finished|She says 明日の試合はないはずですね.
+o I hear this winter will be cold.|今年の 冬は 寒い そう です
+o The air conditioner seems to be broken.|エアコンが 壊れて いる よう です
+o The bus should come soon.|バスは もうすぐ 来る はず です|もうすぐバスは来るはずです
+r Tomorrow’s weather|明日の天気です。朝は晴れますが、昼から曇って、夕方には雨が降るでしょう。夜は風が強く吹くので、外に出ないほうがいいです。台風は、あさっての朝、東京に近づくそうです。電車が止まるかもしれないので、ニュースを見て、早く帰ってください。|明日の昼は、どんな天気ですか。|曇り;晴れ;雨;雪|昼から曇って: it gets cloudy from midday.|Here’s tomorrow’s weather. It will be sunny in the morning, but cloudy from midday, with rain by the evening. The wind will be strong at night, so it’s better not to go out. The typhoon is expected near Tokyo on the morning of the day after tomorrow. Trains may stop, so watch the news and go home early.
+e Reading kanji|今日は<u>暑い</u>ですね。|あつい;さむい;あづい;はつい|暑い is あつい, “hot”. 寒い is さむい, “cold”.
+e Writing in kanji|<u>ふゆ</u>は雪が降ります。|冬;春;秋;夏|冬 is winter.
+e Choosing the word|雨で服が（　）しまいました。|濡れて;乾いて;吹いて;晴れて|Rain makes clothes wet: 濡れる.
+e Grammar|先生の話では、来月は試験がない（　）。|そうです;つもりです;ことができます;ほうがいいです|The teacher told you, so it’s news: そうです.
+e Same meaning|<u>部屋にだれもいないようです。</u>|部屋にはたぶんだれもいません。;部屋にはだれかいます。;部屋に入ってはいけません。;部屋にだれか来ました。|ようです means you worked it out. It’s probably true.
+
+= if-and-directions|If you take the express|Use “if” to give directions, advice and conditions.|Say what happens if…;Ask what you should do;Give advice about what someone wants|You know 〜たら and 〜と from N5. ば and なら fill in the rest, and the exam loves to compare all four.
+w 都合|つごう|(your) convenience, schedule|明日は都合が悪いです。|Tomorrow isn’t good for me.
+w 値段|ねだん|price|この店は値段が高いです。|The prices here are high.
+w 足りる|たりる|to be enough|お金が足りません。|I don’t have enough money.
+w 探す|さがす|to look for|部屋を探しています。|I’m looking for a room.
+w 見つかる|みつかる|to be found|鍵が見つかりました。|The key’s been found.
+w 交通|こうつう|traffic, transport|ここは交通が便利です。|Transport is good here.
+w 場所|ばしょ|place|会議の場所はどこですか。|Where’s the meeting?
+w 近所|きんじょ|neighbourhood|近所に公園があります。|There’s a park in my neighbourhood.
+w 市役所|しやくしょ|city office|市役所は九時からです。|The city office opens at nine.
+w 急行|きゅうこう|express train|急行に乗りましょう。|Let’s take the express.
+w 乗り換える|のりかえる|to change trains|次の駅で乗り換えます。|I change at the next station.
+w 普通|ふつう|usual, normally|普通、六時に起きます。|I normally get up at six.
+k 町|town|まち|チョウ|A rice field 田 and a corner of a street 丁.|町 まち town|まぢ むら まし|田 男 村
+k 村|village|むら|ソン|Trees 木, and a measured bit of land 寸.|村 むら village|むろ もり まち|林 材 町
+k 都|capital|みやこ|ト, ツ|A crowd of people 者 beside a city wall.|都合 つごう convenience;京都 きょうと Kyoto|とごう つこう つうごう|者 部 郡
+k 県|prefecture|–|ケン|An eye 目 looking down on a small 小 piece of Japan.|県 けん prefecture|げん きん く|具 真 直
+k 市|city, market|いち|シ|A market stall with a cloth 巾 over it.|市 し city;市役所 しやくしょ city office|じ いし ち|布 帰 京
+k 区|ward, district|–|ク|A box with an X on it. That’s your ward on the map.|区 く ward;区役所 くやくしょ ward office|ぐ こ し|医 凶 匹
+k 京|capital|–|キョウ|A tall palace with a small 小 gate below.|東京 とうきょう Tokyo;京都 きょうと Kyoto|とうきょ とうぎょう ときょう|市 高 景
+k 通|pass, go to and from|とお(る), かよ(う)|ツウ|A road with something passing along it.|通る とおる to pass;交通 こうつう traffic|とうる とまる どおる|道 送 運
+k 住|live (somewhere)|す(む)|ジュウ|A person 人 and a master 主. The master of the house.|住む すむ to live;住所 じゅうしょ address|ずむ すぬ やすむ|注 主 往
+g 〜ば|行く → 行けば, 食べる → 食べれば, する → すれば, 安い → 安ければ|If this happens, that follows.|Don’t use it for something that already happened. For “when I got there”, use 〜たら.
+x 安ければ、買います。|If it’s cheap, I’ll buy it.
+x 急行に乗れば、間に合います。|If you take the express, you’ll be in time.
+x 地図を見れば、場所が分かります。|If you look at the map, you’ll find the place.
+f 毎日（　）、上手になります。|If you practise every day, you’ll get good.|練習すれば;練習しば;練習するば|する becomes すれば.
+g 〜なければ|ない → なければ|If not.|It’s the same なければ as in 行かなければなりません.
+x 急がなければ、遅れますよ。|If you don’t hurry, you’ll be late.
+x お金が足りなければ、貸しますよ。|If you don’t have enough money, I’ll lend you some.
+x 都合がよくなければ、来週にしましょう。|If it isn’t a good time, let’s make it next week.
+f 雨が（　）、歩いて行きます。|If it doesn’t rain, I’ll walk.|降らなければ;降れば;降らないければ|降らない loses い and adds ければ.
+g 〜なら|noun or plain form + なら|If that’s what you want. You take what someone said and give advice.|Use it to answer: “I want to go to Kyoto.” 京都なら、秋がいいです.
+x 京都なら、秋がいいです。|For Kyoto, autumn is best.
+x 市役所へ行くなら、バスが便利です。|If you’re going to the city office, the bus is easiest.
+x 部屋を探しているなら、この町がいいですよ。|If you’re looking for a room, this town is good.
+f 「カメラが買いたいです。」「カメラ（　）、駅前の店が安いですよ。」|“I want to buy a camera.” “For cameras, the shop by the station is cheap.”|なら;ので;のに|You’re giving advice about what they just said, so なら.
+g 〜ばいいですか|question word + 〜ばいいですか|Asks what you should do.|どうすればいいですか works for almost any problem.
+x どうすればいいですか。|What should I do?
+x どこで乗り換えればいいですか。|Where should I change trains?
+x 何時に行けばいいですか。|What time should I come?
+f 市役所まで、どう（　）いいですか。|How should I get to the city office?|行けば;行くと;行って|Asking what to do is 〜ばいいですか.
+b すみません、市役所へ行きたいんですが、どう行けばいいですか。|Excuse me, I want to go to the city office. How should I get there?
+a 市役所なら、バスが便利ですよ。|For the city office, the bus is easiest.
+b バスは何分ぐらいかかりますか。|How long does the bus take?
+a 道が混[こ]んでいなければ、十五分ぐらいです。|If the roads aren’t busy, about fifteen minutes.
+b 歩いて行けますか。|Can I walk there?
+a 歩けば四十分かかりますよ。急ぐなら、バスに乗ったほうがいいです。|It takes forty minutes on foot. If you’re in a hurry, you’d better take the bus.
+q How long does the bus usually take?|About 15 minutes;About 40 minutes;About 5 minutes|十五分ぐらいです. Forty minutes is on foot.
+o If you turn right, you’ll see the bank.|右に 曲がれば 銀行が 見えます
+o If you don’t understand, please ask me.|分からなければ 私に 聞いて ください
+o For sushi, this place is the best.|すしなら この 店が 一番 いいです
+r Looking for a room|私は来月から京都の大学に通[かよ]います。だから、部屋を探しています。大学の近くなら便利ですが、値段が高いです。駅から歩いて二十分の部屋なら、値段は半分です。自転車があれば、大学まで十五分で行けます。だから、自転車を買って、安い部屋に住むことにしました。|この人は、どうすることにしましたか。|安い部屋に住んで、自転車で大学へ行く;大学の近くに住む;電車で大学へ行く;友達の部屋に住む|自転車を買って、安い部屋に住むことにしました.|I start at a university in Kyoto next month, so I’m looking for a room. Near the university would be convenient, but the prices are high. A room twenty minutes’ walk from the station is half the price. With a bicycle, I can get to the university in fifteen minutes. So I’ve decided to buy a bicycle and live in a cheap room.
+e Reading kanji|父は小さい<u>村</u>で生まれました。|むら;まち;もり;むろ|村 is むら, “village”. 町 is まち, “town”.
+e Writing in kanji|どこに<u>すんで</u>いますか。|住んで;注んで;主んで;往んで|住む has a person 人 on the left.
+e Choosing the word|三時は（　）が悪いので、五時に会いませんか。|都合;値段;交通;近所|都合が悪い means the time doesn’t suit you.
+e Grammar|薬を（　）、すぐ治りますよ。|飲めば;飲まなければ;飲んだのに;飲みすぎて|If you take it, you’ll get better: 飲めば.
+e Same meaning|<u>急がなければ、間に合いません。</u>|急いだほうがいいです。;急いでも、間に合いません。;急がなくてもいいです。;急いではいけません。|Without hurrying you won’t make it, so you’d better hurry.
+
+= what-happened-to-you|What happened to you|Say what was done to you, and how things are made and used.|Say you were praised or scolded;Complain about what someone did;Say when something was built|The passive is a favourite in the exam. Find the person with に, and you’ve found who did it.
+w 褒める|ほめる|to praise|先生は学生を褒めました。|The teacher praised the student.
+w 叱る|しかる|to scold|母は弟を叱りました。|My mother told my brother off.
+w 盗む|ぬすむ|to steal|だれかが自転車を盗みました。|Someone stole the bicycle.
+w 踏む|ふむ|to step on|猫の足を踏んでしまいました。|I stepped on the cat’s foot.
+w 呼ぶ|よぶ|to call, to invite|タクシーを呼びました。|I called a taxi.
+w 招待する|しょうたいする|to invite|友達をパーティーに招待しました。|I invited a friend to a party.
+w 建てる|たてる|to build|新しい家を建てます。|We’re building a new house.
+w 発明する|はつめいする|to invent|だれが電話を発明しましたか。|Who invented the telephone?
+w 世界|せかい|world|世界を旅行したいです。|I want to travel the world.
+w 歴史|れきし|history|この町の歴史は古いです。|This town has a long history.
+w 文化|ぶんか|culture|日本の文化が好きです。|I like Japanese culture.
+w 輸出する|ゆしゅつする|to export|車を外国に輸出します。|They export cars to other countries.
+k 建|build|た(てる)|ケン|A hand holding a brush, drawing up plans as it walks.|建てる たてる to build;建物 たてもの building|だてる たでる すてる|健 書 律
+k 産|give birth, produce|う(む)|サン|Something standing 立 on a cliff 厂, and new life 生.|産業 さんぎょう industry;お土産 おみやげ souvenir|さんぎょ ざんぎょう せいぎょう|生 彦 立
+k 世|world, generation|よ|セ, セイ|Three tens 十 joined together. One generation.|世界 せかい world;世話 せわ care, help|せがい よかい せいかい|七 也 甘
+k 界|world, boundary|–|カイ|A field 田 and the lines that divide it.|世界 せかい world|せがい よかい せいかい|田 男 介
+k 発|leave, start|–|ハツ|Legs pushing off from the ground.|出発 しゅっぱつ departure;発音 はつおん pronunciation|しゅつはつ しゅっはつ しゅぱつ|登 究 祭
+k 文|sentence, writing|ふみ|ブン|A hat with two crossed lines. A writer at work.|文化 ぶんか culture;作文 さくぶん essay|ふんか もんか ぶんが|父 交 又
+k 有|have, exist|あ(る)|ユウ|A hand holding meat 月. You have something.|有名 ゆうめい famous|ゆめい ゆうめん ありめい|右 友 月
+k 代|replace, generation|か(わる)|ダイ|A person 人 and a post that marks an age.|時代 じだい era, age;代わり かわり in place of|じたい しだい じだ|付 化 伝
+k 物|thing|もの|ブツ, モツ|A cow 牛 on the left. Once, a cow was the best thing to own.|物 もの thing;動物 どうぶつ animal|もん まの とも|牛 特 易
+g 〜られました (people)|褒める → 褒められる, 呼ぶ → 呼ばれる, する → される, 来る → 来られる|Something is done to you. The person who did it takes に.|る verbs look the same as “can”: 食べられる. The particle に tells you which one it is.
+x 先生に褒められました。|I was praised by my teacher.
+x 部長に会議に呼ばれました。|My manager called me to a meeting.
+x 友達の結婚式に招待されました。|I was invited to a friend’s wedding.
+f 私は母（　）叱られました。|I was told off by my mother.|に;を;が|The one who did the scolding takes に.
+g 〜を〜られました|person + に + your thing + を + 〜られる|Something of yours was affected, and you aren’t happy about it.|Say 足を踏まれました, not 私の足が踏まれました.
+x 電車で足を踏まれました。|Someone stepped on my foot on the train.
+x だれかに自転車を盗まれました。|Someone stole my bicycle.
+x 雨に降られて、濡れてしまいました。|I got caught in the rain and got wet.
+f 弟にケーキを（　）。|My brother ate my cake.|食べられました;食べました;食べられます|He did it with に, and you suffered: 食べられました.
+g 〜られています (things)|thing が or は + 〜られる|What matters is the thing, not who did it. Common in news and history.|You don’t need to say who. Add when or where instead.
+x このお寺は八百年前に建てられました。|This temple was built eight hundred years ago.
+x 英語は世界で使われています。|English is used around the world.
+x この車は外国に輸出されています。|This car is exported to other countries.
+f この本はいろいろな国で（　）います。|This book is read in many countries.|読まれて;読んで;読めて|The book doesn’t read. It’s read by people: 読まれています.
+g 〜によって|person + によって + 〜られる|By. For the person who wrote, made or invented something.|Use it with 書く, 作る, 建てる and 発明する. In daily life, に is enough.
+x この本は有名な先生によって書かれました。|This book was written by a famous professor.
+x 電話はベルによって発明されました。|The telephone was invented by Bell.
+x この橋は市によって作られました。|This bridge was built by the city.
+f この歌は有名な人（　）作られました。|This song was written by a famous person.|によって;から;を|Someone created it, so によって.
+a 元気がないですね。どうしたんですか。|You look down. What happened?
+b 今朝、電車で足を踏まれたんです。それから、財布を盗まれました。|Someone stepped on my foot on the train this morning. Then my wallet was stolen.
+a えっ、大変ですね。警察には行きましたか。|Oh no, that’s awful. Did you go to the police?
+b はい。でも、まだ見つかっていません。|Yes. But it hasn’t been found yet.
+a 私も去年、自転車を盗まれましたが、一週間で見つかりましたよ。|My bicycle was stolen last year too, but they found it in a week.
+b 本当ですか。じゃ、もう少し待ってみます。|Really? Then I’ll wait a little longer.
+q What was stolen this morning?|Her wallet;Her bicycle;Her bag|She says 財布を盗まれました. The bicycle was his, last year.
+o I was praised by my teacher.|私は 先生に 褒め られ ました
+o My brother broke my watch.|弟に 時計を 壊され ました|時計を弟に壊されました
+o This song is sung around the world.|この 歌は 世界で 歌われて います
+r An old temple|このお寺は、六百年以上前に建てられました。有名なお寺で、世界から人が来ます。しかし、七十年ぐらい前に、火事で焼けてしまいました。今の建物は、そのあとで新しく建てられた物です。庭には大きい池があって、たくさんの人が写真を撮りに来ます。|今の建物について、正しいものはどれですか。|火事のあとで建てられました;六百年以上前に建てられました;最近、火事で焼けました;写真を撮ってはいけません|今の建物は、そのあとで新しく建てられた物です: it was built after the fire.|This temple was built more than six hundred years ago. It’s famous, and people come from all over the world. However, about seventy years ago it burned down in a fire. The building you see now was built after that. There’s a large pond in the garden, and lots of people take photos of it.
+e Reading kanji|この<u>建物</u>は古いです。|たてもの;たつもの;けんぶつ;たてぶつ|建物 is たてもの, “building”. けんぶつ is 見物, “sightseeing”.
+e Writing in kanji|<u>せかい</u>の歴史を習います。|世界;世会;世海;世回|界 has a field 田 on top.
+e Choosing the word|テストで百点を取ったので、母に（　）。|褒められました;叱られました;盗まれました;踏まれました|Full marks, so she praised you.
+e Grammar|昨日、雨に（　）、風邪をひきました。|降られて;降って;降らせて;降れて|The rain happened to you, and it was bad: 雨に降られる.
+e Same meaning|<u>電車でかばんを盗まれました。</u>|だれかが電車で私のかばんを取りました。;私は電車でかばんを買いました。;私は電車にかばんを忘れました。;私は電車でかばんを見つけました。|盗まれました means somebody took it from you.

@@ -1,0 +1,293 @@
+= while-and-just-now|While and just now|Say what you do at the same time, and exactly where you are in a task.|Say you do two things at once;Say what happens while you’re busy;Say you’ve only just done it|The next time someone calls and asks “What are you doing?”, you’ll have three good answers.
+w 留守|るす|away from home, out|父は今、留守です。|My father is out at the moment.
+w 昼休み|ひるやすみ|lunch break|昼休みは一時間です。|The lunch break is an hour.
+w 台所|だいどころ|kitchen|母は台所にいます。|My mother is in the kitchen.
+w 夕食|ゆうしょく|dinner|夕食は七時です。|Dinner is at seven.
+w 通う|かよう|to go regularly, to commute|バスで学校に通[かよ]います。|I go to school by bus.
+w 帰り|かえり|the way home, return|帰りに牛乳を買います。|I’ll buy milk on the way home.
+w 起こす|おこす|to wake (someone)|六時に起こしてください。|Please wake me at six.
+w 眠る|ねむる|to sleep|赤ちゃんが眠っています。|The baby is sleeping.
+w 布団|ふとん|futon, bedding|布団を片付けました。|I put the futon away.
+w お湯|おゆ|hot water|お湯でお茶をいれます。|I make tea with hot water.
+w 沸く|わく|to boil|お湯が沸きました。|The water’s boiling.
+w 済む|すむ|to be finished|用事が済みました。|I’ve finished what I had to do.
+k 朝|morning|あさ|チョウ|The sun 日 coming up between plants, with the moon 月 still out.|朝 あさ morning;朝ご飯 あさごはん breakfast|あす はさ あざ|明 韓 潮
+k 昼|midday|ひる|チュウ|A ruler 尺 measuring how high the sun 日 is.|昼 ひる midday;昼ご飯 ひるごはん lunch|ひろ びる よる|尽 届 旦
+k 夜|night|よる, よ|ヤ|A person under a roof, and the evening moon 夕.|夜 よる night;今夜 こんや tonight|よろ ゆる ひる|液 夕 役
+k 夕|evening|ゆう|セキ|A moon 月 with one line missing. It isn’t fully up yet.|夕方 ゆうがた early evening;夕食 ゆうしょく dinner|ゆがた ゆうほう よるがた|多 久 月
+k 曜|day of the week|–|ヨウ|The sun 日, and a bird with its wings 羽 spread.|日曜日 にちようび Sunday;曜日 ようび day of the week|にちよび ひようび にちようひ|躍 濯 習
+k 帰|go home|かえ(る)|キ|A broom on the right. You go home and sweep.|帰る かえる to go home;帰り かえり the way home|かわる かいる かえす|掃 婦 師
+k 家|house, family|いえ, うち|カ|A pig 豕 under a roof. Once, every house had one.|家 いえ house;家族 かぞく family|いい へや みせ|豚 安 字
+k 室|room|–|シツ|A roof, and someone who’s just arrived 至.|教室 きょうしつ classroom;会議室 かいぎしつ meeting room|きょしつ きょうしち きょうひつ|屋 空 至
+g 〜ながら|ます form without ます + ながら|One person does two things at the same time.|The main action comes last. If two different people are doing things, use 間.
+x 音楽を聞きながら走ります。|I run while listening to music.
+x 歩きながら話しましょう。|Let’s talk while we walk.
+x 働きながら、大学に通[かよ]っています。|I’m working while I go to university.
+f テレビを（　）ながら、ご飯を食べます。|I eat while watching TV.|見;見て;見る|ながら follows the ます form without ます: 見ながら.
+g 〜間に|plain form + 間に, or noun + の + 間に|Something happens at some point during that time.|Without に, 間 means the whole time: 子どもが寝ている間、ずっと働きました.
+x 子どもが寝ている間[あいだ]に、掃除をします。|I clean while the children are asleep.
+x 留守の間[あいだ]に、荷物が来ました。|A parcel came while I was out.
+x 日本にいる間[あいだ]に、富士山に登りたいです。|I want to climb Mount Fuji while I’m in Japan.
+f 夏休み（　）、車の運転を習いました。|I learned to drive during the summer holidays.|の間[あいだ]に;間[あいだ]に;な間[あいだ]に|夏休み is a noun, so add の before 間.
+g 〜ところです|dictionary form + ところ (about to), ている + ところ (right now), た form + ところ (just finished)|Says exactly where you are in an action.|One pattern, three times. Look at the verb in front of ところ.
+x これから出かけるところです。|I’m just about to go out.
+x 今、夕食を作っているところです。|I’m making dinner right now.
+x 今、家に帰ったところです。|I’ve just got home.
+f 「もう食べましたか。」「今、食べて（　）ところです。」|“Have you eaten yet?” “I’m eating right now.”|いる;ある;おく|In the middle of it, so 〜ているところ.
+g 〜たばかりです|た form + ばかり|It feels like it only just happened.|たところ is this very minute. たばかり can be weeks ago, as long as it feels recent.
+x 日本に来たばかりです。|I’ve only just come to Japan.
+x 起きたばかりで、まだ何も食べていません。|I’ve only just got up, and I haven’t eaten anything yet.
+x 買ったばかりの時計が壊れました。|The watch I’d only just bought broke.
+f 二人は先月、結婚した（　）です。|The two of them only got married last month.|ばかり;ながら;しか|A month ago, but it still feels recent: 〜たばかり.
+a もしもし、ラナさん。今、何をしていますか。|Hello, Rana. What are you doing?
+b 夕食を作っているところです。|I’m making dinner right now.
+a 忙しいですか。少し話したいんですが。|Are you busy? I’d like to talk for a minute.
+b 大丈夫ですよ。料理しながら話せます。|That’s fine. I can talk while I cook.
+a 家に帰ったばかりなんですが、鍵をなくしてしまったんです。|I’ve only just got home, and I’ve lost my key.
+b えっ。じゃ、家族を待っている間[あいだ]に、いっしょに食べませんか。|Oh no. Then why don’t we eat together while you wait for your family?
+q What’s the caller’s problem?|He’s lost his key;He has no food;He’s late for work|鍵をなくしてしまったんです.
+o I study while listening to music.|音楽を 聞き ながら 勉強 します
+o I’m just about to go out.|これから 出かける ところ です
+o I clean while the baby is asleep.|赤ちゃんが 寝ている 間[あいだ]に 掃除を します
+r A busy year|私は、昼は会社で働きながら、夜は大学に通[かよ]っています。朝は六時に起きて、朝ご飯を食べながら、ニュースを見ます。電車に乗っている間[あいだ]に、本を読みます。昼休みには、少し眠ります。大学が終わるのは九時半なので、家に帰ると十一時です。忙しいですが、新しい友達ができて、毎日が楽しいです。|この人は、いつ本を読みますか。|電車に乗っているとき;朝ご飯のとき;昼休みのとき;大学が終わったあと|電車に乗っている間に、本を読みます.|I work at a company by day and go to university at night. I get up at six and watch the news while I eat breakfast. I read while I’m on the train. In my lunch break I sleep a little. University finishes at half past nine, so it’s eleven when I get home. I’m busy, but I’ve made new friends, and every day is fun.
+e Reading kanji|今日は<u>日曜日</u>です。|にちようび;にちよび;ひようび;にちようひ|曜 is よう, with a long sound.
+e Writing in kanji|早く<u>かえりましょう</u>。|帰りましょう;変りましょう;起りましょう;送りましょう|帰る is “to go home”.
+e Choosing the word|家に電話しましたが、（　）でした。|留守;布団;台所;夕食|Nobody answered, so they were out: 留守.
+e Grammar|歩き（　）、携帯電話を見るのは危険です。|ながら;ために;ので;ところ|Two things at once: 歩きながら.
+e Same meaning|<u>今、家を出るところです。</u>|これからすぐ家を出ます。;もう家を出ました。;まだ家を出たくないです。;家を出たことがあります。|The dictionary form + ところ means you’re about to do it.
+
+= habits-and-change|Habits and change|Talk about the effort you make, and how things have changed.|Say what you try to do every day;Say what you’ve stopped doing;Say how things are changing|Look out for two small words: なる is a change that happens, and する is a change you make.
+w 運動する|うんどうする|to exercise|毎日、運動しています。|I exercise every day.
+w 健康|けんこう|health|健康は大切です。|Health is important.
+w 増える|ふえる|to increase|仕事が増えました。|I have more work now.
+w 減る|へる|to decrease|子どもの数が減っています。|The number of children is falling.
+w 太る|ふとる|to put on weight|冬に少し太りました。|I put on a little weight in winter.
+w 痩せる|やせる|to lose weight|五キロ痩せました。|I lost five kilos.
+w 変わる|かわる|to change|町が変わりました。|The town has changed.
+w 昔|むかし|long ago|昔、ここは海でした。|Long ago, this was the sea.
+w 人口|じんこう|population|この町の人口は三万人です。|This town has a population of thirty thousand.
+w 空気|くうき|air|山の空気はきれいです。|The mountain air is clean.
+w 必ず|かならず|without fail, always|朝ご飯は必ず食べます。|I always eat breakfast.
+w なるべく|なるべく|as much as possible|なるべく早く来てください。|Please come as early as you can.
+k 重|heavy|おも(い)|ジュウ|A tall load with a thousand 千 things piled on a cart 車.|重い おもい heavy;体重 たいじゅう body weight|おむい おおい かるい|車 動 里
+k 軽|light (weight)|かる(い)|ケイ|A car 車 that’s so light a hand can push it.|軽い かるい light|がるい かろい おもい|転 経 輪
+k 弱|weak|よわ(い)|ジャク|Two bows 弓 with their strings hanging loose.|弱い よわい weak|ゆわい つよい やわい|強 引 羽
+k 短|short|みじか(い)|タン|An arrow 矢 next to a bean 豆. Both are short.|短い みじかい short|みじがい みちかい ながい|知 豆 矩
+k 低|low|ひく(い)|テイ|A person 人 bending right down to the ground.|低い ひくい low, short|びくい ひぐい たかい|紙 底 伝
+k 力|power, strength|ちから|リョク|An arm with its muscle showing.|力 ちから strength;協力 きょうりょく cooperation|ちがら じから かたな|刀 九 万
+k 悪|bad|わる(い)|アク|Something twisted 亜 on top of the heart 心.|悪い わるい bad;最悪 さいあく the worst|わろい ふるい よわい|急 思 意
+k 正|correct|ただ(しい)|セイ, ショウ|A foot that stops 止 exactly on the line 一.|正しい ただしい correct;お正月 おしょうがつ New Year|たたしい だたしい やさしい|止 王 五
+k 元|origin|もと|ゲン, ガン|Two 二 lines on a pair of legs. Where it all started.|元気 げんき well, healthy;地元 じもと hometown area|けんき がんき げんぎ|先 光 兄
+g 〜ようにしています|dictionary form or ない form + ようにする|You make an effort to do it, again and again.|ようになる is a change. ようにする is your effort.
+x 毎日、野菜を食べるようにしています。|I make a point of eating vegetables every day.
+x 夜遅く食べないようにしています。|I try not to eat late at night.
+x 明日は遅れないようにしてください。|Please make sure you’re not late tomorrow.
+f なるべく階段を（　）ようにしています。|I try to take the stairs as much as I can.|使う;使って;使い|ように follows a plain form: 使う.
+g 〜ように|〜える form, or ない form + ように|So that.|ために is for what you control. ように is for a result you hope for, so it often follows 〜える or 〜ない.
+x 忘れないように、書いておきます。|I’ll write it down so that I don’t forget.
+x 日本語が話せるように、毎日練習しています。|I practise every day so that I can speak Japanese.
+x みんなに聞こえるように、大きい声で話してください。|Please speak up so that everyone can hear.
+f 風邪を（　）ように、気をつけてください。|Take care not to catch a cold.|ひかない;ひかなく;ひかないで|“So that you don’t” is the ない form + ように.
+g 〜なくなりました|ない → なくなる|You don’t do it any more, or you can’t any more.|It’s the opposite of 〜ようになりました from lesson 2.
+x 最近、甘い物を食べなくなりました。|Lately I’ve stopped eating sweets.
+x 目が悪くなって、小さい字が読めなくなりました。|My eyes got worse, and I can’t read small letters any more.
+x この駅には、急行が止まらなくなりました。|Express trains don’t stop at this station any more.
+f 足をけがして、（　）なくなりました。|I hurt my leg, and I can’t walk any more.|歩け;歩く;歩いて|“Can’t any more” starts from 歩ける, so 歩けなくなる.
+g 〜てきました・〜ていきます|て form + くる (up to now) or いく (from now on)|A change that leads up to now, or goes on from here.|With an action, 〜てくる means “go and come back”: 買ってきます.
+x だんだん寒くなってきました。|It’s been getting colder.
+x この町の人口は、これから減っていくでしょう。|This town’s population will go on falling.
+x ちょっとパンを買ってきます。|I’ll just go and get some bread.
+f 外国から来る人が増えて（　）。|More and more people have been coming from abroad.|きました;あります;おきます|The change leads up to now, so 〜てきました.
+a ラナさん、最近、元気そうですね。|You look well these days, Rana.
+b はい。健康のために、毎朝歩くようにしているんです。|Yes. I make a point of walking every morning, for my health.
+a いいですね。私は太ってしまって、すぐ疲れるようになりました。|Good for you. I’ve put on weight, and I get tired easily now.
+b なるべくエレベーターに乗らないようにすると、いいですよ。|It helps if you avoid the lift when you can.
+a そうですね。夜遅く食べないようにもします。|Yes. And I’ll try not to eat late at night.
+b いっしょに頑張りましょう。明日の朝、公園で待っています。|Let’s do it together. I’ll be waiting in the park tomorrow morning.
+q What does Rana do for her health?|Walks every morning;Takes the stairs at work;Eats no sweets|毎朝歩くようにしているんです.
+o I write things down so that I don’t forget.|忘れない ように ノートに 書いて おきます|ノートに忘れないように書いておきます
+o I’ve stopped drinking coffee.|コーヒーを 飲ま なく なり ました
+o It’s been getting warmer.|だんだん 暖かく なって きました
+r My grandfather|祖父は八十歳ですが、とても元気です。昔は体が弱くて、よく病院に行ったそうです。五十歳のとき、たばこをやめて、毎日運動するようにしました。それから、体が強くなって、風邪もひかなくなりました。今でも、なるべく車に乗らないで、歩くようにしています。|祖父は、五十歳のとき、何をしましたか。|たばこをやめました;病院に行きました;車を買いました;仕事をやめました|五十歳のとき、たばこをやめて、毎日運動するようにしました.|My grandfather is eighty, but he’s very healthy. Long ago he was weak and often went to hospital, he says. When he was fifty, he gave up smoking and started to exercise every day. After that he grew stronger, and he stopped catching colds. Even now he tries to walk rather than take the car.
+e Reading kanji|この荷物は<u>重い</u>です。|おもい;おおい;かるい;おそい|重い is おもい, “heavy”. 軽い, かるい, is “light”.
+e Writing in kanji|髪を<u>みじかく</u>切りました。|短く;低く;軽く;弱く|短い is “short”. 低い is “low”.
+e Choosing the word|毎日お菓子を食べて、三キロ（　）しまいました。|太って;痩せて;減って;変わって|Sweets every day make you put on weight: 太る.
+e Grammar|みんなに見える（　）、大きく書いてください。|ように;ために;のに;ので|A result you hope for, after 見える: ように.
+e Same meaning|<u>最近、お酒を飲まなくなりました。</u>|前はお酒を飲みましたが、今は飲みません。;前も今も、お酒を飲みません。;前は飲みませんでしたが、今は飲みます。;これからお酒を飲みます。|〜なくなる means you used to, and now you don’t.
+
+= describe-and-compare|Describe and compare|Say what something is like, how big it is and how others feel about it.|Say it isn’t as … as something else;Say what something is like;Say how someone else feels|Japanese is careful about other people’s feelings. You can’t say “he’s scared” as a plain fact, and this lesson shows you what to say instead.
+w 動物園|どうぶつえん|zoo|動物園で象を見ました。|I saw an elephant at the zoo.
+w 島|しま|island|小さい島に住んでいます。|I live on a small island.
+w 湖|みずうみ|lake|湖で泳ぎました。|I swam in the lake.
+w 石|いし|stone|きれいな石ですね。|That’s a pretty stone.
+w 虫|むし|insect|虫が嫌いです。|I don’t like insects.
+w 葉|は|leaf|木の葉[は]が赤くなりました。|The leaves on the trees have turned red.
+w 枝|えだ|branch|鳥が枝に止まっています。|A bird is sitting on the branch.
+w 深い|ふかい|deep|この川は深いです。|This river is deep.
+w 浅い|あさい|shallow|このプールは浅いです。|This pool is shallow.
+w 美しい|うつくしい|beautiful|美しい歌ですね。|What a beautiful song.
+w 怖い|こわい|scary, scared|その映画は怖かったです。|That film was scary.
+w 寂しい|さびしい|lonely|一人で寂しいです。|I’m lonely on my own.
+k 鳥|bird|とり|チョウ|A bird with feathers on its tail and four claws.|鳥 とり bird;小鳥 ことり little bird|どり とし うま|島 馬 魚
+k 犬|dog|いぬ|ケン|Big 大 with a small dot: a dog’s ear.|犬 いぬ dog;子犬 こいぬ puppy|いむ ねこ うぬ|大 太 天
+k 牛|cow|うし|ギュウ|A cow’s head with one horn bent.|牛 うし cow;牛乳 ぎゅうにゅう milk|うじ むし うま|午 生 年
+k 海|sea|うみ|カイ|Water 氵 and every 毎. Every drop ends up here.|海 うみ sea;海外 かいがい abroad|うに いみ かわ|毎 梅 池
+k 林|small wood|はやし|リン|Two trees 木. A small wood.|林 はやし wood|ばやし もり はさし|森 村 木
+k 森|forest|もり|シン|Three trees 木. Now it’s a forest.|森 もり forest|むり はやし まり|林 木 村
+k 池|pond|いけ|チ|Water 氵, and the same snake 也 as in 地.|池 いけ pond;電池 でんち battery|いげ ゆけ うみ|地 他 海
+k 野|field|の|ヤ|A village 里 and the land that reaches beyond it.|野菜 やさい vegetables;野球 やきゅう baseball|のさい やざい やさ|里 理 黒
+k 田|rice field|た|デン|A rice field from above, cut into four.|田中 たなか Tanaka (a name);田んぼ たんぼ rice field|だなか たちゅう でんちゅう|由 力 思
+g 〜ほど〜ない|A は B ほど + a negative|A isn’t as … as B.|The ending must be negative. B is the one that has more of it.
+x 今年は去年ほど寒くないです。|This year isn’t as cold as last year.
+x この湖は海ほど深くありません。|This lake isn’t as deep as the sea.
+x 試験は思ったほど難しくなかったです。|The exam wasn’t as hard as I’d thought.
+f バスは電車（　）速くないです。|The bus isn’t as fast as the train.|ほど;まで;だけ|“Not as … as” is 〜ほど with a negative.
+g 〜のような・〜のように|noun + のような + noun, or noun + のように + verb or adjective|Like. Compares one thing to another.|With friends, say みたいな and みたいに.
+x 夢のような一日でした。|It was a day like a dream.
+x ラナさんは鳥のように歌います。|Rana sings like a bird.
+x 母のような先生になりたいです。|I want to be a teacher like my mother.
+f この石は卵（　）形です。|This stone is shaped like an egg.|のような;のように;ような|形 is a noun, so you need のような in front of it.
+g 〜さ|い-adjective without い + さ: 高い → 高さ|Turns an adjective into an amount: height, length, size.|いい becomes よさ. な-adjectives just add さ: 便利さ.
+x この山の高さは三千メートルです。|This mountain is three thousand metres high.
+x 箱の大きさを教えてください。|Please tell me the size of the box.
+x 島の美しさは忘れられません。|I can’t forget how beautiful the island was.
+f この川の（　）はどのくらいですか。|How long is this river?|長さ;長い;長く|You’re asking for an amount, so 長さ.
+g 〜がっています|怖い → 怖がる, ほしい → ほしがる, 行きたい → 行きたがる|Says how someone else seems to feel, or what they want.|Only for other people. About yourself, say 怖いです or 行きたいです. The thing takes を.
+x 子どもが犬を怖がっています。|The child is scared of the dog.
+x 弟は新しい自転車をほしがっています。|My brother wants a new bicycle.
+x 妹は動物園に行きたがっています。|My sister wants to go to the zoo.
+f ミナさんは国へ（　）います。|Mina wants to go back to her country.|帰りたがって;帰りたくて;帰りたい|It’s Mina’s wish, not yours: 帰りたがっている.
+b わあ、あの鳥は、花のような色ですね。|Wow, that bird is the colour of a flower.
+a 本当に美しいですね。あ、娘がライオンを怖がっています。|It’s really beautiful. Oh, my daughter’s scared of the lion.
+b 大丈夫ですよ。今は寝ているので、猫ほど怖くないですよ。|It’s all right. It’s asleep, so it isn’t even as scary as a cat.
+a そうですね。じゃ、次はどこへ行きましょうか。|That’s true. Where shall we go next, then?
+b 娘さんは、何を見たがっていますか。|What does your daughter want to see?
+a 象です。大きさにびっくりすると思います。|The elephant. I think she’ll be amazed at the size of it.
+q What is the little girl scared of?|The lion;The birds;The elephant|娘がライオンを怖がっています.
+o This year isn’t as hot as last year.|今年は 去年 ほど 暑く ないです
+o How tall is this tree?|この 木の 高さは どのくらい ですか
+o My brother wants to buy a car.|弟は 車を 買い たがって います
+r A small island|夏休みに、家族と小さい島へ行きました。海の水はガラスのようにきれいで、魚がよく見えました。海は思ったほど深くなかったので、子どもも泳げました。でも、息子は虫を怖がって、森に入りたがりませんでした。夜は、空に星がたくさん出ていました。その美しさは忘れられません。|この島について、正しいものはどれですか。|海の水がきれいでした;海はとても深かったです;森には虫がいませんでした;夜は曇っていました|海の水はガラスのようにきれいで: the water was as clear as glass.|In the summer holidays I went to a small island with my family. The sea was as clear as glass, and you could see the fish well. It wasn’t as deep as I’d thought, so the children could swim too. But my son was scared of insects and didn’t want to go into the forest. At night the sky was full of stars. I can’t forget how beautiful it was.
+e Reading kanji|<u>森</u>の中を歩きました。|もり;はやし;むら;いけ|Three trees is もり, “forest”. Two trees, 林, is はやし.
+e Writing in kanji|<u>いぬ</u>と散歩します。|犬;大;太;天|犬 has its dot at the top right. 太 has it at the bottom.
+e Choosing the word|この川は（　）ので、子どもも安全です。|浅い;深い;怖い;細い|Shallow water is safe for children: 浅い.
+e Grammar|私の部屋は、あなたの部屋（　）広くないです。|ほど;まで;だけ;しか|“Not as big as yours” is ほど with a negative.
+e Same meaning|<u>弟は犬を怖がっています。</u>|弟は犬が怖いようです。;弟は犬が好きなようです。;弟は犬をほしがっています。;弟の犬は怖いです。|〜がる describes how someone else seems to feel.
+
+= thanks-with-respect|Thanks with respect|Thank a teacher or a boss for what they gave you and did for you.|Say what someone kindly gave you;Say what someone kindly did for you;Thank them properly|いただく and くださる are もらう and くれる in a suit and tie. If you know those two from N5, you’re halfway there.
+w いただく|いただく|to receive (humble)|お茶をいただきます。|I’ll have some tea, thank you.
+w くださる|くださる|to give me (respectful)|先生が辞書をくださいました。|My teacher gave me a dictionary.
+w 差し上げる|さしあげる|to give (humble)|先生に花を差し上げました。|I gave my teacher some flowers.
+w お祝い|おいわい|celebration, congratulatory gift|友達に結婚のお祝いをあげました。|I gave my friend a wedding present.
+w お土産|おみやげ|souvenir|京都でお土産を買いました。|I bought souvenirs in Kyoto.
+w 留学生|りゅうがくせい|international student|留学生が二十人います。|There are twenty international students.
+w 作文|さくぶん|essay|家族について作文を書きました。|I wrote an essay about my family.
+w 発音|はつおん|pronunciation|発音がきれいですね。|Your pronunciation is lovely.
+w 文法|ぶんぽう|grammar|文法の本を買いました。|I bought a grammar book.
+w 会話|かいわ|conversation|日本語の会話を練習します。|I practise Japanese conversation.
+w 生活|せいかつ|daily life|日本の生活は楽しいです。|Life in Japan is fun.
+w 思い出|おもいで|memory|旅行はいい思い出です。|The trip is a good memory.
+k 英|English, brilliant|–|エイ|A flower 艹 standing in the centre 央.|英語 えいご English;英会話 えいかいわ English conversation|えご えいこ えいごう|映 央 笑
+k 洋|ocean, Western|–|ヨウ|Water 氵 and a sheep 羊. Sheep came over the ocean.|洋服 ようふく Western clothes;西洋 せいよう the West|よふく ようぶく ようふ|海 羊 注
+k 民|people|–|ミン|Someone with their head bowed, one of the crowd.|市民 しみん citizen;国民 こくみん the people of a country|しにん しみ じみん|氏 眠 長
+k 同|same|おな(じ)|ドウ|One 一 mouth 口 in a box. Everyone’s saying the same thing.|同じ おなじ same;同時に どうじに at the same time|おなし あなじ おんな|回 何 司
+k 自|self|みずか(ら)|ジ|A nose. In Japan you point to your nose for “me”.|自分 じぶん oneself;自転車 じてんしゃ bicycle|しぶん じふん じぶ|白 目 百
+k 動|move|うご(く)|ドウ|Something heavy 重 and some strength 力. Now it moves.|動く うごく to move;動物 どうぶつ animal|うこく いごく はたらく|働 重 勤
+k 作|make|つく(る)|サク|A person 人 with a saw, making something.|作る つくる to make;作文 さくぶん essay|つぐる すくる づくる|昨 使 住
+k 好|like|す(き)|コウ|A woman 女 and her child 子. Love.|好き すき to like;大好き だいすき to love|ずき すぎ いき|妹 子 始
+k 多|many|おお(い)|タ|One evening 夕 on top of another. So many.|多い おおい many, a lot;多分 たぶん probably|おうい おい とおい|夕 名 外
+g 〜をいただきます|person に or から + thing を + いただく|The humble もらう. Someone above you gave you something.|With friends and family, use もらう.
+x 先生に辞書をいただきました。|I was given a dictionary by my teacher.
+x 部長からお土産をいただきました。|I got a souvenir from my manager.
+x 社長にお祝いをいただきました。|The president gave me a gift to celebrate.
+f 先生（　）本をいただきました。|I was given a book by my teacher.|に;が;を|You received it, so the giver takes に.
+g 〜をくださいます|person が + thing を + くださる|The respectful くれる. Someone above you gave it to you.|The ます form is odd: くださいます. The giver takes が here, not に.
+x 先生が本をくださいました。|My teacher gave me a book.
+x これは部長がくださった時計です。|This is the watch my manager gave me.
+x 隣の人がケーキをくださいました。|The person next door kindly gave us a cake.
+f 先生が私に時計を（　）。|My teacher gave me a watch.|くださいました;いただきました;差し上げました|The teacher is the subject, 先生が, so くださる.
+g 〜ていただきました・〜てくださいました|て form + いただく or くださる|Someone above you did you a favour, and you’re grateful.|It’s one favour seen from two sides: 先生に 〜ていただく, 先生が 〜てくださる.
+x 先生に作文を直していただきました。|I had my essay corrected by my teacher.
+x 先生が発音を教えてくださいました。|My teacher taught me the pronunciation.
+x 部長に駅まで送っていただきました。|My manager kindly took me to the station.
+f 先生（　）文法を説明していただきました。|My teacher kindly explained the grammar to me.|に;が;を|いただく goes with に. くださる goes with が.
+g 〜てくださって、ありがとうございます|て form + くださって + ありがとうございます|Thanks someone for what they did.|With friends and family, it’s 〜てくれて、ありがとう.
+x 手伝ってくれて、ありがとう。|Thanks for helping.
+x 来てくださって、ありがとうございます。|Thank you for coming.
+x いろいろ教えてくださって、ありがとうございました。|Thank you for teaching me so much.
+f 写真を（　）くださって、ありがとうございます。|Thank you for sending the photos.|送って;送り;送る|くださって follows the て form.
+b 先生、一年間、ありがとうございました。|Thank you for this year, Professor.
+a ラナさん、よく頑張りましたね。会話が上手になりましたよ。|You worked hard, Rana. Your conversation has got so much better.
+b 先生が、毎週、発音を直してくださったからです。|That’s because you corrected my pronunciation every week.
+a 国へ帰っても、日本語を続けてくださいね。|Keep up your Japanese when you go home, won’t you?
+b はい。これ、国のお菓子です。どうぞ、召し上がってください。|I will. These are sweets from my country. Please have some.
+a ありがとう。あとで、みんなでいただきます。|Thank you. We’ll all enjoy them later.
+q Why did Rana get better at conversation?|The teacher corrected her pronunciation;She lived with a Japanese family;She read a lot of books|先生が、毎週、発音を直してくださったからです.
+o I was given flowers by my teacher.|私は 先生に 花を いただき ました
+o My manager corrected the letter for me.|部長が 手紙を 直して ください ました
+o Thank you for coming today.|今日は 来て くださって ありがとう ございます
+r A letter to a teacher|山田先生、お元気ですか。日本にいる間[あいだ]は、いろいろ教えてくださって、ありがとうございました。先生に作文を直していただいたことは、いい思い出です。先生がくださった辞書は、今も毎日使っています。四月から、国で日本語を教えることになりました。先生のような、優しい先生になりたいです。|この人は、四月から何をしますか。|国で日本語を教えます;日本へ留学します;辞書を作ります;作文を習います|四月から、国で日本語を教えることになりました.|Professor Yamada, how are you? Thank you for teaching me so much while I was in Japan. Having my essays corrected by you is a good memory. I still use the dictionary you gave me every day. From April, I’ll be teaching Japanese in my own country. I want to be a kind teacher, like you.
+e Reading kanji|二人は<u>同じ</u>学校です。|おなじ;おなし;どうじ;あなじ|同じ is おなじ, “the same”.
+e Writing in kanji|<u>じぶん</u>で料理を作ります。|自分;白分;目分;自文|自分 is “oneself”. 白 is “white” and 目 is “eye”.
+e Choosing the word|旅行の（　）に、お菓子を買いました。|お土産;お祝い;作文;生活|You bring back a souvenir: お土産.
+e Grammar|先生に漢字の読み方[かた]を教えて（　）。|いただきました;くださいました;差し上げました;くれました|先生に goes with いただく. くださる needs 先生が.
+e Same meaning|<u>先生が本をくださいました。</u>|私は先生に本をもらいました。;私は先生に本をあげました。;私は先生に本を借りました。;私は先生の本を買いました。|The teacher gave it, and you received it.
+
+= put-it-together|Put it all together|Join longer sentences, follow notices and get ready for the exam.|Understand rules and notices;Say what you were made to do;Link your sentences|This is the last lesson. After it, take the mock exam and go back to whatever it finds.
+w 場合|ばあい|case, if it happens|雨の場合は行きません。|If it rains, I won’t go.
+w 経験|けいけん|experience|外国で働いた経験があります。|I have experience of working abroad.
+w 最初|さいしょ|first, beginning|最初に名前を書いてください。|First, please write your name.
+w 最後|さいご|last, end|本を最後まで読みました。|I read the book to the end.
+w 予習する|よしゅうする|to prepare for a lesson|明日の授業を予習します。|I’ll prepare for tomorrow’s class.
+w 復習する|ふくしゅうする|to review|毎晩、単語を復習します。|I review vocabulary every evening.
+w 小説|しょうせつ|novel|日本の小説が好きです。|I like Japanese novels.
+w 番組|ばんぐみ|TV or radio programme|面白い番組を見ました。|I watched an interesting programme.
+w 社会|しゃかい|society|社会について考えます。|I think about society.
+w 国際|こくさい|international|東京で国際会議がありました。|There was an international conference in Tokyo.
+w 例えば|たとえば|for example|果物、例えばりんごが好きです。|I like fruit, apples for example.
+w 特に|とくに|especially|夏、特に八月は暑いです。|Summer is hot, especially August.
+k 質|quality, question|–|シツ|Two axes 斤 over a shell 貝, testing if it’s real.|質問 しつもん question;品質 ひんしつ quality|しちもん じつもん しつもう|貸 買 員
+k 題|topic, title|–|ダイ|On the right 頁 is a head. What’s on your mind?|問題 もんだい problem, question;宿題 しゅくだい homework|もんたい とんだい もうだい|顔 頭 類
+k 不|not, un-|–|フ|A bird flying up that can’t come down. Not!|不便 ふべん inconvenient;不安 ふあん uneasy|ぶべん ふびん ふへん|木 下 示
+k 以|by means of, than|–|イ|A person 人 pushing something along.|以上 いじょう more than;以外 いがい except for|いしょう いうえ うじょう|似 人 比
+k 去|leave, past|さ(る)|キョ|Earth 土, and someone walking away below.|去年 きょねん last year;去る さる to leave|さくねん きょうねん きよねん|法 土 云
+k 回|turn, times|まわ(る)|カイ|A box inside a box, going round and round.|一回 いっかい once;回る まわる to go round|いちかい いっけい いっがい|同 品 国
+k 死|die|し(ぬ)|シ|One 一 evening 夕, and someone fallen over beside it.|死ぬ しぬ to die;必死 ひっし desperate|じぬ すぬ いぬ|列 夕 化
+k 売|sell|う(る)|バイ|A samurai 士 on a shop roof, selling his things.|売る うる to sell;売り場 うりば sales counter|ぶる おる える|買 士 読
+k 別|separate|わか(れる)|ベツ|A knife 刂 on the right, cutting things apart.|特別 とくべつ special;別れる わかれる to part, to split up|どくべつ とくべち とっべつ|列 刀 利
+g 〜場合は|plain form + 場合は, or noun + の + 場合は|If, in the case that.|It’s common in rules and notices. In conversation, 〜たら is more natural.
+x 雨の場合は、試合をしません。|If it rains, there’ll be no match.
+x 遅れる場合は、電話してください。|If you’re going to be late, please call.
+x 切符をなくした場合は、駅の人に言ってください。|If you lose your ticket, please tell the station staff.
+f 火事（　）場合は、エレベーターを使わないでください。|In case of fire, do not use the lift.|の;な;だ|火事 is a noun, so it takes の.
+g 〜させられました|食べる → 食べさせられる, する → させられる, 書く → 書かされる, 待つ → 待たされる|Someone made you do it, and you didn’t want to.|The person who made you takes に. う verbs usually use the short form: 書かされる.
+x 母に野菜を食べさせられました。|My mother made me eat vegetables.
+x 先生に漢字を百回書かされました。|The teacher made me write the kanji a hundred times.
+x 病院で一時間も待たされました。|I was kept waiting at the hospital for a whole hour.
+f 子どものとき、毎日ピアノを練習（　）。|When I was a child, I was made to practise the piano every day.|させられました;させました;されました|You did the practising, and someone made you: させられる.
+g 〜始めます・〜続けます・〜終わります|ます form without ます + 始める, 続ける or 終わる|Start, keep or finish doing something.|For something sudden, you’ll also see 〜出す: 急に泣き出しました.
+x 桜が咲き始めました。|The cherry blossoms have started to open.
+x 三時間歩き続けました。|We kept walking for three hours.
+x その小説はもう読み終わりました。|I’ve already finished that novel.
+f 雨が（　）始めました。|It’s started to rain.|降[ふ]り;降[ふ]って;降[ふ]る|始める follows the ます form without ます.
+g それで・それに・でも|sentence。 + それで (so), それに (and also), でも (but)|Links two sentences.|In the reading part, find the link word first. It tells you which way the text is going.
+x 電車が止まりました。それで、遅れました。|The train stopped, so I was late.
+x この店は安いです。それに、おいしいです。|This place is cheap. And the food’s good too.
+x 急いで行きました。でも、間に合いませんでした。|I hurried. But I wasn’t in time.
+f 昨日は熱がありました。（　）、会社を休みました。|I had a fever yesterday, so I took the day off.|それで;それに;でも|The fever is the reason, so それで.
+a ラナさん、試験は来週ですね。|Your exam’s next week, isn’t it, Rana?
+b はい。昨日、文法の本を読み終わりました。|Yes. I finished my grammar book yesterday.
+a すごいですね。去年は、漢字を習い始めたところでしたよね。|That’s great. Last year you’d only just started learning kanji.
+b はい。毎日、先生に作文を書かされました。でも、今は書くのが楽しいです。|Yes. My teacher made me write an essay every day. But now I enjoy writing.
+a 試験の日は、早く家を出てくださいね。遅れた場合は、教室に入[はい]れませんよ。|Leave home early on the day. If you’re late, you can’t go in.
+b 分かりました。最後まで頑張ります。|All right. I’ll do my best to the end.
+q What happens if she’s late on the day?|She can’t go in;She takes the exam the next day;She gets less time|遅れた場合は、教室に入[はい]れませんよ.
+o If it rains, the festival will be next week.|雨の 場合は お祭りは 来週に なります
+o My mother made me clean my room.|母に 部屋を 掃除 させられ ました|部屋を母に掃除させられました
+o I’ve finished writing the letter.|手紙を 書き 終わり ました
+r Before the exam|日本語の試験を受ける人へ。試験は午後一時に始まります。十二時半までに、教室に入ってください。遅れた場合は、教室に入ることができません。鉛筆と消しゴムを持ってきてください。携帯電話は、教室の中では使えません。休み時間は十分[じゅっぷん]しかありませんから、注意してください。|試験の日、してはいけないことは何ですか。|教室で携帯電話を使うこと;十二時に教室に入ること;鉛筆を持ってくること;休み時間に外に出ること|携帯電話は、教室の中では使えません.|To everyone taking the Japanese exam. The exam starts at one in the afternoon. Please be in the classroom by half past twelve. If you’re late, you can’t enter. Please bring pencils and a rubber. You can’t use your phone in the classroom. The break is only ten minutes, so please be careful.
+e Reading kanji|<u>去年</u>、日本へ来ました。|きょねん;きょうねん;さくねん;きよねん|去年 is きょねん, with a short きょ.
+e Writing in kanji|先生に<u>しつもん</u>しました。|質問;質門;実問;室問|問 has a mouth 口 inside the gate.
+e Choosing the word|明日の授業の前に、新しい言葉を（　）しておきます。|予習;復習;経験;社会|Before the class is 予習. After it is 復習.
+e Grammar|先生に、同じ漢字を何回も（　）。|書かされました;書かせました;書けました;書いてくれました|The teacher made you do it, and you didn’t want to: 書かされる.
+e Same meaning|<u>母に部屋を掃除させられました。</u>|母に言われて、私は部屋を掃除しました。;私に言われて、母は部屋を掃除しました。;母は私の部屋を掃除してくれました。;私は母の部屋を掃除しました。|Your mother told you to, and you did it.

@@ -1,0 +1,296 @@
+# N4 course. One lesson starts at "= slug|title|goal|can-dos|before you start". Write 漢[かん] only where the reading is unusual.
+# w word|kana|meaning|example|English · k kanji|meaning|Japanese reading|Chinese reading|picture|words|wrong readings of the first word|lookalikes
+# g pattern|how to make it|what it does|watch out · x example|English · f gap|English|right;wrong;wrong|why
+# a/b conversation (a = other person, b = you) · q question|right;wrong;wrong|why · o English|pieces|other right order
+# r title|text|question|right;wrong…|why|English · e type|question|right;wrong…|why
+= explain-yourself|Explain yourself|Say why something happened, and ask for the story behind it.|Explain why you’re late;Give two reasons at once;Say “even though…”|N4 has no romaji. Small kana sit above the kanji, and you can hide them when you feel ready.
+w 遅れる|おくれる|to be late|電車が遅れました。|The train was late.
+w 間に合う|まにあう|to be in time|会議に間に合いました。|I was in time for the meeting.
+w 会議|かいぎ|meeting|会議は九時からです。|The meeting starts at nine.
+w 理由|りゆう|reason|遅れた理由は何ですか。|What’s the reason you were late?
+w 事故|じこ|accident|駅の前で事故がありました。|There was an accident in front of the station.
+w 具合|ぐあい|how you feel, condition|今日は具合が悪いです。|I don’t feel well today.
+w けが|けが|injury|足にけがをしました。|I hurt my leg.
+w 注射|ちゅうしゃ|injection|注射は好きじゃありません。|I don’t like injections.
+w 治る|なおる|to get better|風邪が治りました。|My cold is gone.
+w 急に|きゅうに|suddenly|急に雨が降りました。|It suddenly started to rain.
+w やっと|やっと|at last|やっと仕事が終わりました。|I’ve finally finished work.
+w 残念|ざんねん|a pity|それは残念ですね。|That’s a shame.
+k 病|illness|やまい|ビョウ|Someone lying ill in bed, under a roof.|病気 びょうき illness;病院 びょういん hospital|びょき へいき びょうぎ|痛 疲 医
+k 院|institution|–|イン|A wall on the left, and a big building with a full roof.|病院 びょういん hospital;大学院 だいがくいん graduate school|びょいん びよういん びょうえん|完 階 員
+k 医|medicine|–|イ|An arrow 矢 inside a box. The doctor will take it out.|医者 いしゃ doctor;医学 いがく medical science|いしや ぎしゃ いっしゃ|区 矢 匹
+k 者|person|もの|シャ|Someone working on the earth 土 under the sun 日.|医者 いしゃ doctor;学者 がくしゃ scholar|いしゅ いさ いじゃ|著 考 老
+k 体|body|からだ|タイ|A person 人 and a root 本. Your body is your root.|体 からだ body;体重 たいじゅう body weight|がらだ からた かだら|休 本 何
+k 薬|medicine, drug|くすり|ヤク|Grass on top of 楽, “ease”. Herbs that make you feel better.|薬 くすり medicine;薬局 やっきょく pharmacy|ぐすり くつり くさり|楽 葉 菜
+k 急|hurry, sudden|いそ(ぐ)|キュウ|There’s a heart 心 at the bottom, and it’s beating fast.|急ぐ いそぐ to hurry;急に きゅうに suddenly|いぞぐ きゅうぐ およぐ|意 悪 息
+k 早|early|はや(い)|ソウ|The sun 日 has only just come up over the grass.|早い はやい early;早く はやく early, soon|ばやい はよい おそい|草 昼 千
+g 〜んです|plain form + んです (な after a noun or な-adjective)|Explains a situation, or asks for the story behind what you see.|Don’t add it to plain facts. もう食べたんです sounds like you’re explaining why you aren’t hungry.
+x すみません、電車が遅れたんです。|I’m sorry, the train was late.
+x どうしたんですか。|What happened?
+x 今日は休みなんです。|I’m off today, you see.
+f 「どうして食べないんですか。」「おなかが痛い（　）。」|“Why aren’t you eating?” “My stomach hurts.”|んです;なんです;でした|痛い is an い-adjective, so add んです straight to it. な is only for nouns and な-adjectives.
+g 〜ので|plain form + ので (な after a noun or な-adjective)|Gives a reason. It’s softer and more polite than から.|Good for excuses and requests at work. With a noun it becomes なので: 病気なので.
+x 熱があるので、今日は休みます。|I have a fever, so I’m staying home today.
+x 用事があるので、先に帰ります。|I have something to do, so I’ll leave before you.
+x 明日は試験なので、早く寝ます。|I have an exam tomorrow, so I’m going to bed early.
+f 雨（　）、タクシーで行きます。|It’s raining, so I’ll take a taxi.|なので;ので;だので|雨 is a noun, so it needs な before ので.
+g 〜し、〜し|plain form + し|Gives more than one reason, or lists good and bad points.|One し is fine too. It hints that you have more reasons.
+x 安いし、おいしいし、よく行きます。|It’s cheap and it’s tasty, so I go often.
+x 頭も痛いし、熱もあるし、今日は帰ります。|I have a headache and a fever, so I’m going home.
+x この部屋は静かだし、駅からも近いです。|This room is quiet, and it’s near the station too.
+f この店は安い（　）、おいしいです。|This place is cheap, and the food’s good.|し;や;も|し links two points about the same thing. や only links nouns.
+g 〜のに|plain form + のに (な after a noun or な-adjective)|Even though. The result isn’t what you expected, and you’re surprised or disappointed.|You can’t ask or tell someone to do something after のに. Use 〜けど there.
+x 薬を飲んだのに、治りません。|I took the medicine, but I’m not getting better.
+x 急いだのに、間に合いませんでした。|I hurried, and I still wasn’t in time.
+x 日曜日なのに、仕事があります。|It’s Sunday, and I still have work.
+f 早く起きた（　）、遅れました。|I got up early, and I was still late.|のに;ので;し|The result is the opposite of what you’d expect, so のに.
+b すみません、遅くなりました。|I’m sorry I’m late.
+a どうしたんですか。|What happened?
+b 事故があったので、電車が止まったんです。|There was an accident, so the train stopped.
+a それは大変でしたね。会議はもう終わりましたよ。|That must have been hard. The meeting’s already over.
+b えっ、早く家を出たのに、残念です。|Oh no, and I left home early. That’s a shame.
+a 大丈夫ですよ。昼ご飯のあとで、ゆっくり話しましょう。|It’s all right. Let’s talk properly after lunch.
+q Why was she late?|The train stopped;She got up late;She was ill|She says 電車が止まったんです, “the train stopped”.
+o It’s cheap and it’s near, so I go often.|安いし 近[ちか]いし よく 行きます|近[ちか]いし安いしよく行きます
+o I took the medicine, but my head hurts.|薬を 飲んだのに 頭が 痛いです
+o I have something to do, so I’ll go home early.|用事が ある ので 早く 帰ります
+r A message to the boss|部長、おはようございます。田中です。昨日の夜から熱があって、頭も痛いです。これから病院へ行くので、今日は会社を休みます。午後の会議の資料は、鈴木さんに送りました。よろしくお願いします。|田中さんは、このあと何をしますか。|病院へ行きます;会社へ行きます;会議に出ます;資料を作ります|これから病院へ行く tells you what comes next. The documents are already sent.|Good morning. This is Tanaka. I’ve had a fever since last night, and my head hurts too. I’m going to the hospital now, so I’ll take today off. I’ve sent the documents for this afternoon’s meeting to Suzuki. Thank you.
+e Reading kanji|父は<u>医者</u>です。|いしゃ;いっしゃ;いしゅ;ぎしゃ|医者 is いしゃ, “doctor”.
+e Writing in kanji|<u>くすり</u>を飲みましたか。|薬;楽;草;菜|薬 has grass on top of 楽.
+e Choosing the word|走ったので、電車に（　）。|間に合いました;遅れました;治りました;急ぎました|You ran, so you were in time: 間に合いました.
+e Grammar|昨日は寒かった（　）、コートを着ませんでした。|のに;ので;から;し|Cold, but no coat. That’s unexpected, so のに.
+e Same meaning|<u>やっと仕事が終わりました。</u>|長い時間がかかって、仕事が終わりました。;すぐに仕事が終わりました。;仕事はまだ終わりません。;仕事は明日終わります。|やっと means it took a long time, and now it’s done.
+
+= what-you-can-do|What you can do|Talk about what you can do now, and what you couldn’t do before.|Say what you can do;Say what you can see and hear;Say “only”, when it isn’t enough|The new verb form here, 読める and 食べられる, is one of the most tested things in N4. Say each one aloud.
+w 練習する|れんしゅうする|to practise|毎日、ピアノを練習します。|I practise the piano every day.
+w 簡単|かんたん|easy, simple|この問題は簡単です。|This question is easy.
+w 複雑|ふくざつ|complicated|この地図は複雑です。|This map is complicated.
+w 絵|え|picture, drawing|きれいな絵ですね。|That’s a beautiful picture.
+w 漫画|まんが|comics, manga|弟は漫画が好きです。|My little brother likes comics.
+w 声|こえ|voice|声が小さいです。|Your voice is quiet.
+w 音|おと|sound|車の音がします。|I can hear a car.
+w 景色|けしき|view, scenery|山の景色はきれいです。|The mountain scenery is beautiful.
+w 美術館|びじゅつかん|art museum|美術館で絵を見ました。|I saw pictures at an art museum.
+w 最近|さいきん|recently|最近、忙しいです。|I’ve been busy recently.
+w 全然|ぜんぜん|not at all|全然分かりません。|I don’t understand at all.
+w 機会|きかい|chance|日本人と話す機会がありません。|I have no chance to talk with Japanese people.
+k 歌|song, sing|うた, うた(う)|カ|On the right, 欠 is someone with their mouth wide open.|歌 うた song;歌手 かしゅ singer|うだ うった おと|欠 飲 歓
+k 楽|fun, ease|たの(しい)|ガク, ラク|A drum on a wooden 木 stand. Music is fun.|楽しい たのしい fun;音楽 おんがく music|だのしい たのい うれしい|薬 築 果
+k 音|sound|おと|オン|Something standing 立 on the sun 日 and making a noise.|音 おと sound;音楽 おんがく music|おど うた こえ|暗 意 昔
+k 画|picture|–|ガ, カク|A picture in a frame, with a line across the top.|映画 えいが film;計画 けいかく plan|えか えいか えいかく|面 田 由
+k 映|reflect, project|うつ(る)|エイ|The sun 日 throws its light on something in the centre 央.|映画 えいが film;映画館 えいがかん cinema|えか えいか えいかく|英 決 明
+k 漢|China, kanji|–|カン|Water on the left. The Han was a river in China.|漢字 かんじ kanji|がんじ かんし かじ|難 満 濃
+k 字|letter, character|–|ジ|A child 子 under a roof, learning to write letters.|字 じ letter;漢字 かんじ kanji|し ず ぢゅ|学 子 安
+k 写|copy, take a photo|うつ(す)|シャ|A cover on top, and something being copied underneath.|写真 しゃしん photo;写す うつす to copy|しゃじん さしん しゃっしん|与 号 軍
+k 真|true, real|ま|シン|Ten 十 eyes 目 on a table. So many eyes see the truth.|写真 しゃしん photo;真ん中 まんなか the very middle|しゃじん さしん しゃっしん|直 具 置
+g 〜えます、〜られます|読む → 読める, 食べる → 食べられる, する → できる, 来る → 来られる|Says what you can do.|What you can do usually takes が, not を: 漢字が読めます.
+x 漢字が百ぐらい読めます。|I can read about a hundred kanji.
+x ラナさんはピアノが弾けます。|Rana can play the piano.
+x この魚は食べられますか。|Can you eat this fish?
+f 日本語の歌が（　）か。|Can you sing Japanese songs?|歌えます;歌います;歌られます|歌う ends in う, so it becomes 歌える. Only る verbs take られる.
+g 見えます・聞こえます|place から + thing が + 見えます|You can see or hear something without trying.|見られます is different. It means you get the chance to see something, like a film.
+x ここから海が見えます。|You can see the sea from here.
+x 隣の部屋から歌が聞こえます。|I can hear singing from the next room.
+x 声が小さくて、聞こえません。|Your voice is too quiet, and I can’t hear you.
+f 窓から山が（　）。|You can see the mountains from the window.|見えます;見ます;見せます|The mountains come into view by themselves, so 見えます.
+g 〜しか〜ない|noun or amount + しか + a negative verb|Only, and it isn’t enough.|だけ is neutral. しか〜ない says you wanted more. The verb must be negative.
+x 千円しかありません。|I only have a thousand yen.
+x ひらがなしか読めません。|I can only read hiragana.
+x 昨日は三時間しか寝ませんでした。|I only slept three hours last night.
+f 教室に学生が二人しか（　）。|There are only two students in the classroom.|いません;います;あります|しか always goes with a negative, even though English uses “there are”.
+g 〜ようになりました|dictionary form or 〜える form + ようになる|Something changed. You can do it now, or you do it now.|It takes time and effort. For a sudden change, use 〜くなる or 〜になる.
+x 日本語が話せるようになりました。|I can speak Japanese now.
+x 毎日練習して、泳げるようになりました。|I practised every day, and now I can swim.
+x 最近、野菜を食べるようになりました。|Lately I’ve started eating vegetables.
+f 漢字が少し（　）ようになりました。|I can read some kanji now.|読める;読めて;読んだ|Before ように, use the plain form that ends in る: 読める.
+a ラナさん、日本の漫画は読めますか。|Rana, can you read Japanese comics?
+b はい。でも、簡単な漫画しか読めません。|Yes, but only easy ones.
+a すごいですね。いつから読めるようになったんですか。|That’s great. When did you start being able to read them?
+b 三か月ぐらい前からです。毎日少し練習しました。|About three months ago. I practised a little every day.
+a 日曜日に、美術館で漫画の絵が見られますよ。いっしょに行きませんか。|On Sunday you can see comic art at the museum. Shall we go together?
+b 本当ですか。行きたいです。|Really? I’d love to.
+q What can Rana read?|Only easy comics;Any comic;No comics yet|She says 簡単な漫画しか読めません.
+o You can see the sea from my room.|私の 部屋から 海が 見えます
+o I can only read easy kanji.|簡単な 漢字 しか 読めません
+o I can ride a bicycle now.|自転車に 乗れる ように なりました
+r A poster for a class|夏のピアノ教室。七月の土曜日、午前十時から十二時まで。初めての人でも大丈夫です。八月には、簡単な歌が一つ弾けるようになります。一回千五百円です。家にピアノがない人も、教室で練習できます。六月三十日までに電話してください。|ピアノ教室について、正しいものはどれですか。|初めての人も習えます;ピアノがない人は習えません;日曜日に習います;六月に始まります|初めての人でも大丈夫です: beginners are welcome.|Summer piano class. Saturdays in July, from 10 a.m. to 12. Beginners are welcome. By August you’ll be able to play one easy song. 1,500 yen each time. If you have no piano at home, you can practise in the classroom. Please call by 30 June.
+e Reading kanji|きれいな<u>写真</u>ですね。|しゃしん;しゃじん;さしん;しゃっしん|写真 is しゃしん, “photo”.
+e Writing in kanji|友達と<u>えいが</u>を見ました。|映画;英画;映字;英語|映画 is “film”. 英 is the kanji for English.
+e Choosing the word|山の上から見る（　）はとてもきれいです。|景色;機会;練習;声|You look at scenery: 景色.
+e Grammar|お金が五百円（　）ありません。|しか;だけ;まで;から|A negative verb with an amount that isn’t enough: しか.
+e Same meaning|<u>この問題は複雑です。</u>|この問題は簡単じゃありません。;この問題は短いです。;この問題は古いです。;この問題は易しいです。|複雑 is “complicated”, the opposite of 簡単.
+
+= try-it-and-see|Try it and see|Try new food, say how it looks and say when it’s too much.|Say you’ll try something;Say something is too much;Say how something looks|Four short endings in this lesson all fix onto a verb or an adjective. Watch what drops off first.
+w 味|あじ|taste|味はどうですか。|How does it taste?
+w 匂い|におい|smell|いい匂いがします。|Something smells good.
+w 甘い|あまい|sweet|このケーキは甘いです。|This cake is sweet.
+w 辛い|からい|spicy, hot|辛[から]い料理は食べられません。|I can’t eat spicy food.
+w 苦い|にがい|bitter|この薬は苦いです。|This medicine is bitter.
+w 柔らかい|やわらかい|soft, tender|柔らかいパンが好きです。|I like soft bread.
+w 硬い|かたい|hard, tough|この肉は硬いです。|This meat is tough.
+w 焼く|やく|to grill, to bake|魚を焼きます。|I’ll grill the fish.
+w 珍しい|めずらしい|rare, unusual|珍しい果物ですね。|That’s an unusual fruit.
+w 皿|さら|plate|お皿を三枚出してください。|Please get out three plates.
+w 注文する|ちゅうもんする|to order|ケーキを注文しました。|I ordered a cake.
+w 十分|じゅうぶん|enough|これで十分[じゅうぶん]です。|This is enough.
+k 味|taste|あじ|ミ|A mouth 口, and 未, “not yet”. You haven’t tasted it yet.|味 あじ taste;意味 いみ meaning|あし あち かじ|妹 末 和
+k 肉|meat|–|ニク|The ribs of an animal, seen from the front.|肉 にく meat;牛肉 ぎゅうにく beef|にぐ みく しお|内 円 向
+k 魚|fish|さかな|ギョ|A head, a body with scales, and four drops for a tail.|魚 さかな fish;金魚 きんぎょ goldfish|さがな ざかな さかだ|黒 鳥 馬
+k 茶|tea|–|チャ|Leaves on top, a roof, and a tree 木 underneath.|お茶 おちゃ tea;茶色 ちゃいろ brown|おちや おじゃ おさ|菜 薬 余
+k 飯|cooked rice, meal|めし|ハン|Food 食 on the left. On the right, someone leaning in to eat it.|ご飯 ごはん rice, meal;朝ご飯 あさごはん breakfast|ごばん こはん ごめし|飲 館 反
+k 料|fee, ingredients|–|リョウ|Rice 米 next to a measuring scoop 斗.|料理 りょうり cooking;料金 りょうきん fee|りょり りゅうり ろうり|科 米 精
+k 理|reason, logic|–|リ|A king 王 puts his village in order.|料理 りょうり cooking;理由 りゆう reason|りょり りゅうり ろうり|里 野 現
+k 菜|vegetable|な|サイ|Grass on top, and a hand picking from a tree 木.|野菜 やさい vegetables|やざい のさい やさ|茶 薬 采
+k 特|special|–|トク|A cow 牛 outside a temple 寺. That’s special.|特別 とくべつ special;特に とくに especially|どくべつ とっべつ とくべち|待 持 時
+g 〜てみます|て form + みる|Try something and see what it’s like.|みる stays in kana here. It has nothing to do with looking.
+x 一度食べてみます。|I’ll try it once.
+x この服を着てみてもいいですか。|May I try these clothes on?
+x 分からないので、先生に聞いてみます。|I don’t know, so I’ll ask the teacher.
+f 新しい店へ（　）みませんか。|Shall we try the new place?|行って;行き;行った|みる follows the て form: 行ってみる.
+g 〜すぎます|ます form without ます + すぎる. Adjectives drop い or な: 高すぎる|Too much.|It’s nearly always a complaint. For “very good”, use とても.
+x 昨日、食べすぎました。|I ate too much yesterday.
+x この料理は辛[から]すぎます。|This dish is too spicy.
+x 買いすぎて、お金がありません。|I bought too much, and now I have no money.
+f このコーヒーは（　）すぎます。|This coffee is too bitter.|苦[にが];苦い;苦く|The い drops off before すぎる: 苦い becomes 苦すぎる.
+g 〜やすい、〜にくい|ます form without ます + やすい or にくい|Easy to do, or hard to do.|It changes like any い-adjective: 読みやすくて, 読みにくかった.
+x この本は読みやすいです。|This book is easy to read.
+x この肉は硬くて、食べにくいです。|This meat is tough and hard to eat.
+x 先生の説明は分かりやすかったです。|The teacher’s explanation was easy to follow.
+f この靴は軽くて、（　）です。|These shoes are light and easy to walk in.|歩きやすい;歩いてやすい;歩くやすい|歩きます without ます is 歩き. Then add やすい.
+g 〜そうです (looks)|おいしい → おいしそう, 元気な → 元気そう, 降ります → 降りそう|It looks that way to you, before you know for sure.|いい becomes よさそう. Don’t use it for things you can plainly see, like きれい.
+x おいしそうですね。|That looks tasty.
+x 雨が降りそうです。|It looks like rain.
+x 田中さんは忙しそうです。|Tanaka looks busy.
+f このケーキはとても（　）ですね。|This cake looks really sweet.|甘そう;甘いそう;甘くそう|Drop the い first. 甘いそうです means “I hear it’s sweet”.
+a このスープ、ちょっと飲んでみませんか。|Would you like to try this soup?
+b 赤いですね。辛[から]そうです。|It’s red. It looks spicy.
+a 大丈夫ですよ。あまり辛[から]くないです。|Don’t worry. It isn’t very spicy.
+b じゃ、少しだけ。あ、おいしいです。でも、熱すぎますね。|Just a little, then. Oh, it’s good. But it’s too hot.
+a このスプーンを使ってみてください。飲みやすいですよ。|Try this spoon. It’s easier.
+b ありがとうございます。もう一つ注文してもいいですか。|Thank you. May I order another one?
+q What was the problem with the soup?|It was too hot;It was too spicy;It was too sweet|She says 熱すぎます. It isn’t very spicy.
+o I’ll ask the teacher tomorrow.|明日 先生に 聞いて みます|先生に明日聞いてみます
+o This pen is hard to write with.|この ペンは 書[か]き にくい です
+o It looks like it’s going to rain this afternoon.|午後は 雨が 降[ふ]り そう です
+r A new restaurant|先週、駅の前の新しいレストランへ行ってみました。特別料理は魚でした。とても柔らかくて、食べやすかったです。野菜も新しくて、おいしかったです。でも、デザートは私には甘すぎました。店は少し狭いですが、料理が安いので、また行きたいです。|この人は、何がよくなかったと言っていますか。|デザート;魚;野菜;料理の値段|デザートは甘すぎました. Everything else was good.|Last week I tried the new restaurant in front of the station. The special was fish. It was very tender and easy to eat. The vegetables were fresh and good too. But the dessert was too sweet for me. The place is a little small, but the food is cheap, so I want to go again.
+e Reading kanji|この<u>料理</u>は母が作りました。|りょうり;りょり;りゅうり;ろうり|料理 is りょうり, with a long りょう.
+e Writing in kanji|毎日<u>やさい</u>を食べます。|野菜;夜菜;野茶;野薬|野菜 is “field” plus “greens”.
+e Choosing the word|砂糖を入れないコーヒーは（　）です。|苦い;甘い;硬い;珍しい|No sugar, so it’s bitter: 苦い.
+e Grammar|この漢字は（　）にくいです。|書[か]き;書く;書いて;書いた|にくい follows the ます form without ます: 書き.
+e Usage|Which sentence uses 珍しい correctly?|この町では、雪は珍しいです。;今日は珍しいので、寝ます。;珍しい水を毎日飲みます。;友達に珍しく会いましょう。|珍しい means something doesn’t happen often. Snow can be rare in a town.
+
+= getting-ready|Getting ready|Plan a trip, prepare for it and say what’s already done.|Say what you’ll do beforehand;Say what’s ready;Talk about fixed plans|Three of these patterns use the て form. If yours is shaky, look at the te form guide first.
+w 用意する|よういする|to get ready|飲み物を用意しました。|I got the drinks ready.
+w 予定|よてい|plan, schedule|明日の予定は何ですか。|What are your plans for tomorrow?
+w 計画|けいかく|plan|旅行の計画を話しましょう。|Let’s talk about the plan for the trip.
+w 決める|きめる|to decide|行く日を決めました。|We decided on the day.
+w 出発する|しゅっぱつする|to leave, to set off|七時に出発します。|We leave at seven.
+w 空港|くうこう|airport|空港まで一時間です。|It’s an hour to the airport.
+w 旅館|りょかん|Japanese inn|古い旅館に泊まりました。|We stayed at an old inn.
+w 受付|うけつけ|reception|受付で名前を書いてください。|Please write your name at reception.
+w 財布|さいふ|wallet|財布を忘れました。|I forgot my wallet.
+w 地下鉄|ちかてつ|underground, subway|地下鉄で行きます。|I’ll go by subway.
+w 途中|とちゅう|on the way|途中でパンを買いました。|I bought some bread on the way.
+w 貼る|はる|to stick, to put up|封筒に切手を貼ります。|I’ll put a stamp on the envelope.
+k 旅|trip|たび|リョ|People walking behind a flag, like a tour group.|旅行 りょこう trip;旅館 りょかん Japanese inn|りょうこう りょこ たびこう|族 放 派
+k 館|large building|やかた|カン|Food 食 and an official building. Somewhere big that looks after you.|図書館 としょかん library;旅館 りょかん Japanese inn|とうしょかん としょがん としょうかん|飯 飲 官
+k 地|ground|–|チ, ジ|Earth 土, with a snake 也 crossing it.|地図 ちず map;地下鉄 ちかてつ subway|じず ちと ちずう|池 他 土
+k 図|drawing, plan|はか(る)|ズ, ト|A plan drawn inside a square sheet of paper.|地図 ちず map;図書館 としょかん library|じず ちと ちずう|国 因 回
+k 持|hold, have|も(つ)|ジ|A hand on the left, holding something from the temple 寺.|持つ もつ to hold, to have;気持ち きもち feeling|まつ うつ もっつ|待 特 時
+k 用|use, task|もち(いる)|ヨウ|A fence you can use to keep things in.|用事 ようじ something to do;用意 ようい preparation|ようし よじ もちじ|月 角 同
+k 使|use|つか(う)|シ|A person 人 using a tool.|使う つかう to use;大使館 たいしかん embassy|づかう つがう かう|便 仕 作
+k 意|mind, meaning|–|イ|A sound 音 above a heart 心. What your heart says.|意味 いみ meaning;意見 いけん opinion|いあじ いび うみ|音 悪 億
+g 〜ておきます|て form + おく|Do something ahead of time.|In speech it shrinks to 〜とく: 買っとく.
+x 飲み物を買っておきます。|I’ll buy the drinks beforehand.
+x 旅行の前に、地図を見ておきます。|I’ll look at the map before the trip.
+x ホテルを予約しておきました。|I’ve booked the hotel.
+f 友達が来る前に、部屋を掃除して（　）。|I’ll clean the room before my friend comes.|おきます;あります;みます|You’re preparing for later, so 〜ておきます.
+g 〜てあります|て form of something you do + ある|Someone did it on purpose, and it’s still that way.|The thing takes が: 地図がはってあります. You don’t say who did it.
+x 壁に地図がはってあります。|There’s a map up on the wall.
+x 机の上に切符が置いてあります。|The tickets are on the desk, ready to go.
+x かばんに名前が書いてありますか。|Is there a name on the bag?
+f 切符はもう買って（　）。|The tickets are already bought.|あります;みます;いきます|They’re bought and ready now: 〜てあります.
+g 〜予定です|dictionary form + 予定です, or noun + の予定です|A plan that’s fixed.|つもり is what you have in mind. 予定 is what’s on the calendar.
+x 三月に卒業する予定です。|I’m due to graduate in March.
+x 飛行機は十時に出発する予定です。|The plane is due to leave at ten.
+x 会議は三時からの予定です。|The meeting is planned for three.
+f 来週、大阪へ（　）予定です。|I’m due to go to Osaka next week.|行く;行き;行って|予定 works like a noun, so the plain form goes in front: 行く.
+g 〜ことにしました|dictionary form or ない form + ことにする|You decided it yourself.|If someone else decided, it’s ことになりました. That’s in lesson 6.
+x 毎朝走ることにしました。|I’ve decided to run every morning.
+x 今年は国へ帰らないことにしました。|I’ve decided not to go home this year.
+x 地下鉄で行くことにしました。|I decided to take the subway.
+f 明日から、甘い物を（　）ことにしました。|I’ve decided not to eat sweets from tomorrow.|食べない;食べなく;食べて|ことにする follows a plain form, and “not eat” is 食べない.
+a 旅行の用意はできましたか。|Are you ready for the trip?
+b はい。旅館も予約してあります。|Yes. The inn’s booked too.
+a 空港まで、どうやって行きますか。|How will you get to the airport?
+b 地下鉄で行くことにしました。タクシーは高いので。|I decided to take the subway. Taxis are expensive.
+a 何時に出発する予定ですか。|What time do you plan to leave?
+b 朝の六時です。だから、今夜、荷物を用意しておきます。|Six in the morning. So I’ll get my luggage ready tonight.
+q How will she get to the airport?|By subway;By taxi;By bus|She says 地下鉄で行くことにしました.
+o I’ll put the drinks in the fridge beforehand.|飲み物を 冷蔵庫に 入れて おきます|冷蔵庫に飲み物を入れておきます
+o There’s a name on the bag.|かばんに 名前が 書いて あります|名前がかばんに書いてあります
+o I’ve decided to travel alone.|一人で 旅行する ことに しました
+r A plan for Kyoto|京都旅行の予定です。土曜日の朝八時に東京駅を出発します。切符は私が買っておきました。昼ご飯は電車の中で食べるので、駅で買っておいてください。旅館には三時から入[はい]れます。その前に、お寺を二つ見る予定です。雨が降ったら、美術館へ行くことにします。|昼ご飯はどうしますか。|駅で買って、電車で食べます;旅館で食べます;お寺の近くで食べます;電車の中で買います|電車の中で食べるので、駅で買っておいてください.|Here’s the plan for Kyoto. We leave Tokyo Station at eight on Saturday morning. I’ve bought the tickets. We’ll eat lunch on the train, so please buy yours at the station. We can check in at the inn from three. Before that, we plan to see two temples. If it rains, we’ll go to the art museum.
+e Reading kanji|<u>地図</u>を持っていますか。|ちず;ちと;じず;ちずう|地図 is ちず, “map”.
+e Writing in kanji|この辞書を<u>つかって</u>ください。|使って;仕って;便って;作って|使う has a person using a tool. 便 is “convenient”.
+e Choosing the word|飛行機に乗るので、（　）へ行きます。|空港;旅館;受付;途中|Planes leave from an airport: 空港.
+e Grammar|壁にきれいな絵が（　）。|かけてあります;かけておきます;かけています;かけます|With が and someone else’s work, the result is 〜てあります.
+e Same meaning|<u>来月、引っ越すことにしました。</u>|来月引っ越すと決めました。;来月引っ越したことがあります。;来月引っ越さなければなりません。;来月引っ越したいと言いました。|ことにしました means you decided.
+
+= things-go-wrong|Things go wrong|Say what broke, what you lost and what isn’t done yet.|Admit a mistake;Say something is broken or open;Say you haven’t done it yet|Many Japanese verbs come in pairs: one for what you do, and one for what just happens. This lesson shows you how to tell them apart.
+w 割れる|われる|to break (glass, plates)|窓が割れました。|The window broke.
+w 壊れる|こわれる|to break, to stop working|テレビが壊れました。|The TV broke.
+w 落とす|おとす|to drop|携帯電話を落としました。|I dropped my phone.
+w なくす|なくす|to lose|鍵をなくしました。|I lost my key.
+w 汚れる|よごれる|to get dirty|靴が汚れました。|My shoes got dirty.
+w 消える|きえる|to go out, to disappear|電気が消えました。|The light went out.
+w 失敗する|しっぱいする|to fail, to get it wrong|料理に失敗しました。|My cooking went wrong.
+w 謝る|あやまる|to apologise|友達に謝りました。|I apologised to my friend.
+w 修理する|しゅうりする|to repair|自転車を修理します。|I’ll repair the bicycle.
+w 警察|けいさつ|police|警察に電話しました。|I called the police.
+w 恥ずかしい|はずかしい|embarrassed|とても恥ずかしかったです。|I was so embarrassed.
+w 冷蔵庫|れいぞうこ|fridge|冷蔵庫に牛乳があります。|There’s milk in the fridge.
+k 開|open|あ(ける), ひら(く)|カイ|Two hands pulling open a gate 門.|開ける あける to open;開く あく to open by itself|かける はける うける|閉 問 間
+k 止|stop|と(まる), と(める)|シ|A foot standing still.|止まる とまる to stop;止める とめる to stop something|どまる とめる しまる|上 正 山
+k 切|cut|き(る)|セツ|Seven 七 cuts with a sword 刀.|切る きる to cut;切手 きって stamp|ぎる きいる ける|刀 功 初
+k 洗|wash|あら(う)|セン|Water on the left. First 先, wash your hands.|洗う あらう to wash;お手洗い おてあらい toilet|はらう あろう わらう|先 流 注
+k 始|begin|はじ(まる), はじ(める)|シ|A woman 女 and a platform 台. She steps up, and it begins.|始まる はじまる to begin;始める はじめる to begin something|はしまる しまる はじめる|治 好 妹
+k 終|end|お(わる)|シュウ|A thread, and winter 冬. Winter ends the year.|終わる おわる to end;終わり おわり the end|かわる おわりる まわる|冬 給 経
+k 起|get up, happen|お(きる), お(こす)|キ|You run 走 as soon as you’re up.|起きる おきる to get up;起こす おこす to wake someone|おぎる いきる できる|走 越 足
+k 集|gather|あつ(まる), あつ(める)|シュウ|Birds gathered at the top of a tree 木.|集める あつめる to collect;集まる あつまる to gather|あづめる あためる はじめる|進 雑 準
+g 開ける・開く|thing を 開ける (you do it), thing が 開く (it happens)|Pairs of verbs: one for what you do, one for what happens.|Learn them together: 閉める and 閉まる, 消す and 消える, 落とす and 落ちる, 始める and 始まる.
+x ドアを開けます。|I open the door.
+x ドアが開[あ]きます。|The door opens.
+x 急に電気が消えました。|The light suddenly went out.
+f 風で窓（　）閉まりました。|The window closed in the wind.|が;を;に|Nobody closed it. 閉まる is the “it happens” verb, so が.
+g 〜ています (a result)|て form of an “it happens” verb + いる|Something happened, and you can still see the result.|窓が開いています means the window is open. It isn’t opening now.
+x コップが割れています。|The glass is broken.
+x エアコンが壊れています。|The air conditioner is broken.
+x シャツが汚れていますよ。|Your shirt is dirty.
+f あ、財布が（　）いますよ。|Look, there’s a wallet on the ground.|落ちて;落として;落ちた|The wallet is lying there, so use 落ちる: 落ちています.
+g 〜てしまいました|て form + しまう|Something you regret, or something completely finished.|Friends say 〜ちゃった: 忘れちゃった.
+x 電車に傘を忘れてしまいました。|I left my umbrella on the train.
+x コップを落としてしまいました。|I dropped the glass.
+x 宿題は全部やってしまいました。|I’ve finished all my homework.
+f すみません、約束を忘れて（　）。|I’m sorry, I forgot our appointment.|しまいました;おきました;ありました|You regret it, so 〜てしまいました.
+g まだ〜ていません|まだ + て form + いません|Not yet.|Don’t use the past here. “I haven’t eaten yet” is まだ食べていません, not 食べませんでした.
+x まだ宿題をしていません。|I haven’t done my homework yet.
+x 会議はまだ始まっていません。|The meeting hasn’t started yet.
+x 昼ご飯はまだ食べていません。|I haven’t had lunch yet.
+f 「もう薬を飲みましたか。」「いいえ、まだ（　）。」|“Have you taken your medicine?” “No, not yet.”|飲んでいません;飲みませんでした;飲みました|まだ goes with 〜ていません when you still plan to do it.
+b すみません、お皿を割ってしまいました。|I’m sorry, I’ve broken a plate.
+a 大丈夫ですか。手を切っていませんか。|Are you all right? You haven’t cut your hand?
+b はい、大丈夫です。本当にすみません。|I’m fine. I’m really sorry.
+a いいですよ。あれ、台所の電気が消えていますね。|It’s OK. Oh, the kitchen light is off.
+b はい。昨日から壊れているんです。まだ修理していません。|Yes. It’s been broken since yesterday. I haven’t fixed it yet.
+a じゃ、いっしょに直しましょう。|Let’s fix it together, then.
+q What’s wrong in the kitchen?|The light is broken;The window is open;The fridge is dirty|She says 昨日から壊れているんです about the light.
+o I’ve lost my key.|鍵を なくして しまい ました
+o The train hasn’t come yet.|電車は まだ 来て いません|まだ電車は来ていません
+o The window in this room is open.|この 部屋の 窓が 開[あ]いて います
+r A lost phone|昨日の夜、駅から家へ帰る途中で、携帯電話を落としてしまいました。色は黒で、右の角が少し割れています。警察へ行きましたが、まだ見つかっていません。見つけた人は、下の番号に電話してください。よろしくお願いします。|携帯電話は今、どうなっていますか。|まだ見つかっていません;警察にあります;家にあります;修理しています|まだ見つかっていません: it hasn’t been found yet.|Last night I dropped my phone on the way home from the station. It’s black, and the right corner is a little cracked. I went to the police, but it hasn’t been found yet. If you find it, please call the number below. Thank you.
+e Reading kanji|会議は九時に<u>始まります</u>。|はじまります;しまります;とまります;きまります|始まる is はじまる, “to begin”.
+e Writing in kanji|手を<u>あらって</u>ください。|洗って;先って;流って;注って|洗 has water on the left and 先 on the right.
+e Choosing the word|友達のカメラを落としてしまったので、（　）。|謝りました;消えました;汚れました;割れました|You dropped a friend’s camera, so you apologise.
+e Grammar|窓が開[あ]いて（　）から、寒いです。|います;あります;おきます;みます|開く is an “it happens” verb, so the result is 〜ています.
+e Same meaning|<u>テレビが壊れてしまいました。</u>|今、テレビを見ることができません。;新しいテレビを買いました。;テレビを消しました。;テレビが汚れました。|A broken TV is one you can’t watch.

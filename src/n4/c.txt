@@ -1,0 +1,290 @@
+= make-and-let|Make and let|Talk about what your parents made you do, and what they let you do.|Say who made whom do something;Ask for permission politely;Say what you want someone else to do|“Make” and “let” are the same form in Japanese. The rest of the sentence tells you which one it is.
+w 両親|りょうしん|parents|両親は田舎に住んでいます。|My parents live in the countryside.
+w 教育|きょういく|education|子どもの教育は大切です。|Children’s education is important.
+w 習慣|しゅうかん|habit, custom|早く起きる習慣があります。|I have a habit of getting up early.
+w 厳しい|きびしい|strict|この学校は厳しいです。|This school is strict.
+w 優しい|やさしい|kind|母は優しいです。|My mother is kind.
+w 自由|じゆう|free, freedom|自由な時間がほしいです。|I want some free time.
+w 世話をする|せわをする|to take care of|犬の世話をします。|I take care of the dog.
+w 片付ける|かたづける|to tidy up|机の上を片付けました。|I tidied my desk.
+w 運ぶ|はこぶ|to carry|いすを運んでください。|Please carry the chairs.
+w 泣く|なく|to cry|赤ちゃんが泣いています。|The baby is crying.
+w 笑う|わらう|to laugh, to smile|みんなが笑いました。|Everyone laughed.
+w 反対する|はんたいする|to be against|父は留学に反対しました。|My father was against me studying abroad.
+k 親|parent|おや|シン|Standing 立 on a tree 木 and looking 見. Parents watching over you.|両親 りょうしん parents;親切 しんせつ kind|りょしん りょうおや りょうじん|新 視 覚
+k 兄|older brother|あに|ケイ, キョウ|A big mouth 口 on legs. He gives the orders.|兄 あに older brother;お兄さん おにいさん someone’s older brother|あね おに おとうと|児 元 見
+k 弟|younger brother|おとうと|ダイ|A boy with a bow, still learning to use it.|弟 おとうと younger brother;兄弟 きょうだい brothers and sisters|おとおと いもうと おとと|第 引 弓
+k 姉|older sister|あね|シ|A woman 女 who goes to the market 市.|姉 あね older sister;お姉さん おねえさん someone’s older sister|あに おね いもうと|妹 始 市
+k 妹|younger sister|いもうと|マイ|A woman 女 who is not yet 未 grown up.|妹 いもうと younger sister|おとうと いもと あね|姉 味 始
+k 族|tribe, family|–|ゾク|People with one flag and one arrow 矢.|家族 かぞく family|がぞく かそく いえぞく|旅 放 知
+k 習|learn|なら(う)|シュウ|Wings 羽 over white 白. A young bird learning to fly.|習う ならう to learn;練習 れんしゅう practice|なろう わらう あらう|羽 翌 白
+k 教|teach|おし(える)|キョウ|An old hand on the left, and a stick on the right.|教える おしえる to teach;教室 きょうしつ classroom|おぼえる おしいる こたえる|考 数 者
+g 〜させます (make)|食べる → 食べさせる, 行く → 行かせる, する → させる, 来る → 来させる|Makes someone do something.|The person takes に when there’s also an を: 弟に部屋を掃除させる. With no を, the person takes を.
+x 母は弟に部屋を掃除させます。|My mother makes my brother clean his room.
+x 先生は学生に漢字を書かせました。|The teacher had the students write kanji.
+x 部長は田中さんを大阪へ行かせました。|The manager sent Tanaka to Osaka.
+f 父は私に車を（　）。|My father made me wash the car.|洗わせました;洗いました;洗われました|洗う becomes 洗わせる: う turns into わ before せる.
+g 〜させます (let)|the same form, often + てくれる or てあげる|Lets someone do what they want to do.|〜させてくれました is always “let”. Someone did you a favour.
+x 子どもに好きな本を選ばせます。|I let my child choose a book she likes.
+x 両親は私を留学させてくれました。|My parents let me study abroad.
+x 休みの日は、子どもを外で遊ばせます。|On days off, I let the children play outside.
+f 両親は私に好きな勉強を（　）くれました。|My parents let me study what I like.|させて;して;されて|する becomes させる. With くれました it means “let me”.
+g 〜させてください|させる form + てください|Please let me. A polite way to offer, or to ask for time off.|休んでください tells the other person to rest. 休ませてください asks for your own rest.
+x 私にやらせてください。|Please let me do it.
+x 今日は早く帰らせてください。|Please let me go home early today.
+x 少し考えさせてください。|Let me think about it for a bit.
+f すみません、ここで少し（　）ください。|Excuse me, please let me rest here for a moment.|休ませて;休まれて;休めて|You’re asking to rest yourself, so 休ませてください.
+g 〜てほしいです|person + に + て form + ほしい|I want someone else to do something.|For what you want to do yourself, use 〜たい. With a boss, ask with 〜ていただけませんか.
+x 弟に部屋を片付けてほしいです。|I want my brother to tidy the room.
+x 両親には長く元気でいてほしいです。|I want my parents to stay healthy for a long time.
+x たばこをやめてほしいです。|I want you to stop smoking.
+f 私は妹に手伝って（　）です。|I want my sister to help.|ほしい;たい;くれたい|Someone else does it, so 〜てほしい.
+a ラナさんのご両親は厳しかったですか。|Were your parents strict, Rana?
+b 父は少し厳しかったです。毎日、私と弟に家の手伝いをさせました。|My father was, a little. He made my brother and me help at home every day.
+a お母さんはどうでしたか。|What about your mother?
+b 母は優しかったです。私に好きなことをさせてくれました。|My mother was kind. She let me do what I liked.
+a いいですね。私も子どもに自由に選ばせたいです。でも、もっと勉強してほしいです。|That’s nice. I want to let my child choose freely too. But I also want her to study more.
+b 分かります。でも、遊ばせることも大切ですよ。|I understand. But letting them play matters too.
+q What did Rana’s father make the children do?|Help at home;Study every evening;Choose their own books|家の手伝いをさせました: he made them help at home.
+o The teacher made the students read the book.|先生は 学生に 本を 読ませ ました|学生に先生は本を読ませました
+o Please let me think for a bit.|少し 考え させて ください
+o I want my brother to come home early.|弟に 早く 帰って ほしい です
+r Two families|私の両親は、子どもの教育に厳しかったです。毎晩、二時間勉強させて、テレビは見させませんでした。でも、妻の両親は、子どもを自由に遊ばせたそうです。今、私たちには六歳の娘がいます。何を習うかは、娘に選ばせました。娘はピアノを選んで、毎日楽しそうに練習しています。|娘は、どうしてピアノを習っていますか。|自分で選んだから;お父さんが習わせたから;お母さんがピアノの先生だから;学校で習うから|娘に選ばせました: they let her choose, and she chose the piano.|My parents were strict about their children’s education. They made us study for two hours every evening and didn’t let us watch TV. But my wife’s parents let their children play freely, I hear. Now we have a six-year-old daughter. We let her choose what to learn. She chose the piano, and she practises happily every day.
+e Reading kanji|<u>妹</u>は大学生です。|いもうと;おとうと;あね;あに|妹 is いもうと, “younger sister”.
+e Writing in kanji|新しい言葉を<u>ならいます</u>。|習います;教います;学います;勉います|習う is “to learn”. 教える is “to teach”.
+e Choosing the word|母は仕事が忙しいので、私が弟の（　）をしています。|世話;習慣;自由;教育|世話をする means to take care of someone.
+e Grammar|頭が痛いので、今日は早く（　）ください。|帰らせて;帰られて;帰れて;帰りたくて|Ask to leave early with 〜させてください.
+e Same meaning|<u>母は妹に買い物をさせました。</u>|妹が買い物をしました。;母が買い物をしました。;母と妹が買い物をしました。;妹は買い物をしませんでした。|Mother gave the order, and the sister did the shopping.
+
+= respect-at-work|Respect at work|Talk about your boss, your teacher and your customers with respect.|Ask politely what someone is doing;Understand polite staff;Ask a guest to wait or sit|Respectful Japanese lifts the other person up. So never use these forms about yourself.
+w 社長|しゃちょう|company president|社長は背が高いです。|The president is tall.
+w 部長|ぶちょう|department manager|部長は今、会議です。|The manager is in a meeting now.
+w お客様|おきゃくさま|customer, guest|お客様が来ました。|A customer is here.
+w 事務所|じむしょ|office|事務所は三階です。|The office is on the third floor.
+w 工場|こうじょう|factory|兄は工場で働いています。|My brother works in a factory.
+w 資料|しりょう|documents|資料を三枚コピーしました。|I copied three pages of the documents.
+w 出席する|しゅっせきする|to attend|会議に出席します。|I’ll attend the meeting.
+w いらっしゃる|いらっしゃる|to be, go or come (respectful)|先生は教室にいらっしゃいます。|The teacher is in the classroom.
+w 召し上がる|めしあがる|to eat or drink (respectful)|コーヒーを召し上がりますか。|Would you like some coffee?
+w おっしゃる|おっしゃる|to say (respectful)|先生がそうおっしゃいました。|The teacher said so.
+w なさる|なさる|to do (respectful)|明日は何をなさいますか。|What will you do tomorrow?
+w ご覧になる|ごらんになる|to look at (respectful)|社長は資料をご覧になりました。|The president looked at the documents.
+k 仕|serve, work|つか(える)|シ|A person 人 beside a samurai 士, serving him.|仕事 しごと work;仕方 しかた way of doing|しこと じごと さごと|任 使 付
+k 事|thing, matter|こと|ジ|A hand holding a brush, writing down what happened.|仕事 しごと work;事務所 じむしょ office|しこと じごと さごと|書 争 車
+k 員|member|–|イン|A mouth 口 over a shell 貝. Shells were money, so a paid member.|会社員 かいしゃいん office worker;店員 てんいん shop assistant|かいしゃにん がいしゃいん かいしゃえん|買 貝 質
+k 主|master, main|おも, ぬし|シュ|A king 王 with a flame on his head.|ご主人 ごしゅじん someone’s husband;主に おもに mainly|ごしゅにん ごじゅじん ごしゅうじん|住 王 注
+k 計|measure, plan|はか(る)|ケイ|Say 言 the numbers up to ten 十.|時計 とけい clock;計画 けいかく plan|じけい とけ どけい|話 訂 詩
+k 工|craft, construction|–|コウ, ク|An I-beam from a building site.|工場 こうじょう factory;工事 こうじ building work|こじょう こうじょ くじょう|土 王 二
+k 場|place|ば|ジョウ|Earth 土 with the sun shining down on it.|場所 ばしょ place;会場 かいじょう venue|じょうしょ ばしょう ばところ|揚 湯 地
+k 業|business, studies|わざ|ギョウ|A stand with bells hanging from a tree 木.|授業 じゅぎょう class, lesson;工業 こうぎょう industry|じゅうぎょう じゅぎょ しゅぎょう|楽 美 葉
+k 銀|silver|–|ギン|Gold 金 that only got a good 良 mark, not the best.|銀行 ぎんこう bank;銀色 ぎんいろ silver colour|きんこう ぎんごう ぎんこ|金 鉄 飯
+g お〜になります|お + ます form without ます + になる|Speaks with respect about what someone else does.|Never use it about yourself. Short verbs like 見る, 来る and する have their own words, in the next pattern.
+x 先生はもうお帰りになりました。|The teacher has already gone home.
+x 社長は新聞をお読みになっています。|The president is reading the newspaper.
+x 何時にお出かけになりますか。|What time are you going out?
+f 部長は何時に（　）なりますか。|What time will the manager go home?|お帰りに;帰りに;お帰って|お goes in front and に after: お帰りになる.
+g いらっしゃいます・召し上がります|行く, 来る, いる → いらっしゃる; 食べる, 飲む → 召し上がる; 言う → おっしゃる; する → なさる; 見る → ご覧になる|Special respectful verbs for the things people do most.|Three have an odd ます form: いらっしゃいます, おっしゃいます, なさいます.
+x 社長はいらっしゃいますか。|Is the president in?
+x 何を召し上がりますか。|What would you like to eat?
+x 先生は何とおっしゃいましたか。|What did the teacher say?
+f どうぞ、この写真を（　）ください。|Please take a look at this photo.|ご覧;お見;ご見|見る has its own respectful word: ご覧ください.
+g 〜ていらっしゃいます|て form + いらっしゃる|The respectful version of 〜ています.|In a shop you may hear 〜ておられます. It means the same.
+x 社長は電話で話していらっしゃいます。|The president is on the phone.
+x どちらに住んでいらっしゃいますか。|Where do you live?
+x 田中さんのお母さんは、英語を教えていらっしゃいます。|Tanaka’s mother teaches English.
+f お客様が受付で待って（　）。|A customer is waiting at reception.|いらっしゃいます;おります;なさいます|It’s a customer, so lift her up: 待っていらっしゃいます. おります is for your own side.
+g お〜ください|お + ます form without ます + ください. With する verbs: ご + noun + ください|Please, said to customers and guests.|It’s more polite than 〜てください. You’ll hear it in shops, banks and stations.
+x こちらでお待ちください。|Please wait here.
+x こちらにお名前をお書きください。|Please write your name here.
+x 駅のホームでは、ご注意ください。|Please be careful on the platform.
+f どうぞ、こちらに（　）ください。|Please sit here.|お座り;座り;お座って|お + 座り + ください. There’s no て.
+b 社長はいらっしゃいますか。|Is the president in?
+a はい。今、電話で話していらっしゃいます。|Yes. He’s on the phone at the moment.
+b そうですか。この資料はもうご覧になりましたか。|I see. Has he looked at these documents yet?
+a いいえ、まだです。でも、午後の会議には出席なさいますよ。|Not yet. But he’ll be at the meeting this afternoon.
+b 分かりました。会議は何時からですか。|All right. What time does the meeting start?
+a 三時からです。こちらでお待ちになりますか。|At three. Would you like to wait here?
+q What is the president doing now?|Talking on the phone;Reading the documents;Attending a meeting|電話で話していらっしゃいます.
+o The teacher has already gone home.|先生は もう お帰りに なりました
+o What would you like to drink?|お飲み物は 何を 召し上がり ますか
+o Please write your name here.|こちらに お名前を お書き ください|お名前をこちらにお書きください
+r An announcement in a department store|お客様にお知らせします。今、七階で、世界のお菓子を売っています。珍しいお菓子がたくさんあります。四時からは、有名な料理の先生がいらっしゃいます。先生の料理をご覧になりたいお客様は、三時半までに、七階の受付にいらっしゃってください。|料理を見たい人は、どうしますか。|三時半までに七階へ行きます;四時に一階へ行きます;電話で予約します;お菓子を買います|三時半までに、七階の受付にいらっしゃってください.|An announcement for our customers. We’re selling sweets from around the world on the seventh floor. There are many unusual ones. From four o’clock, a famous cookery teacher will be here. If you’d like to watch, please come to reception on the seventh floor by half past three.
+e Reading kanji|父は<u>工場</u>で働いています。|こうじょう;こうじょ;くうじょう;こうしょう|工場 is こうじょう, “factory”.
+e Writing in kanji|<u>しごと</u>は何時に終わりますか。|仕事;使事;任事;仕場|仕事 is “work”.
+e Choosing the word|お客様は会議に（　）なさいますか。|出席;資料;工場;社長|出席なさる is a respectful way to say “attend”.
+e Grammar|社長は、何と（　）か。|おっしゃいました;召し上がりました;ご覧になりました;なさいました|何と goes with “say”: おっしゃる.
+e Same meaning|<u>先生はケーキを召し上がりました。</u>|先生はケーキを食べました。;先生はケーキを作りました。;先生はケーキをもらいました。;先生はケーキを買いました。|召し上がる is the respectful word for eating and drinking.
+
+= humble-and-helpful|Humble and helpful|Offer help, answer the phone and make a very polite request.|Offer to do something for someone;Introduce yourself on the phone;Ask a big favour|Humble words lower you, so the other person goes up. They only work for you and people on your side.
+w 伺う|うかがう|to visit, to ask (humble)|明日、会社に伺います。|I’ll visit your company tomorrow.
+w 参る|まいる|to go, to come (humble)|すぐに参ります。|I’ll be right there.
+w いたす|いたす|to do (humble)|私がいたします。|I’ll do it.
+w 申す|もうす|to say, to be called (humble)|田中と申します。|My name is Tanaka.
+w 拝見する|はいけんする|to look at (humble)|お手紙を拝見しました。|I read your letter.
+w お礼|おれい|thanks|先生にお礼を言いました。|I thanked my teacher.
+w 挨拶する|あいさつする|to greet|近所の人に挨拶します。|I greet my neighbours.
+w 返事|へんじ|reply|メールの返事がまだ来ません。|I haven’t had a reply to my email yet.
+w 届ける|とどける|to deliver|荷物を家に届けます。|We’ll deliver the parcel to your home.
+w 伝える|つたえる|to tell, to pass on|このことを部長に伝えてください。|Please tell the manager about this.
+w 封筒|ふうとう|envelope|封筒に住所を書きました。|I wrote the address on the envelope.
+w 戻る|もどる|to come back|一時に事務所に戻ります。|I’ll be back in the office at one.
+k 送|send|おく(る)|ソウ|A parcel on a road, on its way.|送る おくる to send;放送 ほうそう broadcast|おぐる とおる おこる|通 道 近
+k 借|borrow|か(りる)|シャク|A person 人 and the past 昔. You owe them from long ago.|借りる かりる to borrow|かいる がりる おりる|貸 昔 作
+k 貸|lend|か(す)|タイ|In place of 代 money 貝. You hand it over for a while.|貸す かす to lend|がす だす けす|借 買 質
+k 答|answer|こた(える)|トウ|Bamboo on top, and 合, “it fits”. The right answer fits.|答える こたえる to answer;答え こたえ answer|こだえる かたえる おしえる|合 等 笑
+k 問|ask, question|と(う)|モン|A mouth 口 at a gate 門, asking to come in.|問題 もんだい problem, question;質問 しつもん question|もんたい とんだい もうだい|間 聞 門
+k 紙|paper|かみ|シ|Thread 糸 on the left. Paper was made from old cloth.|紙 かみ paper;手紙 てがみ letter|がみ かに かお|低 糸 組
+k 知|know|し(る)|チ|An arrow 矢 and a mouth 口. Quick to hit the answer.|知る しる to know;知らせる しらせる to let someone know|じる する しめる|和 短 矢
+k 私|I, private|わたし|シ|Rice 禾 and a bent arm around it. This is mine.|私 わたし I, me;私立 しりつ private (school)|わだし わたじ わたる|払 和 秋
+g お〜します|お + ます form without ます + します. With many する verbs: ご + noun + します|A humble way to say what you’ll do for someone.|It only works when your action is for the other person. You can’t say お寝します.
+x 荷物をお持ちします。|Let me carry your bags.
+x あとでお電話します。|I’ll call you later.
+x 会社の中をご案内します。|I’ll show you around the company.
+f 駅まで車で（　）します。|I’ll take you to the station by car.|お送り;送って;お送って|お + 送り + します. You’re doing it for them.
+g 参ります・伺います|行く, 来る → 参る; 聞く, visit → 伺う; 見る → 拝見する; する → いたす; 言う → 申す|Special humble verbs for what you do.|Use them about a customer and the respect turns upside down.
+x 明日、三時に伺います。|I’ll visit you at three tomorrow.
+x 資料を拝見しました。|I’ve looked at your documents.
+x 私はバングラデシュから参りました。|I’m from Bangladesh.
+f 初めまして。ラナと（　）。|Nice to meet you. My name is Rana.|申します;おっしゃいます;なさいます|You’re talking about yourself, so use the humble verb: 申します.
+g 〜ていただけませんか|て form + いただけませんか|Could you possibly…? A very polite request.|It’s softer than 〜てください, and safe with teachers and bosses.
+x もう一度説明していただけませんか。|Could you explain it once more?
+x この手紙を見ていただけませんか。|Could you look at this letter?
+x 少し待っていただけませんか。|Could you wait a moment?
+f すみません、写真を（　）いただけませんか。|Excuse me, could you take a photo for us?|撮って;撮り;撮る|いただけませんか follows the て form.
+g 〜でございます・〜ております|です → でございます, ています → ております, あります → ございます|The very polite forms you hear from staff.|You mostly need to understand these. On the phone, say them about your own company.
+x はい、東京銀行でございます。|Hello, this is Tokyo Bank.
+x お手洗いは二階にございます。|The toilets are on the second floor.
+x 父は今、出かけております。|My father is out at the moment.
+f （お客様に）田中は今、会議に出て（　）。|(To a customer) Tanaka is in a meeting at the moment.|おります;いらっしゃいます;なさいます|Tanaka is on your side, so stay humble: おります.
+a はい、さくら旅行でございます。|Hello, Sakura Travel.
+b ラナと申します。鈴木さんはいらっしゃいますか。|My name is Rana. Is Mr Suzuki there?
+a すみません。鈴木は今、出かけております。四時に戻ります。|I’m sorry, Suzuki is out at the moment. He’ll be back at four.
+b そうですか。では、伝えていただけませんか。|I see. Could you give him a message, then?
+a はい、どうぞ。|Of course, go ahead.
+b 明日の三時に、そちらに伺います。よろしくお願いいたします。|I’ll visit your office at three tomorrow. Thank you very much.
+q When will Rana visit the office?|At three tomorrow;At four today;At three today|明日の三時に伺います. Four is when Suzuki comes back.
+o I’ll carry your luggage.|お荷物を 私が お持ち します|私がお荷物をお持ちします
+o Could you read this letter?|この 手紙を 読んで いただけませんか
+o I’ll visit your office tomorrow.|明日 そちらの 事務所に 伺い ます|そちらの事務所に明日伺います
+r An email to a teacher|田中先生。お返事ありがとうございます。ラナです。先生の本を拝見しました。とても面白かったです。来週の水曜日、二時ごろに大学に伺いたいのですが、先生のご都合はいかがでしょうか。そのとき、私の作文も見ていただけませんか。よろしくお願いいたします。|ラナさんは、来週、何をしたいと言っていますか。|大学で先生に会うこと;先生に本を送ること;先生の本を買うこと;先生を家に呼ぶこと|大学に伺いたい: she wants to visit the teacher at the university.|Professor Tanaka, thank you for your reply. This is Rana. I’ve read your book. It was very interesting. I’d like to visit the university next Wednesday at about two. Would that suit you? Could you also look at my essay then? Thank you very much.
+e Reading kanji|友達にお金を<u>借りました</u>。|かりました;かしました;おりました;たりました|借りる is かりる, “to borrow”. 貸す, かす, is “to lend”.
+e Writing in kanji|母に<u>てがみ</u>を書きました。|手紙;手氏;毛紙;手線|紙 is “paper”.
+e Choosing the word|手紙をもらったので、すぐ（　）を書きました。|返事;封筒;挨拶;番号|You answer a letter with a 返事.
+e Grammar|重そうですね。私が（　）しましょうか。|お持ち;持って;持ち;お持って|An offer to help: お持ちしましょうか.
+e Same meaning|<u>明日、先生のお宅に伺います。</u>|明日、先生の家へ行きます。;明日、先生が家へ来ます。;明日、先生に電話します。;明日、先生に手紙を送ります。|伺う is the humble word for visiting.
+
+= finding-out|Finding out|Ask the way, and put a question inside a sentence.|Say what you don’t know;Ask if something is true;Ask how to do something|English changes the word order in “I don’t know where it is”. Japanese just adds か, so this is easier than it looks.
+w 迷う|まよう|to get lost, to be unsure|道に迷いました。|I got lost.
+w 交番|こうばん|police box|駅の前に交番があります。|There’s a police box in front of the station.
+w 入口|いりぐち|entrance|入口はあちらです。|The entrance is over there.
+w 出口|でぐち|exit|出口で待っています。|I’ll be waiting at the exit.
+w 通り|とおり|street|この通りは店が多いです。|There are a lot of shops on this street.
+w 方法|ほうほう|way, method|いい方法がありますか。|Is there a good way?
+w 正しい|ただしい|correct|正しい答えはどれですか。|Which is the correct answer?
+w 間違える|まちがえる|to make a mistake|電話番号を間違えました。|I got the phone number wrong.
+w 確かめる|たしかめる|to check, to make sure|時間を確かめてください。|Please check the time.
+w 混む|こむ|to be crowded|朝の電車は混みます。|Morning trains are crowded.
+w 空く|すく|to become empty|昼の電車は空[す]いています。|Midday trains aren’t crowded.
+w 訪ねる|たずねる|to visit|友達の家を訪ねました。|I visited my friend’s home.
+k 所|place|ところ|ショ|A door 戸 and an axe 斤. The place where you work.|所 ところ place;住所 じゅうしょ address|とこる どころ こころ|近 新 戸
+k 待|wait|ま(つ)|タイ|Someone on the road outside a temple 寺, waiting.|待つ まつ to wait;招待 しょうたい invitation|もつ たつ まっつ|持 特 時
+k 近|near|ちか(い)|キン|An axe 斤 moving along a road. It’s getting closer.|近い ちかい near;近所 きんじょ neighbourhood|ぢかい ちがい とおい|所 遠 道
+k 遠|far|とお(い)|エン|Someone in long robes on a road. They’ve come a long way.|遠い とおい far;遠く とおく far away|とうい おおい ちかい|近 園 道
+k 広|wide, spacious|ひろ(い)|コウ|A big roof with lots of room for one person.|広い ひろい wide, spacious;広場 ひろば open square|ひるい びろい せまい|店 度 庁
+k 方|direction, way|かた|ホウ|A flag pointing one way.|夕方 ゆうがた early evening;方法 ほうほう way, method|ゆうかた ゆうほう ゆがた|万 力 放
+k 門|gate|かど|モン|Two doors facing each other.|門 もん gate;専門 せんもん speciality|もう まん とん|問 間 開
+k 屋|shop, roof|や|オク|A flat roof, and someone arriving underneath.|本屋 ほんや bookshop;部屋 へや room|ほんおく ほや ほんば|室 居 昼
+g 何時に〜か|question word + plain form + か|Puts a question inside a sentence.|Use plain forms before か, and drop だ: 出口がどこか分かりません.
+x 会議が何時に始まるか知っていますか。|Do you know what time the meeting starts?
+x 出口がどこか分かりません。|I don’t know where the exit is.
+x 何を買えばいいか教えてください。|Please tell me what I should buy.
+f 駅まで何分（　）分かりません。|I don’t know how many minutes it takes to the station.|かかるか;かかりますか;かかるかどうか|There’s a question word, 何分, so a plain form + か is enough.
+g 〜かどうか|plain form + かどうか|Whether or not.|Use it when there’s no question word in the sentence.
+x 店が開[あ]いているかどうか、電話で聞きます。|I’ll call and ask whether the shop is open.
+x 答えが正しいかどうか、確かめてください。|Please check whether the answer is right.
+x 行けるかどうか、まだ分かりません。|I don’t know yet whether I can go.
+f 本当（　）、分かりません。|I don’t know if it’s true.|かどうか;だかどうか;なかどうか|After a noun, nothing comes before かどうか.
+g 〜という|name + という + noun|Called. For a name the other person may not know.|Ask for a name with 何という: 何という花ですか.
+x これは何という花ですか。|What’s this flower called?
+x 「さくら」という店を知っていますか。|Do you know a shop called Sakura?
+x 田中さんという人から電話がありました。|There was a call from someone called Tanaka.
+f 「みなと」（　）駅で降りてください。|Please get off at a station called Minato.|という;といい;といった|という links a name to the kind of thing it is.
+g 〜方 (how to)|ます form without ます + 方|How to do something.|方 is read かた here. を turns into の: 漢字を読む becomes 漢字の読み方.
+x この漢字の読み方[かた]を教えてください。|Please tell me how to read this kanji.
+x 切符の買い方[かた]が分かりません。|I don’t know how to buy a ticket.
+x はしの使い方[かた]が上手ですね。|You’re good with chopsticks.
+f 駅までの（　）を教えてください。|Please tell me how to get to the station.|行き方[かた];行く方[かた];行って方[かた]|方 follows the ます form without ます: 行き方.
+b すみません。道に迷ってしまいました。「ふじ」という旅館を知っていますか。|Excuse me. I’m lost. Do you know an inn called Fuji?
+a ええ、この近くですよ。行き方[かた]を教えましょう。この通りをまっすぐ行ってください。|Yes, it’s near here. I’ll tell you how to get there. Go straight along this street.
+b はい、まっすぐですね。|All right, straight on.
+a 大きい本屋の角を右に曲がると、入口が見えます。|Turn right at the corner with the big bookshop, and you’ll see the entrance.
+b 今日、部屋が空[あ]いているかどうか、分かりますか。|Do you know if they have a room free today?
+a それは旅館で聞いてみてください。|You’ll have to ask at the inn.
+q What doesn’t the police officer know?|If there’s a free room;Where the inn is;How to get there|He tells her to ask at the inn: 旅館で聞いてみてください.
+o I don’t know where the exit is.|出口が どこに あるか 分かりません
+o Please check whether it’s correct.|正しい か どうか 確かめて ください
+o Please teach me how to write this kanji.|この 漢字の 書き方[かた]を 教えて ください
+r A walk in a new town|昨日、新しい町に引っ越しました。今日は、町を歩いてみました。「山田屋[やまだや]」というパン屋を見つけました。とても混んでいて、三十分待ちました。でも、パンは柔らかくて、おいしかったです。そのあと、郵便局へ行こうとしましたが、道が分からなくて、迷ってしまいました。交番で聞いたら、郵便局はパン屋の隣でした。|郵便局はどこにありましたか。|パン屋の隣;交番の隣;駅の前;家の近く|The police box told them: 郵便局はパン屋の隣でした.|Yesterday I moved to a new town. Today I walked around it. I found a bakery called Yamada-ya. It was very crowded, and I waited thirty minutes. But the bread was soft and delicious. After that I tried to go to the post office, but I didn’t know the way and got lost. When I asked at the police box, the post office was next to the bakery.
+e Reading kanji|駅は家から<u>遠い</u>です。|とおい;とうい;ちかい;おおい|遠い is とおい, with お, not う.
+e Writing in kanji|この公園は<u>ひろい</u>ですね。|広い;近い;太い;長い|広い is “wide, spacious”.
+e Choosing the word|道に（　）しまったので、交番で聞きました。|迷って;混んで;訪ねて;伝えて|道に迷う is “to get lost”.
+e Grammar|田中さんが来る（　）、まだ分かりません。|かどうか;という;ように;ために|No question word, so “whether or not”: かどうか.
+e Same meaning|<u>この機械の使い方[かた]を教えてください。</u>|この機械をどう使うか教えてください。;この機械をだれが使うか教えてください。;この機械がどこにあるか教えてください。;この機械がいくらか教えてください。|使い方 is “how to use it”: どう使うか.
+
+= things-you-like-doing|Things you like doing|Turn an action into a noun: what you like, what’s hard, what you forgot.|Say what’s hard or fun to do;Say what you’re good at;Say what something is for|One small word, の, does all the work in this lesson. Watch which particle comes after it.
+w 興味|きょうみ|interest|日本の音楽に興味があります。|I’m interested in Japanese music.
+w 手袋|てぶくろ|gloves|寒いので、手袋をします。|It’s cold, so I wear gloves.
+w 指輪|ゆびわ|ring|きれいな指輪ですね。|What a beautiful ring.
+w 人形|にんぎょう|doll|妹は人形で遊んでいます。|My sister is playing with a doll.
+w 贈り物|おくりもの|gift|母に贈り物をします。|I’ll give my mother a gift.
+w 品物|しなもの|goods, item|いい品物がたくさんあります。|There are lots of good things.
+w 包む|つつむ|to wrap|プレゼントを包んでください。|Please wrap the present.
+w 似合う|にあう|to suit|その服はよく似合います。|Those clothes really suit you.
+w 形|かたち|shape|この皿は形が面白いです。|This plate has an interesting shape.
+w 丸い|まるい|round|丸いテーブルを買いました。|I bought a round table.
+w 細い|ほそい|thin, narrow|細い道ですね。|It’s a narrow road, isn’t it?
+w 光る|ひかる|to shine|星が光っています。|The stars are shining.
+k 服|clothes|–|フク|A body 月 on the left, and a hand dressing it.|服 ふく clothes;洋服 ようふく Western clothes|ぶく ふぐ ふゆ|報 月 取
+k 色|colour|いろ|ショク|Someone bending over to look at a bright pattern.|色 いろ colour;茶色 ちゃいろ brown|いる しろ いと|邑 魚 絶
+k 赤|red|あか(い)|セキ|Earth 土 over a fire. It glows red.|赤い あかい red;赤ちゃん あかちゃん baby|あおい あがい あまい|走 亦 土
+k 青|blue, green|あお(い)|セイ|New plants growing above the moon 月.|青い あおい blue;青 あお blue|あかい あうい おおい|晴 春 責
+k 黒|black|くろ(い)|コク|A village 里 above a fire. Everything’s covered in soot.|黒い くろい black;黒板 こくばん blackboard|くるい ぐろい しろい|里 点 魚
+k 着|wear, arrive|き(る), つ(く)|チャク|A sheep 羊 over an eye 目. Wool, warm to wear.|着る きる to wear;着物 きもの kimono|つる ける ぎる|看 差 美
+k 光|light, shine|ひかり, ひか(る)|コウ|A flame on top of two legs, with light coming off it.|光る ひかる to shine;光 ひかり light|びかる ひがる しかる|先 元 当
+k 品|goods|しな|ヒン|Three boxes piled up. Goods in a shop.|品物 しなもの goods;食料品 しょくりょうひん food, groceries|ひんもの しなぶつ しまもの|口 回 晶
+g 〜のは|plain form + のは + adjective です|Makes a whole action the topic: “doing it is…”.|Use a plain form in front. 起きますのは is never right.
+x 朝早く起きるのは大変です。|Getting up early is hard.
+x 一人で旅行するのは楽しいです。|Travelling alone is fun.
+x 私が生まれたのは、小さい村です。|Where I was born is a small village.
+f 毎日、日記を書く（　）難しいです。|Writing a diary every day is hard.|のは;のを;のに|“Writing every day” is what you’re talking about, so のは.
+g 〜のが|plain form + のが + 好き, 上手, 速い|Says what you like, or what someone is good or quick at.|好き, 嫌い, 上手, 下手, 速い and 遅い all take が.
+x 私は服を選ぶのが好きです。|I like choosing clothes.
+x 母は贈り物を包むのが上手です。|My mother is good at wrapping gifts.
+x 弟は食べるのが速いです。|My brother eats fast.
+f 姉は歌う（　）上手です。|My sister is good at singing.|のが;のを;のに|上手 takes が, so のが.
+g 〜のを|plain form + のを + 忘れる, 知っている, 見る, 聞く|What you forgot, knew, saw or heard.|After 見る and 聞く you need の. こと doesn’t work there.
+x 薬を飲むのを忘れました。|I forgot to take my medicine.
+x 明日が休みなのを知っていますか。|Did you know tomorrow’s a holiday?
+x 友達が歌っているのを聞きました。|I heard my friend singing.
+f 牛乳を買う（　）忘れました。|I forgot to buy milk.|のを;のが;のは|忘れる takes を, so のを.
+g 〜のに (for)|dictionary form + のに + 使う, 便利, かかる|For doing something.|This のに isn’t “even though”. Look for 使う, 便利, いい or かかる after it.
+x このはさみは紙を切るのに使います。|These scissors are for cutting paper.
+x この町は買い物するのに便利です。|This town is handy for shopping.
+x 学校へ行くのに一時間かかります。|It takes an hour to get to school.
+f この紙は、贈り物を（　）のに使います。|This paper is for wrapping gifts.|包む;包んで;包み|For a purpose, use the dictionary form + のに.
+a いらっしゃいませ。何をお探しですか。|Hello. What are you looking for?
+b 友達の誕生日の贈り物です。友達は服を作るのが好きなんです。|A birthday gift for a friend. She likes making clothes.
+a では、このはさみはどうですか。細い糸を切るのに便利ですよ。|How about these scissors, then? They’re handy for cutting thin thread.
+b 形がきれいですね。黒いのはありますか。|They’re a nice shape. Do you have black ones?
+a はい。赤と青と黒があります。|Yes. We have red, blue and black.
+b じゃ、黒いのをください。包んでいただけませんか。|I’ll take the black ones, then. Could you wrap them?
+q What does the friend like doing?|Making clothes;Cutting paper;Choosing gifts|服を作るのが好きなんです.
+o Getting up early is hard.|朝 早く 起きる のは 大変です
+o I forgot to buy milk.|牛乳を 買う のを 忘れ ました
+o My mother is good at cooking.|母は 料理を する のが 上手です
+r Grandmother’s ring|先月、祖母に指輪をもらいました。丸くて、青く光る石がついています。祖母が若いとき、外国で買った品物だそうです。私は青が好きなので、とてもうれしかったです。でも、仕事のときは邪魔になるので、週末だけしています。友達は、私によく似合うと言ってくれました。|この人は、どうして週末だけ指輪をしますか。|仕事のときは邪魔になるから;青が好きじゃないから;祖母が週末に来るから;指輪が小さいから|仕事のときは邪魔になるので: it gets in the way at work.|Last month my grandmother gave me a ring. It’s round, with a stone that shines blue. She bought it abroad when she was young, she told me. I like blue, so I was very happy. But it gets in the way at work, so I only wear it at weekends. My friends said it really suits me.
+e Reading kanji|<u>青い</u>かばんを買いました。|あおい;あかい;くろい;しろい|青い is あおい, “blue”. 赤い is あかい, “red”.
+e Writing in kanji|寒いので、コートを<u>きました</u>。|着ました;来ました;切ました;黒ました|着る is “to wear”. 来ました also sounds like きました, but it means “came”.
+e Choosing the word|その帽子、ラナさんによく（　）ね。|似合います;包みます;光ります;探します|Clothes suit someone: 似合う.
+e Grammar|電気を消す（　）忘れて、寝てしまいました。|のを;のに;のが;のは|忘れる takes を: 消すのを忘れる.
+e Same meaning|<u>この部屋は勉強するのに便利です。</u>|この部屋は勉強しやすいです。;この部屋は勉強しにくいです。;この部屋で勉強してはいけません。;この部屋で勉強したことがあります。|Handy for studying means it’s easy to study there.
