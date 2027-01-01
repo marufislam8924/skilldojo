@@ -1,0 +1,78 @@
+# Writing course. "= slug | title | goal"; r a rule; i English | answer with {kanji|kana}; o write your own; m model text | English
+= first-words | Type your first words | Use an English keyboard to write kana, with the small っ, ん and long sounds.
+r <b>Type the sounds.</b> Your phone or computer turns them into kana. <b>neko</b> becomes ねこ.
+r <b>Small っ:</b> double the next letter. <b>kitte</b> becomes きって.
+r <b>ん:</b> type n twice when a vowel, y or n comes next. <b>kinnyoubi</b> becomes きんようび.
+r <b>Long sounds:</b> type every kana you’d write, so thank you is <b>arigatou</b>. In katakana, the hyphen key makes ー: <b>ke-ki</b>.
+i cat | {猫|ねこ}
+i stamp | {切手|きって}
+i school | {学校|がっこう}
+i picture (photo) | {写真|しゃしん}
+i train | {電車|でんしゃ}
+i Friday | {金曜日|きんようび}
+i thank you | ありがとう
+i cake | ケーキ
+i coffee | コーヒー
+i magazine | {雑誌|ざっし}
+o Type your own name in katakana, then three things you can see right now.
+m ラナ、本、水、電話 | Rana, book, water, telephone
+= particles | Sentences with は, を and へ | Type the three particles that don’t sound the way they’re written.
+r <b>は</b> sounds like “wa” after a topic, but you type <b>ha</b>.
+r <b>を</b> sounds like “o”, but you type <b>wo</b>.
+r <b>へ</b> sounds like “e”, but you type <b>he</b>.
+r <b>No spaces.</b> Japanese runs the words together. The full stop key makes 。 and the comma key makes 、
+i I’m a student. | {私|わたし}は{学生|がくせい}です。
+i I drink tea. | お{茶|ちゃ}を{飲|の}みます。
+i I go to school. | {学校|がっこう}へ{行|い}きます。
+i This is my bag. | これは{私|わたし}のかばんです。
+i I read books at home. | {家|いえ|うち}で{本|ほん}を{読|よ}みます。
+i Today is Friday. | {今日|きょう}は{金曜日|きんようび}です。
+i Where is the toilet? | トイレはどこですか。
+i I met a friend yesterday. | {昨日|きのう}、{友達|ともだち}に{会|あ}いました。
+o Write three sentences about your day. Use は, を and へ at least once each.
+m 今日は学校へ行きました。昼にパンを食べました。夜は家で本を読みます。 | Today I went to school. I ate bread at lunch. In the evening I read at home.
+= message-a-friend | Message a friend | Write the short, relaxed Japanese people use in chats.
+r <b>Drop desu and masu.</b> With friends, the plain form is enough: 行く, not 行きます.
+r <b>Drop particles too.</b> 今どこ？ is a whole question.
+r <b>Add よ or ね</b> so you don’t sound cold.
+r <b>Laughing</b> is written （笑） or a plain w at the end.
+i Where are you now? | {今|いま}どこ？
+i I’m at the station. | {駅|えき}にいるよ。
+i Sorry, I’ll be late. | ごめん、{遅|おく}れる。
+i What time shall we meet? | {何時|なんじ}に{会|あ}う？
+i Are you free on Saturday? | {土曜日|どようび}、{暇|ひま}？
+i Sounds good! | いいね！
+i Happy birthday! | {誕生日|たんじょうび}おめでとう！
+i See you tomorrow. | また{明日|あした}ね。
+o Invite a friend to something this weekend. Say what, when and where, in three short messages.
+m ねえ、土曜日、暇？映画見ない？二時に駅で会おう！ | Hey, are you free on Saturday? Want to see a film? Let’s meet at the station at two!
+= polite-email | Write a polite email | Email a teacher, a school or a company without worrying.
+r <b>Keep this order:</b> their name, a greeting, who you are, what you need, a closing line, your name.
+r <b>Names:</b> use 先生 for a teacher and 様 for a customer or company contact.
+r <b>One thing per email.</b> Put it in the subject line too.
+r <b>The closing line</b> is nearly always よろしくお願いいたします。
+i Professor Tanaka (the first line) | {田中先生|たなかせんせい}
+i My name is Rana. (polite) | ラナと{申|もう}します。
+i I have a question about the homework. | {宿題|しゅくだい}について{質問|しつもん}があります。
+i I’ll be absent tomorrow. | {明日|あした|あす}、{欠席|けっせき}します。
+i Please check this. | ご{確認|かくにん}ください。
+i Thank you for your reply. | お{返事|へんじ}ありがとうございます。
+i I’ll wait for your reply. (polite) | お{返事|へんじ}をお{待|ま}ちしております。
+i Thank you in advance. (the last line) | よろしくお{願|ねが}いいたします。
+o Email your teacher: you’re ill tomorrow, and you want to know the homework.
+m 田中先生　こんにちは。ラナです。風邪をひいたので、明日、欠席します。宿題を教えていただけますか。よろしくお願いいたします。ラナ | Professor Tanaka, hello. This is Rana. I have a cold, so I’ll be absent tomorrow. Could you tell me the homework? Thank you in advance. Rana
+= diary | Keep a diary | Three sentences a day, with the date and the weather.
+r <b>Start with the date, the day and the weather.</b> 晴れ is sunny, くもり is cloudy, 雨 is rain.
+r <b>Choose one style and keep it.</b> Most diaries use the plain form: 食べた, not 食べました.
+r <b>Leave out “I”.</b> It’s your diary, so 私は isn’t needed.
+r <b>Three sentences is plenty.</b> What happened, how it felt, what comes next.
+i Tuesday, sunny | {火曜日|かようび}、{晴|は}れ
+i I got up at seven. | {七時|しちじ|ななじ}に{起|お}きた。
+i I ate curry with a friend. | {友達|ともだち}とカレーを{食|た}べた。
+i It was delicious. | おいしかった。
+i It rained in the afternoon. | {午後|ごご}、{雨|あめ}が{降|ふ}った。
+i I got tired. | {疲|つか}れた。
+i I want to go again. | また{行|い}きたい。
+i I’ll do my best tomorrow too. | {明日|あした|あす}も{頑張|がんば}る。
+o Write today’s diary: the day, the weather and three sentences.
+m 金曜日、雨。友達と映画を見た。とても楽しかった。来週も行きたい。 | Friday, rain. I saw a film with a friend. It was a lot of fun. I want to go next week too.

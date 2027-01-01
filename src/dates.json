@@ -1,11 +1,11 @@
 {
  "/": {
-  "h": "4884a43324",
-  "d": "2026-12-31"
+  "h": "7f625ebeba",
+  "d": "2027-01-01"
  },
  "/classes": {
-  "h": "54bf46974f",
-  "d": "2026-12-29"
+  "h": "ef80b0ca24",
+  "d": "2027-01-01"
  },
  "/lesson-1": {
   "h": "695f4a7471",
@@ -460,7 +460,7 @@
   "d": "2026-12-31"
  },
  "/speaking": {
-  "h": "2a5cba4361",
+  "h": "23bb11663a",
   "d": "2027-01-01"
  },
  "/speaking/first-meeting": {
@@ -535,6 +535,106 @@
   "h": "1f086bd9ec",
   "d": "2027-01-01"
  },
+ "/speaking/at-the-airport": {
+  "h": "570dcea0c9",
+  "d": "2027-01-01"
+ },
+ "/speaking/at-the-hotel": {
+  "h": "8da2bb3e2c",
+  "d": "2027-01-01"
+ },
+ "/speaking/trains-and-tickets": {
+  "h": "441cc530de",
+  "d": "2027-01-01"
+ },
+ "/speaking/something-goes-wrong": {
+  "h": "390ea79270",
+  "d": "2027-01-01"
+ },
+ "/speaking/first-day-at-work": {
+  "h": "67a68af621",
+  "d": "2027-01-01"
+ },
+ "/speaking/reporting-at-work": {
+  "h": "d8ea2abbdd",
+  "d": "2027-01-01"
+ },
+ "/speaking/in-a-meeting": {
+  "h": "b2e3404db7",
+  "d": "2027-01-01"
+ },
+ "/speaking/in-the-classroom": {
+  "h": "2900630ff2",
+  "d": "2027-01-01"
+ },
+ "/speaking/room-and-city-office": {
+  "h": "52417fa54b",
+  "d": "2027-01-01"
+ },
+ "/speaking/part-time-job": {
+  "h": "3de4680b1e",
+  "d": "2027-01-01"
+ },
+ "/speaking/sentence-endings": {
+  "h": "2416d97573",
+  "d": "2027-01-01"
+ },
+ "/speaking/i-and-you": {
+  "h": "f2486d9183",
+  "d": "2027-01-01"
+ },
+ "/speaking/shortened-words": {
+  "h": "039805d881",
+  "d": "2027-01-01"
+ },
+ "/speaking/manga-sounds": {
+  "h": "b1f88399eb",
+  "d": "2027-01-01"
+ },
+ "/writing": {
+  "h": "4866af4acb",
+  "d": "2027-01-01"
+ },
+ "/writing/first-words": {
+  "h": "9c7a11ee51",
+  "d": "2027-01-01"
+ },
+ "/writing/particles": {
+  "h": "2181677502",
+  "d": "2027-01-01"
+ },
+ "/writing/message-a-friend": {
+  "h": "a8bf643c46",
+  "d": "2027-01-01"
+ },
+ "/writing/polite-email": {
+  "h": "00a0b9d8ee",
+  "d": "2027-01-01"
+ },
+ "/writing/diary": {
+  "h": "e457f1a777",
+  "d": "2027-01-01"
+ },
+ "/japanese-for-travel": {
+  "h": "3ee9de2d63",
+  "d": "2027-01-01"
+ },
+ "/japanese-for-work": {
+  "h": "9cf6ae9a3a",
+  "d": "2027-01-01"
+ },
+ "/japanese-for-studying-in-japan": {
+  "h": "a611e08608",
+  "d": "2027-01-01"
+ },
+ "/japanese-for-anime-and-manga": {
+  "h": "73b996dc3d",
+  "d": "2027-01-01"
+ },
+ "/goals": {
+  "h": "c73b505679",
+  "d": "2027-01-01"
+ },
  "/credits": {
   "h": "adfd980486",
   "d": "2026-12-31"
@@ -604,7 +704,7 @@
   "d": "2026-12-29"
  },
  "/privacy": {
-  "h": "ed9a7916ea",
+  "h": "5c693c5a02",
   "d": "2027-01-01"
  },
  "/404": {
@@ -612,99 +712,107 @@
   "d": "2026-12-29"
  },
  "/how-to-learn-japanese": {
-  "h": "13249283f8",
-  "d": "2026-12-31"
+  "h": "4de8c362e1",
+  "d": "2027-01-01"
  },
  "/how-to-speak-japanese": {
-  "h": "4b3a4e3722",
+  "h": "5cbc32fc92",
   "d": "2027-01-01"
  },
  "/japanese-numbers": {
-  "h": "a3cfbd63bd",
-  "d": "2026-12-31"
+  "h": "c82e4b9472",
+  "d": "2027-01-01"
  },
  "/days-of-the-week-in-japanese": {
-  "h": "bd9eadf35a",
-  "d": "2026-12-31"
+  "h": "657088eb46",
+  "d": "2027-01-01"
  },
  "/telling-time-in-japanese": {
-  "h": "55c27db66d",
-  "d": "2026-12-31"
+  "h": "cdf0df7c66",
+  "d": "2027-01-01"
  },
  "/introduce-yourself-in-japanese": {
-  "h": "19318daeec",
-  "d": "2026-12-31"
+  "h": "f25cbf24a4",
+  "d": "2027-01-01"
  },
  "/japanese-particles": {
-  "h": "6c97bc3a52",
-  "d": "2026-12-31"
+  "h": "0787b58465",
+  "d": "2027-01-01"
  },
  "/family-in-japanese": {
-  "h": "d369c27568",
-  "d": "2026-12-31"
+  "h": "3f93dc2b1a",
+  "d": "2027-01-01"
  },
  "/japanese-greetings": {
-  "h": "701e19cd74",
-  "d": "2026-12-31"
+  "h": "84c8c8ffb8",
+  "d": "2027-01-01"
  },
  "/japanese-colors": {
-  "h": "7058a3b28e",
-  "d": "2026-12-31"
+  "h": "2a80ea7ed8",
+  "d": "2027-01-01"
  },
  "/counting-in-japanese": {
-  "h": "9836129ab3",
-  "d": "2026-12-31"
+  "h": "befb0694a6",
+  "d": "2027-01-01"
  },
  "/japanese-verbs": {
-  "h": "36704ad425",
-  "d": "2026-12-31"
+  "h": "198236c4c5",
+  "d": "2027-01-01"
  },
  "/jlpt-n5-grammar": {
-  "h": "05de6e56a0",
-  "d": "2026-12-31"
+  "h": "080e95b87a",
+  "d": "2027-01-01"
  },
  "/jlpt-n5": {
-  "h": "e21dc7f50d",
-  "d": "2026-12-31"
+  "h": "5bf175e639",
+  "d": "2027-01-01"
  },
  "/te-form": {
-  "h": "2eeb7551f0",
-  "d": "2026-12-31"
+  "h": "3a7a8ece48",
+  "d": "2027-01-01"
  },
  "/japanese-adjectives": {
-  "h": "8d60e73e46",
-  "d": "2026-12-31"
+  "h": "e6280f855b",
+  "d": "2027-01-01"
  },
  "/japanese-question-words": {
-  "h": "b5432021da",
-  "d": "2026-12-31"
+  "h": "c5d0ef1886",
+  "d": "2027-01-01"
  },
  "/months-and-dates-in-japanese": {
-  "h": "278a2c230a",
-  "d": "2026-12-31"
+  "h": "0f67ba2dd5",
+  "d": "2027-01-01"
  },
  "/hiragana-quiz": {
-  "h": "78620cb001",
-  "d": "2026-12-31"
+  "h": "1d7dcd3491",
+  "d": "2027-01-01"
  },
  "/katakana-quiz": {
-  "h": "e36209b817",
-  "d": "2026-12-31"
+  "h": "7679edcbc1",
+  "d": "2027-01-01"
  },
  "/japanese-phrases-for-travel": {
-  "h": "f49b5233df",
-  "d": "2026-12-31"
+  "h": "f4fe231f18",
+  "d": "2027-01-01"
  },
  "/jlpt-n5-reading-practice": {
-  "h": "4337a69197",
-  "d": "2026-12-31"
+  "h": "1b34a6882a",
+  "d": "2027-01-01"
  },
  "/printable-hiragana-katakana": {
-  "h": "908e9320e1",
-  "d": "2026-12-31"
+  "h": "ca314a9509",
+  "d": "2027-01-01"
  },
  "/about": {
-  "h": "9d6a52b1c6",
-  "d": "2026-12-31"
+  "h": "6e3c7fca2a",
+  "d": "2027-01-01"
+ },
+ "/jlpt-n4": {
+  "h": "5cd79b0955",
+  "d": "2027-01-01"
+ },
+ "/jlpt-levels": {
+  "h": "6f2a3a151c",
+  "d": "2027-01-01"
  }
 }

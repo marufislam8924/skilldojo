@@ -17,6 +17,8 @@ export const merge = (a, b) => {
   m.kj = { ...(b.kj || {}) }; for (const [k, v] of Object.entries(a.kj || {})) m.kj[k] = Math.max(v, m.kj[k] || 0);
   m.mc = { ...(b.mc || {}) }; for (const [k, v] of Object.entries(a.mc || {})) m.mc[k] = Math.max(v, m.mc[k] ?? 0);
   m.sp = { ...(b.sp || {}) }; for (const [k, v] of Object.entries(a.sp || {})) m.sp[k] = Math.max(v, m.sp[k] ?? 0);
+  m.wr = { ...(b.wr || {}) }; for (const [k, v] of Object.entries(a.wr || {})) m.wr[k] = Math.max(v, m.wr[k] ?? 0);
+  m.goal = newer.goal || a.goal || b.goal; if (!m.goal) delete m.goal;
   m.sq = { ...(b.sq || {}) }; for (const [k, v] of Object.entries(a.sq || {})) m.sq[k] = v.map((x, i) => Math.max(x, (m.sq[k] || [])[i] || 0));
   for (const k of ['best', 'hear']) { const v = Math.max(a[k] ?? -1, b[k] ?? -1); if (v >= 0) m[k] = v; }
   if (a.nw && b.nw) m.nw = a.nw[0] === b.nw[0] ? [a.nw[0], Math.max(a.nw[1], b.nw[1])] : a.nw[0] > b.nw[0] ? a.nw : b.nw;
@@ -37,7 +39,7 @@ app.onsave = () => { if (user && pulled) { clearTimeout(timer); timer = setTimeo
 document.addEventListener('visibilitychange', () => { if (document.hidden && timer && user && pulled) sync(); });
 
 const draw = () => {
-  const l = $('acc'); if (l) { const m = app.get(); l.textContent = user ? (user.displayName || user.email || 'A').trim()[0].toUpperCase() : Object.keys({ ...m.r, ...m.cl, ...m.ls, ...m.sp, ...m.sq }).length ? 'Progress' : 'Sign in'; l.classList.toggle('on', !!user); l.setAttribute('aria-label', user ? 'My progress' : l.textContent); }
+  const l = $('acc'); if (l) { const m = app.get(); l.textContent = user ? (user.displayName || user.email || 'A').trim()[0].toUpperCase() : Object.keys({ ...m.r, ...m.cl, ...m.ls, ...m.sp, ...m.sq, ...m.wr }).length ? 'Progress' : 'Sign in'; l.classList.toggle('on', !!user); l.setAttribute('aria-label', user ? 'My progress' : l.textContent); }
   if ($('pname')) { $('pname').textContent = user && user.displayName ? user.displayName.trim().split(/\s+/)[0] + '’s progress' : 'My progress'; $('save').textContent = user ? 'Your account' : 'Save your progress'; }
   const el = $('account'); if (!el) return;
   if (!ready) return;

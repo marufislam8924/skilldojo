@@ -1,0 +1,30 @@
+/* The goal plan on /goals. Data: GOALS from build.mjs. Answers are kept in mem.goal = {g:[goals], x:'n5'..'n1' or 0, l:level, m:minutes} */
+(()=>{const el=document.getElementById('goal');if(!el)return;const {save,CL}=SDK,G=window.GOALS,K=Object.keys(G);
+const X=['n5','n4','n3','n2','n1'],LV=['I can’t read any Japanese yet','I can read hiragana and katakana','I’ve finished N5, or I’m close'],MN=[10,20,40];
+let A={g:[],x:0,l:null,m:20},step=0;
+const box=(v,t,d,on,type='checkbox',name='g')=>`<label class="gq"><input type="${type}" name="${name}" value="${v}" ${on?'checked':''}><span><b>${t}</b>${d?`<small>${d}</small>`:''}</span></label>`;
+const Qs=[()=>`<form class="up gf"><fieldset><legend>Choose everything that fits</legend>${K.map(k=>box(k,G[k].n,G[k].d,A.g.includes(k))).join('')}${box('exam','Pass the JLPT','Japan’s language exam, from N5 (easiest) to N1.',!!A.x)}<div class="gx" ${A.x?'':'hidden'}><span>Which level?</span>${X.map(x=>`<label><input type="radio" name="x" value="${x}" ${A.x===x||!A.x&&x==='n5'?'checked':''}><span>${x.toUpperCase()}</span></label>`).join('')}</div>${box('other','Something else','Start with the basics and see where it goes.',A.g.includes('other'))}</fieldset><p class="gerr" role="alert"></p><button class="go wide">Next</button></form>`,
+()=>`<form class="up gf"><fieldset><legend>Where are you now?</legend>${LV.map((t,i)=>box(i,t,'',A.l===i,'radio','l')).join('')}</fieldset><p class="soft">Not sure? <a href="/start">Take the one-minute level quiz</a>.</p><p class="gerr" role="alert"></p><div class="row"><button type="button" data-g="back">Back</button><button class="go">Next</button></div></form>`,
+()=>`<form class="up gf"><fieldset><legend>How long can you study on a normal day?</legend>${MN.map(t=>box(t,t+' minutes',['One small lesson a day.','A lesson and a short review.','A full lesson and some practice.'][MN.indexOf(t)],A.m===t,'radio','m')).join('')}</fieldset><p class="gerr" role="alert"></p><div class="row"><button type="button" data-g="back">Back</button><button class="go">Make my plan</button></div></form>`];
+/* the plan */
+const M=()=>SDK.mem,clOk=c=>{const st=CL[c-1].st.length,a=(M().cl||{})[c]||[];return a.filter(x=>x).length>=st},lsOk=n=>((M().ls||{})[n]||[]).filter(x=>x).length>=3;
+const isOk={c:x=>clOk(+x),n:x=>lsOk(+x),s:x=>!!(M().sp&&M().sp[x]!=null),w:x=>!!(M().wr&&M().wr[x]!=null)},MIN={c:25,n:30,s:15,w:10};
+const plan=()=>{const P=[],letters={t:'Read the letters',d:'Hiragana and katakana. Everything else gets easier after this.',h:'/classes',l:CL.map((x,i)=>['c',i+1,`Class ${i+1}: ${x.t}`,'/class-'+(i+1)])},n5={t:A.x?'The N5 course':'Basic words and grammar',d:A.x?'All 25 lessons, then the practice tests and the mock exam.':'The N5 lessons. Do one of these, then one lesson for your goal.',h:'/classes',l:LESSONS.map((x,i)=>['n',i+1,`Lesson ${i+1}: ${x.t}`,'/lesson-'+(i+1)])};
+ const goals=K.filter(k=>A.g.includes(k)).map(k=>({t:G[k].n,d:G[k].d,h:G[k].h,l:G[k].l})),talk=A.g.every(k=>k==='talk'||k==='travel')&&A.g.length&&!A.x;
+ if(talk){P.push(...goals);if(A.l<1)P.push(letters)}else{if(A.l<1)P.push(letters);P.push(...goals);if(A.l<2||A.x==='n5')P.splice(A.x?(A.l<1?1:0):P.length,0,n5)}
+ if(A.x&&A.x!=='n5'){P.push({t:'Start N4',d:'Thirty N4 grammar patterns with audio, and a short check. The full N4 course isn’t here yet.',h:'/jlpt-n4',o:'Open the N4 page'});if(A.x!=='n4')P.push({t:A.x.toUpperCase(),d:`SkillDojo has no ${A.x.toUpperCase()} lessons yet. You need N5 and N4 first, so start there. This page shows what ${A.x.toUpperCase()} asks for.`,h:'/jlpt-levels',o:'See all five levels'})}
+ return P};
+const show=()=>{const P=plan(),open=P.map(p=>p.l&&{p,x:p.l.find(s=>!isOk[s[0]](s[1]))}).filter(o=>o&&o.x),today=open.slice(0,1).concat(A.m>10?open.slice(1).filter(o=>open[0].x[0]!=='c'||o.x[0]==='s').slice(0,1):[]),left=P.flatMap(p=>p.l||[]).filter(s=>!isOk[s[0]](s[1])).reduce((a,s)=>a+MIN[s[0]],0),wk=Math.max(1,Math.round(left/A.m/7));
+ el.innerHTML=`<div class="phero gp"><div><h2>Your plan</h2><p>${left?`About ${wk} ${wk===1?'week':'weeks'} at ${A.m} minutes a day.`:'Every lesson in your plan is done.'}</p></div></div>
+ ${today.length?`<h2>Next for you</h2><div class="gt">${today.map((o,i)=>`<a class="btn ${i?'':'go'}" href="${o.x[3]}"><small>${o.p.t}</small>${o.x[2]}</a>`).join('')}</div>`:'<p>Add another goal, or keep your words fresh with the <a href="/review">daily review</a>.</p>'}
+ <h2>All the steps</h2><ol class="path">${P.map(p=>{const n=p.l?p.l.filter(s=>isOk[s[0]](s[1])).length:0;return `<li><b>${p.t}</b><p>${p.d}</p>${p.l?`<p class="gpr"><i style="--w:${n/p.l.length*100}%"></i><span>${n} of ${p.l.length} done</span></p>`:''}<p><a href="${p.h}">${p.o||'See the lessons'}</a></p></li>`}).join('')}</ol><p class="row"><button data-g="edit">Change my goals</button><a class="btn" href="/review">Daily review</a></p>`};
+const draw=()=>{if(step<3){el.innerHTML=`<p class="gno">Question ${step+1} of 3</p>`+Qs[step]();const f=el.querySelector('form');f.onchange=()=>{const x=f.querySelector('.gx'),c=f.querySelector('[value=exam]');if(x)x.hidden=!c.checked;f.querySelector('.gerr').textContent=''}}else show()};
+const top=()=>{const y=document.querySelector('h1').getBoundingClientRect().top+scrollY-90;if(scrollY>y)scrollTo(0,Math.max(0,y))};
+el.addEventListener('submit',e=>{e.preventDefault();const f=new FormData(e.target),err=t=>{e.target.querySelector('.gerr').textContent=t};
+ if(step===0){const v=f.getAll('g');if(!v.length)return err('Choose at least one.');A.g=v.filter(x=>x!=='exam');A.x=v.includes('exam')?f.get('x'):0}
+ else if(step===1){if(f.get('l')==null)return err('Choose the one that’s closest.');A.l=+f.get('l')}
+ else{A.m=+f.get('m')||20;M().goal={g:A.g,x:A.x,l:A.l,m:A.m};save();if(window.gtag)gtag('event','goal_set',{goals:[...A.g,A.x||''].filter(x=>x).join(',')})}
+ step++;draw();top()});
+el.addEventListener('click',e=>{const b=e.target.closest('[data-g]');if(!b)return;if(b.dataset.g==='edit')step=0;else step--;draw();top()});
+const s=M().goal;if(s&&s.g){A={...A,...s};step=3}
+draw();window.addEventListener('pageshow',e=>{if(e.persisted&&step===3)show()})})();
