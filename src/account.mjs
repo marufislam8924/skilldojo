@@ -19,6 +19,7 @@ export const merge = (a, b) => {
   m.sp = { ...(b.sp || {}) }; for (const [k, v] of Object.entries(a.sp || {})) m.sp[k] = Math.max(v, m.sp[k] ?? 0);
   m.wr = { ...(b.wr || {}) }; for (const [k, v] of Object.entries(a.wr || {})) m.wr[k] = Math.max(v, m.wr[k] ?? 0);
   m.n4 = { ...(b.n4 || {}) }; for (const [k, v] of Object.entries(a.n4 || {})) m.n4[k] = v.map((x, i) => Math.max(x, (m.n4[k] || [])[i] || 0)); if (!Object.keys(m.n4).length) delete m.n4;
+  m.ns = { ...(b.ns || {}) }; for (const [k, v] of Object.entries(a.ns || {})) m.ns[k] = Math.max(v, m.ns[k] ?? 0); if (!Object.keys(m.ns).length) delete m.ns;
   if (newer.lv) m.lv = newer.lv;
   m.goal = newer.goal || a.goal || b.goal; if (!m.goal) delete m.goal;
   m.sq = { ...(b.sq || {}) }; for (const [k, v] of Object.entries(a.sq || {})) m.sq[k] = v.map((x, i) => Math.max(x, (m.sq[k] || [])[i] || 0));
@@ -41,7 +42,7 @@ app.onsave = () => { if (user && pulled) { clearTimeout(timer); timer = setTimeo
 document.addEventListener('visibilitychange', () => { if (document.hidden && timer && user && pulled) sync(); });
 
 const draw = () => {
-  const l = $('acc'); if (l) { const m = app.get(); l.textContent = user ? (user.displayName || user.email || 'A').trim()[0].toUpperCase() : Object.keys({ ...m.r, ...m.cl, ...m.ls, ...m.sp, ...m.sq, ...m.wr, ...m.n4 }).length ? 'Progress' : 'Sign in'; l.classList.toggle('on', !!user); l.setAttribute('aria-label', user ? 'My progress' : l.textContent); }
+  const l = $('acc'); if (l) { const m = app.get(); l.textContent = user ? (user.displayName || user.email || 'A').trim()[0].toUpperCase() : Object.keys({ ...m.r, ...m.cl, ...m.ls, ...m.sp, ...m.sq, ...m.wr, ...m.n4, ...m.ns }).length ? 'Progress' : 'Sign in'; l.classList.toggle('on', !!user); l.setAttribute('aria-label', user ? 'My progress' : l.textContent); }
   if ($('pname')) { $('pname').textContent = user && user.displayName ? user.displayName.trim().split(/\s+/)[0] + '’s progress' : 'My progress'; $('save').textContent = user ? 'Your account' : 'Save your progress'; }
   const el = $('account'); if (!el) return;
   if (!ready) return;

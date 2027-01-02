@@ -1,0 +1,611 @@
+# Extra N4 words in sets of five. T address|topic|intro · = address|title · word|kana|meaning|sentence|English. Write 漢[かん] only where the reading is unusual.
+T food-and-shopping|Food and shopping|What’s on the table, in the fridge and at the shops.
+= at-the-table|At the table
+はし|はし|chopsticks|はしで食べてください。|Please eat with chopsticks.
+茶碗|ちゃわん|rice bowl|茶碗を洗いました。|I washed the rice bowls.
+スプーン|スプーン|spoon|スプーンをください。|Can I have a spoon, please?
+フォーク|フォーク|fork|フォークが一本足りません。|We’re one fork short.
+ナイフ|ナイフ|knife|ナイフでパンを切ります。|I cut the bread with a knife.
+= in-the-fridge|In the fridge
+しょうゆ|しょうゆ|soy sauce|しょうゆを少し入れます。|Add a little soy sauce.
+味噌|みそ|miso|味噌でスープを作りました。|I made soup with miso.
+バター|バター|butter|パンにバターを塗ります。|I put butter on my bread.
+チーズ|チーズ|cheese|チーズがあまり好きじゃありません。|I don’t like cheese very much.
+氷|こおり|ice|水に氷を入れてください。|Please put some ice in the water.
+= cafe-menu|The café menu
+カレー|カレー|curry|このカレーは辛[から]すぎます。|This curry is too hot.
+サラダ|サラダ|salad|昼はサラダだけ食べました。|I only had a salad for lunch.
+サンドイッチ|サンドイッチ|sandwich|公園でサンドイッチを食べましょう。|Let’s eat sandwiches in the park.
+ステーキ|ステーキ|steak|誕生日にステーキを食べました。|I had steak on my birthday.
+ハンバーグ|ハンバーグ|hamburger steak|子どもはハンバーグが大好きです。|The children love hamburger steak.
+= at-the-market|At the market
+米|こめ|uncooked rice|米を五キロ買いました。|I bought five kilos of rice.
+豆|まめ|beans|コーヒーの豆がもうありません。|We’re out of coffee beans.
+豚肉|ぶたにく|pork|私は豚肉を食べません。|I don’t eat pork.
+鶏肉|とりにく|chicken (meat)|鶏肉を小さく切ってください。|Please cut the chicken into small pieces.
+ぶどう|ぶどう|grapes|ぶどうは秋がおいしいです。|Grapes are good in autumn.
+= something-to-drink|Something to drink
+ジュース|ジュース|juice|冷たいジュースが飲みたいです。|I want a cold juice.
+紅茶|こうちゃ|black tea|紅茶に砂糖を入れますか。|Do you take sugar in your tea?
+お酒|おさけ|alcohol, sake|父はお酒を飲みません。|My father doesn’t drink alcohol.
+ビール|ビール|beer|ビールを二本ください。|Two bottles of beer, please.
+ワイン|ワイン|wine|友達にワインをもらいました。|A friend gave me some wine.
+= something-sweet|Something sweet
+ケーキ|ケーキ|cake|ケーキを半分食べました。|I ate half the cake.
+チョコレート|チョコレート|chocolate|チョコレートを食べすぎました。|I ate too much chocolate.
+アイスクリーム|アイスクリーム|ice cream|夏はアイスクリームがよく売れます。|Ice cream sells well in summer.
+クッキー|クッキー|biscuit, cookie|母がクッキーを焼いてくれました。|My mother baked me some biscuits.
+飴|あめ|sweet, candy|喉が痛いので、飴をなめます。|My throat hurts, so I’m having a sweet.
+= cooking-verbs|What the cook does
+混ぜる|まぜる|to mix|卵と牛乳を混ぜます。|Mix the eggs and milk.
+温める|あたためる|to warm up|スープを温めてください。|Please warm up the soup.
+冷やす|ひやす|to chill|冷蔵庫でビールを冷やします。|I’ll chill the beer in the fridge.
+煮る|にる|to simmer, to boil|野菜を十分[じゅっぷん]煮ます。|Simmer the vegetables for ten minutes.
+足す|たす|to add|塩を少し足しました。|I added a little salt.
+= having-a-meal|Having a meal
+ごちそう|ごちそう|a feast, a treat|今日はごちそうですね。|What a feast today!
+おかわり|おかわり|second helping|ご飯のおかわりはいかがですか。|Would you like some more rice?
+噛む|かむ|to chew, to bite|よく噛んで食べなさい。|Chew your food well.
+残る|のこる|to be left over|カレーが少し残っています。|There’s a little curry left.
+乾杯|かんぱい|cheers, a toast|みんなで乾杯しましょう。|Let’s all drink a toast.
+= paying-for-it|Paying for it
+デパート|デパート|department store|デパートで靴を買いました。|I bought shoes at a department store.
+スーパー|スーパー|supermarket|スーパーは十時に閉まります。|The supermarket closes at ten.
+レジ|レジ|till, checkout|レジでお金を払います。|You pay at the till.
+お釣り|おつり|change (money)|お釣りを忘れないでください。|Don’t forget your change.
+ただ|ただ|free of charge|この地図はただです。|This map is free.
+= little-shops|Little shops
+パン屋|パンや|bakery|パン屋は朝六時に開[あ]きます。|The bakery opens at six in the morning.
+花屋|はなや|flower shop|駅の横に花屋があります。|There’s a flower shop beside the station.
+床屋|とこや|barber’s|床屋で髪を切りました。|I had my hair cut at the barber’s.
+喫茶店|きっさてん|coffee shop|喫茶店で友達を待ちました。|I waited for my friend in a coffee shop.
+八百屋|やおや|greengrocer’s|八百屋でトマトを買います。|I’ll buy tomatoes at the greengrocer’s.
+T home-and-clothes|Home and clothes|Rooms, machines, cleaning and what you wear.
+= around-the-house|Around the house
+玄関|げんかん|entrance hall|玄関で靴を脱いでください。|Please take off your shoes in the entrance hall.
+廊下|ろうか|corridor|廊下を走ってはいけません。|You mustn’t run in the corridor.
+階段|かいだん|stairs|階段で三階まで上がります。|I take the stairs to the third floor.
+庭|にわ|garden|庭に花を植えました。|I planted flowers in the garden.
+屋上|おくじょう|rooftop|屋上から町が見えます。|You can see the town from the rooftop.
+= in-the-room|In the room
+畳|たたみ|tatami mat|畳の部屋で寝ました。|I slept in a tatami room.
+押し入れ|おしいれ|built-in cupboard|布団は押し入れにあります。|The futons are in the cupboard.
+カーテン|カーテン|curtain|カーテンを開けてください。|Please open the curtains.
+棚|たな|shelf|本は上の棚に置きます。|The books go on the top shelf.
+引き出し|ひきだし|drawer|はさみは引き出しの中です。|The scissors are in the drawer.
+= machines-at-home|Machines at home
+電気|でんき|electricity, light|部屋の電気がついています。|The light’s on in the room.
+テレビ|テレビ|television|テレビを見ながら食べました。|I ate while I watched TV.
+エアコン|エアコン|air conditioner|暑いので、エアコンをつけます。|It’s hot, so I’ll put the air conditioner on.
+洗濯機|せんたくき|washing machine|新しい洗濯機は静かです。|The new washing machine is quiet.
+掃除機|そうじき|vacuum cleaner|掃除機の音がうるさいです。|The vacuum cleaner is noisy.
+= on-and-off|On and off
+つける|つける|to turn on|電気をつけてもいいですか。|May I turn on the light?
+消す|けす|to turn off, to erase|寝る前に、テレビを消します。|I turn off the TV before bed.
+つく|つく|to come on|暗くなると、電気がつきます。|The lights come on when it gets dark.
+閉まる|しまる|to close (by itself)|ドアが閉まります。|The doors are closing.
+鳴る|なる|to ring, to sound|電話が鳴っていますよ。|The phone’s ringing.
+= inside-a-building|Inside a building
+壁|かべ|wall|壁に時計がかけてあります。|There’s a clock on the wall.
+床|ゆか|floor|床に水が落ちています。|There’s water on the floor.
+ビル|ビル|office building|このビルは二十階まであります。|This building has twenty floors.
+エレベーター|エレベーター|lift, elevator|エレベーターで五階へ行きます。|I take the lift to the fifth floor.
+エスカレーター|エスカレーター|escalator|エスカレーターの前で待っています。|I’ll be waiting in front of the escalator.
+= in-the-bathroom|In the bathroom
+お風呂|おふろ|bath|寝る前にお風呂に入ります。|I have a bath before bed.
+石けん|せっけん|soap|石けんで手を洗います。|I wash my hands with soap.
+タオル|タオル|towel|きれいなタオルはどこですか。|Where are the clean towels?
+鏡|かがみ|mirror|鏡で顔を見ました。|I looked at my face in the mirror.
+歯ブラシ|はブラシ|toothbrush|歯ブラシを忘れてしまいました。|I forgot my toothbrush.
+= cleaning-up|Cleaning up
+ごみ|ごみ|rubbish|ごみは月曜日に出します。|Rubbish goes out on Mondays.
+捨てる|すてる|to throw away|古い新聞を捨てました。|I threw away the old newspapers.
+拾う|ひろう|to pick up|道で鍵を拾いました。|I picked up a key in the street.
+拭く|ふく|to wipe|テーブルを拭いてください。|Please wipe the table.
+汚い|きたない|dirty|弟の部屋は汚いです。|My brother’s room is dirty.
+= everyday-clothes|Everyday clothes
+ズボン|ズボン|trousers|このズボンは長すぎます。|These trousers are too long.
+セーター|セーター|sweater|祖母がセーターを編んでくれました。|My grandmother knitted me a sweater.
+上着|うわぎ|jacket|上着を着たほうがいいですよ。|You’d better put on a jacket.
+下着|したぎ|underwear|旅行に下着を三枚持っていきます。|I’m taking three sets of underwear on the trip.
+靴下|くつした|socks|靴下に穴があいています。|There’s a hole in my sock.
+= dressed-for-work|Dressed for work
+ネクタイ|ネクタイ|tie|父の日にネクタイをあげました。|I gave my dad a tie for Father’s Day.
+スーツ|スーツ|suit|面接にスーツを着ていきます。|I’ll wear a suit to the interview.
+ハンカチ|ハンカチ|handkerchief|ハンカチで手を拭きました。|I wiped my hands with a handkerchief.
+ポケット|ポケット|pocket|切符はポケットの中です。|The ticket is in my pocket.
+サンダル|サンダル|sandals|夏はいつもサンダルです。|I always wear sandals in summer.
+= trying-it-on|Trying it on
+サイズ|サイズ|size|もっと大きいサイズはありますか。|Do you have a bigger size?
+ちょうど|ちょうど|exactly, just right|この靴はちょうどいいです。|These shoes are just right.
+取り替える|とりかえる|to exchange|小さいので、取り替えてください。|It’s too small, so please exchange it.
+人気|にんき|popularity|この色は人気があります。|This colour is popular.
+デザイン|デザイン|design|デザインが好きで買いました。|I bought it because I liked the design.
+T body-and-feelings|Body, health and feelings|Parts of the body, being ill, and how you feel.
+= your-face|Your face
+頭|あたま|head|頭が痛いです。|My head hurts.
+目|め|eye|目を閉じてください。|Please close your eyes.
+耳|みみ|ear|うさぎの耳は長いです。|Rabbits have long ears.
+口|くち|mouth|口を大きく開けてください。|Please open your mouth wide.
+鼻|はな|nose|象は鼻が長いです。|Elephants have long noses.
+= arms-and-legs|Arms and legs
+手|て|hand|手を上げてください。|Please raise your hand.
+足|あし|foot, leg|歩きすぎて、足が痛いです。|I walked too much, and my feet hurt.
+指|ゆび|finger|ナイフで指を切りました。|I cut my finger with a knife.
+腕|うで|arm|腕の力が強いですね。|You have strong arms.
+お腹|おなか|stomach|お腹がすきました。|I’m hungry.
+= neck-to-heart|Neck to heart
+首|くび|neck|首にタオルをかけます。|I put a towel round my neck.
+喉|のど|throat|喉がかわきました。|I’m thirsty.
+背中|せなか|back|背中が少し痛いです。|My back hurts a little.
+心|こころ|heart, mind|母は心が優しい人です。|My mother has a kind heart.
+血|ち|blood|指から血が出ています。|My finger’s bleeding.
+= in-hospital|In hospital
+入院する|にゅういんする|to go into hospital|祖父が昨日、入院しました。|My grandfather went into hospital yesterday.
+退院する|たいいんする|to leave hospital|来週、退院できるそうです。|I hear he can leave hospital next week.
+看護師|かんごし|nurse|姉は看護師です。|My older sister is a nurse.
+お見舞い|おみまい|visiting someone ill|病院へお見舞いに行きました。|I went to visit someone in hospital.
+救急車|きゅうきゅうしゃ|ambulance|救急車を呼んでください。|Please call an ambulance.
+= feeling-ill|Feeling ill
+痛い|いたい|painful, sore|歯が痛いです。|I have toothache.
+気分|きぶん|how you feel, mood|バスに乗って、気分が悪くなりました。|I felt sick on the bus.
+ひどい|ひどい|terrible|ひどい風邪をひきました。|I caught a terrible cold.
+せき|せき|cough|せきが止まりません。|I can’t stop coughing.
+歯医者|はいしゃ|dentist|三時に歯医者へ行きます。|I’m going to the dentist at three.
+= a-whole-life|A whole life
+生きる|いきる|to live|祖母は百歳まで生きました。|My grandmother lived to a hundred.
+亡くなる|なくなる|to pass away|去年、祖父が亡くなりました。|My grandfather passed away last year.
+育てる|そだてる|to bring up, to grow|母は一人で私を育てました。|My mother brought me up alone.
+年|とし|age, year|年を取ると、朝早く起きます。|You wake up early when you get old.
+一生懸命|いっしょうけんめい|as hard as you can|一生懸命勉強しました。|I studied as hard as I could.
+= happy-and-sad|Happy and sad
+うれしい|うれしい|happy, glad|会えて、とてもうれしいです。|I’m so happy to see you.
+悲しい|かなしい|sad|悲しい映画でした。|It was a sad film.
+つまらない|つまらない|boring|この本はつまらないです。|This book is boring.
+うるさい|うるさい|noisy|隣の部屋がうるさいです。|The room next door is noisy.
+すごい|すごい|amazing|一人で作ったんですか。すごいですね。|You made it by yourself? That’s amazing.
+= how-you-react|How you react
+安心する|あんしんする|to feel relieved|電話があって、安心しました。|They called, and I felt relieved.
+びっくりする|びっくりする|to be surprised|大きい音にびっくりしました。|The loud noise surprised me.
+怒る|おこる|to get angry|父が怒っています。|My father is angry.
+喜ぶ|よろこぶ|to be pleased|母はとても喜びました。|My mother was very pleased.
+嫌|いや|unpleasant, not wanted|雨の日は嫌ですね。|Rainy days are no fun, are they?
+= what-theyre-like|What they’re like
+真面目|まじめ|serious, hard-working|田中さんは真面目な学生です。|Tanaka is a hard-working student.
+熱心|ねっしん|keen, enthusiastic|先生はとても熱心です。|The teacher is very enthusiastic.
+丁寧|ていねい|polite, careful|丁寧に説明してくれました。|They explained it carefully.
+失礼|しつれい|rude|それは失礼ですよ。|That’s rude.
+変|へん|strange|変な音がします。|There’s a strange noise.
+= think-and-feel|What you think and feel
+信じる|しんじる|to believe|私はあなたを信じています。|I believe you.
+感じる|かんじる|to feel|春を感じますね。|You can feel the spring, can’t you?
+楽しむ|たのしむ|to enjoy|旅行を楽しんでください。|Enjoy your trip.
+楽しみ|たのしみ|something to look forward to|夏休みが楽しみです。|I’m looking forward to the summer holidays.
+驚く|おどろく|to be astonished|値段を見て、驚きました。|I was astonished when I saw the price.
+T people-and-family|People and family|Your family, other people’s families, and the people around you.
+= my-own-family|My own family
+夫|おっと|my husband|夫は料理が上手です。|My husband is a good cook.
+妻|つま|my wife|妻と京都へ行きました。|I went to Kyoto with my wife.
+息子|むすこ|my son|息子は七歳です。|My son is seven.
+娘|むすめ|my daughter|娘が生まれました。|My daughter was born.
+孫|まご|grandchild|孫が遊びに来ます。|My grandchild is coming to visit.
+= relatives|Relatives
+祖父|そふ|my grandfather|祖父は畑で働いています。|My grandfather works in the fields.
+祖母|そぼ|my grandmother|祖母に手紙を書きました。|I wrote to my grandmother.
+おじさん|おじさん|uncle, man|おじさんは大阪に住んでいます。|My uncle lives in Osaka.
+おばさん|おばさん|aunt, woman|おばさんにお菓子をもらいました。|My aunt gave me some sweets.
+親戚|しんせき|relatives|お正月に親戚が集まります。|My relatives get together at New Year.
+= your-family|Your family
+お父さん|おとうさん|(your) father|お父さんはお元気ですか。|Is your father well?
+お母さん|おかあさん|(your) mother|お母さんによろしくお伝えください。|Please give my best to your mother.
+奥さん|おくさん|(your) wife|奥さんは何がお好きですか。|What does your wife like?
+お子さん|おこさん|(your) child|お子さんは何歳ですか。|How old is your child?
+お嬢さん|おじょうさん|(your) daughter|お嬢さんは大学生ですか。|Is your daughter at university?
+= he-and-she|He and she
+彼|かれ|he, boyfriend|彼は来ないかもしれません。|He might not come.
+彼女|かのじょ|she, girlfriend|彼女は歌がとても上手です。|She’s a very good singer.
+男の子|おとこのこ|boy|男の子が一人で泣いています。|A boy is crying on his own.
+女の子|おんなのこ|girl|女の子が花を持っています。|A girl is holding flowers.
+皆さん|みなさん|everyone|皆さん、静かにしてください。|Everyone, please be quiet.
+= who-does-what|Who does what
+公務員|こうむいん|public servant|兄は公務員になりました。|My brother became a public servant.
+警官|けいかん|police officer|警官に道を聞きました。|I asked a police officer the way.
+駅員|えきいん|station worker|駅員さんが助けてくれました。|A station worker helped me.
+銀行員|ぎんこういん|bank clerk|母は銀行員でした。|My mother was a bank clerk.
+課長|かちょう|section manager|課長は今、出かけています。|The section manager is out at the moment.
+= people-you-know|People you know
+先輩|せんぱい|senior (at school or work)|先輩に仕事を教えてもらいます。|My senior teaches me the job.
+後輩|こうはい|junior (at school or work)|後輩とご飯を食べました。|I had a meal with my juniors.
+友人|ゆうじん|friend (formal)|友人の結婚式に出ました。|I went to a friend’s wedding.
+外国人|がいこくじん|person from abroad|この町は外国人が多いです。|Many people from abroad live in this town.
+お年寄り|おとしより|elderly person|お年寄りに席をゆずります。|I give up my seat to elderly people.
+= trouble|Trouble
+泥棒|どろぼう|thief, burglar|昨日の夜、泥棒に入られました。|We had a burglar last night.
+うそ|うそ|lie|うそを言わないでください。|Please don’t tell lies.
+秘密|ひみつ|secret|これは二人の秘密です。|This is our secret.
+けんかする|けんかする|to quarrel, to fight|弟とけんかしました。|I had a fight with my brother.
+いじめる|いじめる|to bully, to tease|動物をいじめてはいけません。|You mustn’t be cruel to animals.
+= helping-out|Helping out
+慣れる|なれる|to get used to|日本の生活に慣れました。|I’ve got used to life in Japan.
+助ける|たすける|to help, to rescue|困っている人を助けます。|I help people in trouble.
+お願いする|おねがいする|to ask a favour|先生に手伝いをお願いしました。|I asked my teacher for help.
+誘う|さそう|to invite along|友達を映画に誘いました。|I asked a friend to the cinema.
+仲間|なかま|companion, team-mate|仕事の仲間と山に登りました。|I climbed a mountain with my workmates.
+= extra-polite|Extra polite
+おる|おる|to be (humble)|明日は家におります。|I’ll be at home tomorrow.
+存じる|ぞんじる|to know (humble)|はい、存じています。|Yes, I know.
+ご存じ|ごぞんじ|to know (respectful)|この店をご存じですか。|Do you know this shop?
+お目にかかる|おめにかかる|to meet (humble)|先生にお目にかかりたいです。|I’d like to meet the professor.
+お宅|おたく|(your) home|先生のお宅はどちらですか。|Where is your home, Professor?
+= celebrations|Celebrations
+パーティー|パーティー|party|土曜日にパーティーをします。|We’re having a party on Saturday.
+結婚式|けっこんしき|wedding|姉の結婚式は六月です。|My sister’s wedding is in June.
+花見|はなみ|cherry blossom picnic|公園で花見をしました。|We had a blossom picnic in the park.
+花火|はなび|fireworks|夏は花火がきれいです。|The fireworks are beautiful in summer.
+クリスマス|クリスマス|Christmas|クリスマスに何をもらいましたか。|What did you get for Christmas?
+T school-and-work|School, work and society|Classrooms, offices and the wider world.
+= in-your-pencil-case|In your pencil case
+教科書|きょうかしょ|textbook|教科書を開[ひら]いてください。|Please open your textbooks.
+ノート|ノート|notebook|ノートに名前を書きます。|I write my name on my notebook.
+鉛筆|えんぴつ|pencil|鉛筆で書いてください。|Please write in pencil.
+消しゴム|けしゴム|rubber, eraser|消しゴムを貸してくれませんか。|Could you lend me a rubber?
+ペン|ペン|pen|黒いペンはありますか。|Do you have a black pen?
+= from-school-to-uni|From school to university
+小学校|しょうがっこう|primary school|小学校は家の近くです。|The primary school is near my home.
+中学校|ちゅうがっこう|middle school|中学校で英語を習いました。|I learned English at middle school.
+高校|こうこう|high school|高校のとき、留学しました。|I studied abroad when I was at high school.
+高校生|こうこうせい|high school student|妹は高校生です。|My younger sister is a high school student.
+大学生|だいがくせい|university student|大学生のときは自由でした。|I was free when I was a university student.
+= school-subjects|School subjects
+数学|すうがく|maths|数学の試験は難しかったです。|The maths exam was hard.
+科学|かがく|science|科学の本が好きです。|I like science books.
+文学|ぶんがく|literature|大学で文学を勉強しています。|I’m studying literature at university.
+法律|ほうりつ|law|法律が変わりました。|The law has changed.
+地理|ちり|geography|地理はあまり得意じゃありません。|I’m not very good at geography.
+= words-and-sentences|Words and sentences
+単語|たんご|word|毎日、単語を五つ覚えます。|I learn five words every day.
+文章|ぶんしょう|text, passage|この文章は読みやすいです。|This text is easy to read.
+例|れい|example|例を一つ見せてください。|Please show me one example.
+点|てん|point, mark|試験で八十点を取りました。|I got eighty points in the exam.
+翻訳する|ほんやくする|to translate|手紙を英語に翻訳します。|I’ll translate the letter into English.
+= in-class|In class
+間違い|まちがい|mistake|間違いを直してください。|Please correct the mistakes.
+比べる|くらべる|to compare|二つの答えを比べます。|We compare the two answers.
+数える|かぞえる|to count|人の数を数えました。|I counted the people.
+引く|ひく|to pull, to subtract|十から三を引くと、七です。|Ten minus three is seven.
+役に立つ|やくにたつ|to be useful|この辞書は役に立ちます。|This dictionary is useful.
+= on-campus|On campus
+学部|がくぶ|faculty, department|どの学部で勉強していますか。|Which faculty are you studying in?
+講堂|こうどう|lecture hall|講堂に学生が集まりました。|The students gathered in the hall.
+レポート|レポート|report, paper|レポートは金曜日までです。|The report is due by Friday.
+校長|こうちょう|head teacher|校長先生の話は長いです。|The head teacher’s talks are long.
+クラス|クラス|class|クラスに留学生が三人います。|There are three international students in my class.
+= working-life|Working life
+アルバイト|アルバイト|part-time job|夏休みにアルバイトをします。|I’ll do a part-time job in the summer holidays.
+給料|きゅうりょう|pay, salary|給料が少し上がりました。|My pay went up a little.
+名刺|めいし|business card|名刺を渡しました。|I handed over my business card.
+出張|しゅっちょう|business trip|来週、出張で大阪へ行きます。|I’m going to Osaka on business next week.
+辞める|やめる|to quit (a job)|三月に会社を辞めました。|I left the company in March.
+= getting-it-done|Getting it done
+頼む|たのむ|to ask, to order|友達に仕事を頼みました。|I asked a friend to do the work.
+断る|ことわる|to refuse, to turn down|忙しいので、断りました。|I was busy, so I said no.
+続く|つづく|to continue|雨の日が続いています。|We’ve had one rainy day after another.
+決まる|きまる|to be decided|会議の日が決まりました。|The day of the meeting has been decided.
+変える|かえる|to change (something)|予定を変えてもいいですか。|May I change the plan?
+= trade-and-industry|Trade and industry
+貿易|ぼうえき|trade|父は貿易の会社で働いています。|My father works for a trading company.
+輸入する|ゆにゅうする|to import|果物を外国から輸入します。|We import fruit from abroad.
+生産する|せいさんする|to produce|この工場で車を生産しています。|They produce cars in this factory.
+石油|せきゆ|oil|日本は石油を輸入しています。|Japan imports oil.
+技術|ぎじゅつ|technology, skill|新しい技術を習います。|I’m learning a new skill.
+= around-the-world|Around the world
+政治|せいじ|politics|政治のニュースをよく見ます。|I often watch the political news.
+戦争|せんそう|war|戦争の話を祖父に聞きました。|My grandfather told me about the war.
+平和|へいわ|peace|世界の平和は大切です。|World peace matters.
+首都|しゅと|capital city|日本の首都は東京です。|The capital of Japan is Tokyo.
+アジア|アジア|Asia|アジアの国を旅行したいです。|I want to travel around Asia.
+T town-and-travel|Town and travel|Stations, roads, sights and finding your way.
+= on-the-platform|On the platform
+ホーム|ホーム|platform|三番のホームで待ってください。|Please wait on platform three.
+乗り場|のりば|boarding place, stop|タクシー乗り場はどこですか。|Where’s the taxi stand?
+新幹線|しんかんせん|bullet train|新幹線で京都へ行きました。|I went to Kyoto by bullet train.
+特急|とっきゅう|limited express|特急は次の駅に止まりません。|The limited express doesn’t stop at the next station.
+席|せき|seat|この席は空[あ]いていますか。|Is this seat free?
+= boats-and-trucks|Boats and trucks
+船|ふね|ship, boat|船で島に渡りました。|We crossed to the island by boat.
+港|みなと|harbour, port|港に大きい船が止まっています。|There’s a big ship in the harbour.
+タクシー|タクシー|taxi|急いでいたので、タクシーに乗りました。|I was in a hurry, so I took a taxi.
+オートバイ|オートバイ|motorbike|オートバイで学校に通[かよ]っています。|I go to school by motorbike.
+トラック|トラック|lorry, truck|トラックで荷物を運びます。|We’ll carry the things by truck.
+= on-the-road|On the road
+交差点|こうさてん|crossroads|交差点を左に曲がってください。|Turn left at the crossroads.
+坂|さか|slope, hill|駅の前に長い坂があります。|There’s a long hill in front of the station.
+道路|どうろ|road|この道路は車が多いです。|There’s a lot of traffic on this road.
+ガソリンスタンド|ガソリンスタンド|petrol station|ガソリンスタンドは遠いですか。|Is the petrol station far?
+向こう|むこう|over there, the other side|学校は川の向こうです。|The school is across the river.
+= going-out|Going out
+出かける|でかける|to go out|父は朝から出かけています。|My father has been out since morning.
+寄る|よる|to drop in|帰りに本屋に寄りました。|I dropped in at a bookshop on the way home.
+過ぎる|すぎる|to pass, to go by|もう十時を過ぎました。|It’s already past ten.
+向かう|むかう|to head for|今、駅に向かっています。|I’m on my way to the station.
+迎える|むかえる|to meet, to welcome|空港で友達を迎えます。|I’ll meet my friend at the airport.
+= sights|Sights
+神社|じんじゃ|shrine|お正月に神社へ行きます。|We go to a shrine at New Year.
+お寺|おてら|temple|京都はお寺が多いです。|There are many temples in Kyoto.
+教会|きょうかい|church|教会で歌を聞きました。|I heard singing in a church.
+博物館|はくぶつかん|museum|博物館で昔の道具を見ました。|I saw old tools at a museum.
+城|しろ|castle|城の中に入[はい]れますか。|Can you go inside the castle?
+= city-and-suburb|City and suburb
+郊外|こうがい|suburbs|郊外に家を建てました。|We built a house in the suburbs.
+都会|とかい|big city|都会の生活は忙しいです。|Life in the big city is busy.
+近く|ちかく|nearby|この近くに銀行はありますか。|Is there a bank near here?
+周り|まわり|around|池の周りを歩きました。|I walked around the pond.
+中心|ちゅうしん|centre|町の中心に市役所があります。|The city office is in the centre of town.
+= which-side|Which side?
+横|よこ|side, beside|ドアの横にいすがあります。|There’s a chair beside the door.
+間|あいだ|between|銀行と本屋の間[あいだ]です。|It’s between the bank and the bookshop.
+裏|うら|back, reverse|紙の裏に名前を書きます。|Write your name on the back of the paper.
+表|おもて|front, surface|家の表[おもて]に車があります。|There’s a car at the front of the house.
+隅|すみ|corner (inside)|部屋の隅に箱があります。|There’s a box in the corner of the room.
+= north-to-south|North to south
+東|ひがし|east|日は東から出ます。|The sun rises in the east.
+西|にし|west|西の空が赤いです。|The western sky is red.
+南|みなみ|south|南の島へ行きたいです。|I want to go to a southern island.
+北|きた|north|北の町は雪が多いです。|Towns in the north get a lot of snow.
+そば|そば|near, beside|母のそばにいたいです。|I want to be near my mother.
+= a-day-outdoors|A day outdoors
+お弁当|おべんとう|packed lunch|お弁当を持っていきましょう。|Let’s take a packed lunch.
+見物する|けんぶつする|to go sightseeing|一日、町を見物しました。|We spent the day seeing the town.
+キャンプ|キャンプ|camping|夏休みにキャンプをします。|We go camping in the summer holidays.
+テント|テント|tent|風でテントが倒れました。|The tent fell over in the wind.
+道具|どうぐ|tool, equipment|料理の道具を用意します。|I’ll get the cooking things ready.
+= at-the-post-office|At the post office
+葉書|はがき|postcard|旅行先で葉書を書きました。|I wrote a postcard on my trip.
+ポスト|ポスト|postbox|手紙をポストに入れます。|I’ll put the letter in the postbox.
+届く|とどく|to arrive, to reach|荷物がまだ届きません。|The parcel hasn’t arrived yet.
+雑誌|ざっし|magazine|電車で雑誌を読みます。|I read a magazine on the train.
+サイン|サイン|signature|ここにサインをお願いします。|Please sign here.
+T nature-and-shapes|Nature, colours and shapes|The sky, the sea, animals, and what things look like.
+= up-in-the-sky|Up in the sky
+星|ほし|star|今夜は星がよく見えます。|You can see the stars well tonight.
+月|つき|moon|月がきれいですね。|The moon’s beautiful, isn’t it?
+太陽|たいよう|sun|太陽が雲に隠れました。|The sun went behind a cloud.
+雲|くも|cloud|空に雲が一つもありません。|There isn’t a cloud in the sky.
+地球|ちきゅう|the earth|地球は丸いです。|The earth is round.
+= by-the-sea|By the sea
+川|かわ|river|川で魚を釣りました。|I caught a fish in the river.
+海岸|かいがん|coast, seaside|朝、海岸を散歩します。|I walk along the coast in the morning.
+砂|すな|sand|靴の中に砂が入りました。|I got sand in my shoes.
+波|なみ|wave|今日は波が高いです。|The waves are high today.
+自然|しぜん|nature|田舎は自然が多いです。|There’s a lot of nature in the countryside.
+= in-the-garden|In the garden
+草|くさ|grass, weeds|庭の草を取りました。|I pulled up the weeds in the garden.
+桜|さくら|cherry blossom|桜は四月に咲きます。|Cherry blossom comes out in April.
+咲く|さく|to bloom|赤い花が咲いています。|Red flowers are in bloom.
+植える|うえる|to plant|学校に木を植えました。|We planted trees at the school.
+折る|おる|to break off, to fold|花の枝を折らないでください。|Please don’t break the branches.
+= animals-big-and-small|Animals big and small
+豚|ぶた|pig|豚が三匹います。|There are three pigs.
+鶏|にわとり|chicken, hen|鶏が朝早く鳴きます。|The chickens crow early in the morning.
+象|ぞう|elephant|象は水が好きです。|Elephants like water.
+猿|さる|monkey|猿が木に登っています。|A monkey is climbing the tree.
+うさぎ|うさぎ|rabbit|学校でうさぎの世話をします。|We look after rabbits at school.
+= a-pet-at-home|A pet at home
+飼う|かう|to keep (a pet)|猫を二匹飼っています。|I have two cats.
+餌|えさ|pet food, feed|犬に餌をやりました。|I fed the dog.
+鳴く|なく|to sing, to bark, to miaow|鳥が鳴いています。|Birds are singing.
+飛ぶ|とぶ|to fly|鳥が空を飛んでいます。|A bird is flying in the sky.
+ペット|ペット|pet|ペットは家族と同じです。|A pet is one of the family.
+= warm-and-cold|Warm and cold
+明るい|あかるい|bright, cheerful|この部屋は明るいです。|This room is bright.
+冷える|ひえる|to get cold|夜は冷えますよ。|It gets cold at night.
+止む|やむ|to stop (rain, wind)|雨が止[や]むまで待ちましょう。|Let’s wait until the rain stops.
+気温|きおん|temperature (air)|今日の気温は三十度です。|Today’s temperature is thirty degrees.
+蒸し暑い|むしあつい|hot and humid|日本の夏は蒸し暑いです。|Summer in Japan is hot and humid.
+= fire-and-smoke|Fire and smoke
+火|ひ|fire|火を消してください。|Please put out the fire.
+燃える|もえる|to burn|紙はよく燃えます。|Paper burns well.
+煙|けむり|smoke|台所から煙が出ています。|There’s smoke coming from the kitchen.
+たばこ|たばこ|cigarette|たばこは体に悪いです。|Cigarettes are bad for you.
+吸う|すう|to smoke, to breathe in|ここでたばこを吸わないでください。|Please don’t smoke here.
+= thick-and-thin|Thick and thin
+厚い|あつい|thick (book, slice)|この辞書は厚いです。|This dictionary is thick.
+薄い|うすい|thin, pale, weak|パンを薄く切ります。|I cut the bread thinly.
+太い|ふとい|thick (rope, line), fat|太いペンで書きます。|I write with a thick pen.
+緑|みどり|green|山の緑がきれいです。|The green of the mountains is beautiful.
+黄色い|きいろい|yellow|黄色い花を買いました。|I bought yellow flowers.
+= shape-and-size|Shape and size
+狭い|せまい|narrow, small (space)|台所が狭いです。|The kitchen is small.
+四角い|しかくい|square|四角い箱に入れました。|I put it in a square box.
+大きな|おおきな|big|大きな声で話してください。|Please speak in a loud voice.
+小さな|ちいさな|small|小さな店ですが、有名です。|It’s a small shop, but it’s famous.
+平ら|たいら|flat|平らな所に置いてください。|Please put it somewhere flat.
+= what-its-made-of|What it’s made of
+木|き|tree, wood|この机は木で作りました。|I made this desk out of wood.
+ガラス|ガラス|glass (material)|ガラスが割れました。|The glass broke.
+糸|いと|thread|赤い糸で縫います。|I’ll sew it with red thread.
+絹|きぬ|silk|絹の着物は高いです。|Silk kimono are expensive.
+木綿|もめん|cotton|夏は木綿のシャツが涼しいです。|Cotton shirts are cool in summer.
+T time-and-counting|Time and counting|Last night, next month, how often and how many.
+= last-night-to-tomorrow|Last night to the day after tomorrow
+ゆうべ|ゆうべ|last night|ゆうべは早く寝ました。|I went to bed early last night.
+今朝|けさ|this morning|今朝、パンを食べました。|I had bread this morning.
+今晩|こんばん|this evening|今晩、電話してもいいですか。|May I call you this evening?
+おととい|おととい|the day before yesterday|おととい、日本に着きました。|I got to Japan the day before yesterday.
+あさって|あさって|the day after tomorrow|あさっては休みです。|The day after tomorrow is a holiday.
+= this-month-this-year|This month, this year
+今月|こんげつ|this month|今月は雨が多いです。|It’s been rainy this month.
+先月|せんげつ|last month|先月、仕事を始めました。|I started work last month.
+来月|らいげつ|next month|来月、試験があります。|I have an exam next month.
+今年|ことし|this year|今年の夏は暑いです。|This summer is hot.
+毎週|まいしゅう|every week|毎週、母に電話します。|I call my mother every week.
+= just-now-and-from-now|Just now, and from now on
+さっき|さっき|a little while ago|さっき、田中さんに会いました。|I met Tanaka a little while ago.
+これから|これから|from now on|これからもっと頑張ります。|I’ll try harder from now on.
+この間|このあいだ|the other day|この間[あいだ]はありがとうございました。|Thank you for the other day.
+このごろ|このごろ|these days|このごろ、よく眠れません。|I don’t sleep well these days.
+しばらく|しばらく|for a while|ここでしばらく待ってください。|Please wait here for a while.
+= how-often|How often?
+いつも|いつも|always|いつも七時に起きます。|I always get up at seven.
+たいてい|たいてい|usually|日曜日はたいてい家にいます。|I’m usually at home on Sundays.
+たまに|たまに|once in a while|たまに外で食べます。|I eat out once in a while.
+ずっと|ずっと|all the time, by far|昨日はずっと寝ていました。|I slept all day yesterday.
+まず|まず|first of all|まず、手を洗ってください。|First of all, wash your hands.
+= soon-and-at-last|Soon, and at last
+すぐ|すぐ|right away|着いたら、すぐ電話します。|I’ll call right away when I arrive.
+もうすぐ|もうすぐ|very soon|もうすぐ春ですね。|It’ll be spring very soon.
+そろそろ|そろそろ|about time to|そろそろ帰りましょう。|It’s about time we went home.
+とうとう|とうとう|finally, in the end|とうとう冬が終わりました。|Winter is finally over.
+久しぶり|ひさしぶり|first time in ages|久しぶりに友達に会いました。|I met a friend for the first time in ages.
+= on-the-calendar|On the calendar
+カレンダー|カレンダー|calendar|カレンダーに予定を書きます。|I write my plans on the calendar.
+昼間|ひるま|daytime|昼間はだれもいません。|Nobody’s here in the daytime.
+夜中|よなか|middle of the night|夜中に目が覚めました。|I woke up in the middle of the night.
+平日|へいじつ|weekday|平日は仕事があります。|I work on weekdays.
+祝日|しゅくじつ|public holiday|明日は祝日です。|Tomorrow is a public holiday.
+= how-long|How long?
+一日|いちにち|one day, all day|薬は一日[いちにち]に三回飲みます。|Take the medicine three times a day.
+一週間|いっしゅうかん|one week|一週間休みました。|I took a week off.
+一か月|いっかげつ|one month|一か月で三キロ痩せました。|I lost three kilos in a month.
+一年|いちねん|one year|日本に一年住みました。|I lived in Japan for a year.
+二十歳|はたち|twenty years old|来年、二十歳[はたち]になります。|I’ll be twenty next year.
+= counting-things|Counting things
+一杯|いっぱい|one cup, one glass|お茶を一杯飲みました。|I drank a cup of tea.
+一本|いっぽん|one (long thing)|傘を一本買いました。|I bought an umbrella.
+一匹|いっぴき|one (small animal)|犬が一匹います。|There’s one dog.
+一冊|いっさつ|one (book)|本を一冊借りました。|I borrowed a book.
+一階|いっかい|ground floor, first floor|トイレは一階です。|The toilets are on the ground floor.
+= a-little-or-a-lot|A little or a lot
+ちょっと|ちょっと|a little|ちょっと待ってください。|Wait a moment, please.
+あまり|あまり|not very (with a negative)|今日はあまり寒くないです。|It isn’t very cold today.
+もっと|もっと|more|もっとゆっくり話してください。|Please speak more slowly.
+かなり|かなり|quite, fairly|この問題はかなり難しいです。|This question is quite hard.
+ずいぶん|ずいぶん|very, a great deal|ずいぶん大きくなりましたね。|You’ve grown so much!
+= all-or-both|All of it, or both
+たくさん|たくさん|a lot|人がたくさんいます。|There are a lot of people.
+全部|ぜんぶ|all of it|宿題は全部終わりました。|I’ve finished all my homework.
+両方|りょうほう|both|赤と青、両方ください。|I’ll take both, the red one and the blue one.
+ほか|ほか|other, another|ほかの色はありますか。|Do you have any other colours?
+いろいろ|いろいろ|various, all kinds of|いろいろな国の人がいます。|There are people from all kinds of countries.
+T free-time-and-actions|Free time and things you do|Sport, music, computers, and verbs for your hands and feet.
+= sport|Sport
+テニス|テニス|tennis|日曜日にテニスをします。|I play tennis on Sundays.
+サッカー|サッカー|football|サッカーの試合を見ました。|I watched a football match.
+柔道|じゅうどう|judo|兄は柔道が強いです。|My brother is good at judo.
+水泳|すいえい|swimming|水泳は体にいいです。|Swimming is good for you.
+競争する|きょうそうする|to compete, to race|友達と走って競争しました。|I raced against my friend.
+= free-time|Free time
+ギター|ギター|guitar|ギターを弾[ひ]くのが好きです。|I like playing the guitar.
+カメラ|カメラ|camera|カメラを持っていきます。|I’ll take my camera.
+ゲーム|ゲーム|game|弟はゲームばかりしています。|My brother does nothing but play games.
+踊り|おどり|dance|この踊りは難しいです。|This dance is difficult.
+描く|かく|to draw, to paint|花の絵を描[か]きました。|I painted a picture of flowers.
+= a-night-out|A night out
+ドラマ|ドラマ|TV drama|日本のドラマをよく見ます。|I often watch Japanese dramas.
+アニメ|アニメ|anime|アニメで日本語を覚えました。|I picked up Japanese from anime.
+コンサート|コンサート|concert|コンサートの切符を買いました。|I bought concert tickets.
+展覧会|てんらんかい|exhibition|絵の展覧会に行きました。|I went to an art exhibition.
+芝居|しばい|play (theatre)|母と芝居を見ました。|I saw a play with my mother.
+= at-the-computer|At the computer
+パソコン|パソコン|computer|パソコンが動きません。|My computer isn’t working.
+メール|メール|email|メールを送ってください。|Please send me an email.
+インターネット|インターネット|internet|インターネットで調べます。|I’ll look it up on the internet.
+スイッチ|スイッチ|switch|スイッチを押してください。|Please press the switch.
+番号|ばんごう|number|部屋の番号は何番ですか。|What’s your room number?
+= use-your-hands|Use your hands
+取る|とる|to take, to pass|塩を取ってください。|Please pass the salt.
+投げる|なげる|to throw|ボールを投げてください。|Please throw the ball.
+捕まえる|つかまえる|to catch|警官が泥棒を捕まえました。|The police officer caught the thief.
+掛ける|かける|to hang|コートを壁に掛けます。|I hang my coat on the wall.
+打つ|うつ|to hit|ボールを強く打ちました。|I hit the ball hard.
+= on-your-feet|On your feet
+踊る|おどる|to dance|みんなで踊りましょう。|Let’s all dance.
+滑る|すべる|to slip, to ski|雪の道は滑りますよ。|Snowy roads are slippery.
+転ぶ|ころぶ|to fall over|階段で転んでしまいました。|I fell over on the stairs.
+並ぶ|ならぶ|to line up|店の前に人が並んでいます。|People are queuing in front of the shop.
+進む|すすむ|to move forward|工事が進んでいます。|The building work is moving along.
+= up-and-down|Up and down
+上がる|あがる|to go up|気温が上がりました。|The temperature went up.
+上げる|あげる|to raise|分かる人は手を上げてください。|If you know, please raise your hand.
+下がる|さがる|to go down|熱が下がりました。|My fever has gone down.
+下げる|さげる|to lower|音を少し下げてください。|Please turn the sound down a little.
+落ちる|おちる|to fall, to drop|木からりんごが落ちました。|An apple fell from the tree.
+= break-and-mend|Break and mend
+壊す|こわす|to break (something)|弟がおもちゃを壊しました。|My brother broke the toy.
+割る|わる|to break, to crack|卵を二つ割ります。|Crack two eggs.
+折れる|おれる|to snap|風で枝が折れました。|The branch snapped in the wind.
+切れる|きれる|to cut well, to run out|このナイフはよく切れます。|This knife cuts well.
+直る|なおる|to be mended|時計が直りました。|The clock is mended.
+= see-and-notice|See and notice
+見える|みえる|can be seen|窓から海が見えます。|You can see the sea from the window.
+聞こえる|きこえる|can be heard|鳥の声が聞こえます。|I can hear birds.
+見つける|みつける|to find|いい店を見つけました。|I found a good place.
+気がつく|きがつく|to notice|間違いに気がつきました。|I noticed the mistake.
+気をつける|きをつける|to take care|車に気をつけてください。|Watch out for cars.
+= around-the-room|Around the room
+塗る|ぬる|to paint, to spread|壁を白く塗りました。|I painted the wall white.
+飾る|かざる|to decorate|玄関に花を飾ります。|I put flowers in the entrance hall.
+動かす|うごかす|to move (something)|机を動かしてください。|Please move the desk.
+乗せる|のせる|to give a ride, to load|友達を車に乗せました。|I gave my friend a lift.
+しまう|しまう|to put away|本を棚にしまいました。|I put the books away on the shelf.
+T describing-and-linking|Describing and linking|The small words that hold a conversation together.
+= say-it-clearly|Say it clearly
+はっきり|はっきり|clearly|もっとはっきり言ってください。|Please say it more clearly.
+しっかり|しっかり|firmly, properly|朝ご飯をしっかり食べます。|I eat a proper breakfast.
+ぜひ|ぜひ|by all means|ぜひ遊びに来てください。|Please do come and visit.
+できるだけ|できるだけ|as much as possible|できるだけ早く来てください。|Please come as soon as you can.
+もちろん|もちろん|of course|もちろん、私も行きます。|Of course I’m going too.
+= keep-the-chat-going|Keep the chat going
+なるほど|なるほど|I see, that makes sense|なるほど、よく分かりました。|I see. I understand now.
+実は|じつは|actually, to tell the truth|実は、来月結婚します。|Actually, I’m getting married next month.
+やっぱり|やっぱり|after all, as I thought|やっぱり、母の料理が一番です。|My mother’s cooking is the best after all.
+ところで|ところで|by the way|ところで、お仕事は何ですか。|By the way, what do you do?
+すると|すると|and then|ドアを開けました。すると、猫がいました。|I opened the door, and there was a cat.
+= join-two-sentences|Join two sentences
+だから|だから|so, that’s why|雨です。だから、行きません。|It’s raining, so I’m not going.
+しかし|しかし|however|急ぎました。しかし、遅れました。|I hurried. However, I was late.
+それから|それから|after that, and then|買い物をして、それから帰ります。|I’ll do some shopping and then go home.
+または|または|or|電話またはメールで連絡してください。|Please contact me by phone or email.
+けれども|けれども|but, although|高かったけれども、買いました。|It was expensive, but I bought it.
+= what-kind|What kind?
+こんな|こんな|this kind of|こんな料理は初めてです。|I’ve never had food like this.
+そんな|そんな|that kind of|そんなことは言っていません。|I didn’t say anything like that.
+あんな|あんな|that kind of (over there)|私もあんな家に住みたいです。|I want to live in a house like that one.
+どんな|どんな|what kind of|どんな音楽が好きですか。|What kind of music do you like?
+こう|こう|like this|はしはこう持ちます。|You hold chopsticks like this.
+= same-or-different|Same or different?
+違う|ちがう|to be different, to be wrong|答えが違います。|The answer is wrong.
+関係|かんけい|connection, relationship|それは私と関係がありません。|That has nothing to do with me.
+つもり|つもり|intention|来年、留学するつもりです。|I intend to study abroad next year.
+相手|あいて|the other person, opponent|相手の話をよく聞きましょう。|Let’s listen carefully to the other person.
+用|よう|something to do, use|今日は用があって、行けません。|I have something to do today, so I can’t go.
+= good-points|Good points
+大事|だいじ|important, precious|これは大事な手紙です。|This is an important letter.
+丈夫|じょうぶ|strong, sturdy|このかばんは丈夫です。|This bag is strong.
+立派|りっぱ|splendid, fine|立派な家ですね。|What a splendid house.
+にぎやか|にぎやか|lively, busy|この通りはにぎやかです。|This street is lively.
+盛ん|さかん|popular, thriving|この町はサッカーが盛んです。|Football is popular in this town.
+= watch-out|Watch out
+危ない|あぶない|dangerous|一人で泳ぐのは危ないです。|It’s dangerous to swim alone.
+邪魔|じゃま|in the way|荷物が邪魔で、通[とお]れません。|The luggage is in the way, and I can’t get past.
+確か|たしか|certain, if I’m right|会議は確か三時からです。|The meeting’s at three, if I’m right.
+適当|てきとう|suitable|適当な大きさに切ります。|Cut it to a suitable size.
+おかしい|おかしい|odd, funny|この機械は音がおかしいです。|This machine sounds odd.
+= looking-good|Looking good
+かわいい|かわいい|cute|かわいい犬ですね。|What a cute dog.
+かっこいい|かっこいい|cool, good-looking|その車はかっこいいです。|That car is cool.
+すばらしい|すばらしい|wonderful|すばらしい景色ですね。|What a wonderful view.
+うまい|うまい|skilful, tasty|兄はサッカーがうまいです。|My brother is good at football.
+よろしい|よろしい|all right (polite)|もう帰ってもよろしいですか。|May I go home now?
+= half-and-double|Half and double
+半分|はんぶん|half|りんごを半分に切りました。|I cut the apple in half.
+倍|ばい|double|値段が倍になりました。|The price has doubled.
+以下|いか|or less, below|六歳以下の子どもはただです。|Children of six and under are free.
+以内|いない|within|一時間以内に戻ります。|I’ll be back within an hour.
+ほとんど|ほとんど|almost all, hardly|漢字はほとんど忘れました。|I’ve forgotten nearly all my kanji.
+= five-handy-verbs|Five handy verbs
+似る|にる|to look like|私は母に似ています。|I look like my mother.
+騒ぐ|さわぐ|to make a noise|電車の中で騒がないでください。|Please don’t be noisy on the train.
+揺れる|ゆれる|to shake|地震で家が揺れました。|The house shook in the earthquake.
+沸かす|わかす|to boil (water)|お湯を沸かしてください。|Please boil some water.
+釣る|つる|to fish, to catch|父は魚を釣るのが上手です。|My father is good at fishing.

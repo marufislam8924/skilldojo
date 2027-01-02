@@ -108,8 +108,8 @@
   "d": "2026-12-31"
  },
  "/micro": {
-  "h": "4af245502d",
-  "d": "2026-12-29"
+  "h": "b93ff3df41",
+  "d": "2027-01-02"
  },
  "/micro/first-words": {
   "h": "23e5c4ce13",
@@ -592,8 +592,8 @@
   "d": "2027-01-01"
  },
  "/n4": {
-  "h": "7300223ab5",
-  "d": "2027-01-01"
+  "h": "91670fcaf4",
+  "d": "2027-01-02"
  },
  "/n4-lesson-1": {
   "h": "cec291f9c5",
@@ -676,12 +676,56 @@
   "d": "2027-01-01"
  },
  "/jlpt-n4-vocabulary": {
-  "h": "c7c14598f9",
-  "d": "2027-01-01"
+  "h": "ad60c7c459",
+  "d": "2027-01-02"
  },
  "/jlpt-n4-kanji": {
   "h": "de9d0fa0a9",
   "d": "2027-01-01"
+ },
+ "/n4-words": {
+  "h": "da1ce72ce6",
+  "d": "2027-01-02"
+ },
+ "/n4-words/food-and-shopping": {
+  "h": "fb1bc9b8a3",
+  "d": "2027-01-02"
+ },
+ "/n4-words/home-and-clothes": {
+  "h": "a3b3b212ae",
+  "d": "2027-01-02"
+ },
+ "/n4-words/body-and-feelings": {
+  "h": "243e1b4d6e",
+  "d": "2027-01-02"
+ },
+ "/n4-words/people-and-family": {
+  "h": "166a63f09b",
+  "d": "2027-01-02"
+ },
+ "/n4-words/school-and-work": {
+  "h": "d7ed32a8e2",
+  "d": "2027-01-02"
+ },
+ "/n4-words/town-and-travel": {
+  "h": "5eb60ae653",
+  "d": "2027-01-02"
+ },
+ "/n4-words/nature-and-shapes": {
+  "h": "e2adf70d07",
+  "d": "2027-01-02"
+ },
+ "/n4-words/time-and-counting": {
+  "h": "9745c41c44",
+  "d": "2027-01-02"
+ },
+ "/n4-words/free-time-and-actions": {
+  "h": "68f3b962c3",
+  "d": "2027-01-02"
+ },
+ "/n4-words/describing-and-linking": {
+  "h": "5a151e494b",
+  "d": "2027-01-02"
  },
  "/n4-mock-exam": {
   "h": "07477ffebe",
@@ -904,11 +948,11 @@
   "d": "2027-01-01"
  },
  "/jlpt-n4": {
-  "h": "37e937faeb",
-  "d": "2027-01-01"
+  "h": "29fd41f5ed",
+  "d": "2027-01-02"
  },
  "/jlpt-levels": {
-  "h": "aa739156c1",
-  "d": "2027-01-01"
+  "h": "a1fb1768fd",
+  "d": "2027-01-02"
  }
 }

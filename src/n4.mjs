@@ -51,3 +51,17 @@ export const mock = (read, L, n5kanji) => {
   }
   return { q, need };
 };
+// Extra N4 words: src/n4sets.txt. Ten topics, ten sets each, five words a set.
+export const sets = (read, { L, AU, plain }, REC) => {
+  const RUBY = JSON.parse(read('src/n4ruby.json')), T = [], seen = new Set(L.flatMap(u => u.w.map(w => w[0]))), slugs = new Set();
+  const R = t => { if (RUBY[t] == null) throw Error('no small kana for: ' + t); return RUBY[t]; };
+  const need = k => { if (!AU[k] && !REC[k] && !process.env.NOREC) throw Error('no recording: ' + k); };
+  for (const l of read('src/n4sets.txt').split('\n')) {
+    if (!l || l[0] === '#') continue; const v = l.replace(/^(T|=) /, '').split('|');
+    if (l.startsWith('T ')) T.push({ s: v[0], t: v[1], d: v[2], sets: [] });
+    else if (l.startsWith('= ')) { if (slugs.has(v[0])) throw Error('set twice: ' + v[0]); slugs.add(v[0]); T.at(-1).sets.push([v[0], v[1], []]); }
+    else { if (v.length !== 5 || seen.has(v[0])) throw Error('check word: ' + l); seen.add(v[0]); need(v[0]); need(plain(v[3])); T.at(-1).sets.at(-1)[2].push([v[0], v[1], v[2], R(v[3]), v[4], R('w:' + v[0])]); }
+  }
+  for (const t of T) for (const s of t.sets) if (s[2].length !== 5) throw Error('five words, please: ' + s[0]);
+  return T;
+};
